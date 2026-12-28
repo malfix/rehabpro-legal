@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- DERIVED from the Italian privacy.html of malfix/rehabpro-legal@7e0d0be06c323833ea667543a9ad2197eadc4632 (sha256 2032dde353a228e59ed229aa039d204bfdb4746db979a79c23f552669f5142f4) by `node scripts/translate.mjs ingest en legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
+<!-- DERIVED from the Italian privacy.html of malfix/rehabpro-legal@9de5b41e6a95b9b6a5e07cf87d4f59737c08ef8c (sha256 704cddc84af8e085774d7b9def2d9ead5ee9cb04e9e988ac27d9470c467df7a8) by `node scripts/translate.mjs ingest en legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -99,13 +99,18 @@
   <body>
     <h1>rehabpro privacy policy</h1>
     <p class="non-rivista" style="border: 2px solid var(--accent); border-radius: 10px; padding: 12px 16px; margin: 0 0 26px; font-family: ui-sans-serif, -apple-system, sans-serif; font-size: 15px"><strong>Translation not reviewed by a lawyer. In case of discrepancy, the Italian text prevails.</strong> <a href="../privacy.html">Original text in Italian</a></p>
-    <p class="meta">Last updated: 11 September 2026</p>
+    <p class="meta">Last updated: 28 December 2026</p>
+
+    <div class="sintesi">
+      <h3 style="margin-top: 0">What has changed</h3>
+      <p>From version 2.1 the therapist can <strong>save a programme as a template</strong> and reopen it later. Templates stay on the device until they are deleted. This version of the policy also describes the <strong>standard values</strong> and the <strong>practice’s contact details</strong>, which the application stores and which the previous version did not list. As before, none of this reaches the controller.</p>
+    </div>
 
     <div class="sintesi">
       <h3 style="margin-top: 0">In summary</h3>
       <p>rehabpro <strong>does not collect personal data</strong>. It does not require an account to be created, has no server, contains no analytics, statistics, advertising or error-reporting system, and provides no field intended to identify a patient.</p>
-      <p>The exercise programme that the therapist composes stays <strong>on the therapist's own device</strong>. It is not transmitted to anyone, the controller included.</p>
-      <p>The only network communication the application makes is with Apple, to verify whether the subscription is active. That communication <strong>carries neither</strong> the programme, nor the exercises, nor any text written by the therapist.</p>
+      <p>The exercise programme the therapist composes, the templates they save and the settings stay <strong>on their device</strong>. The application does not transmit them to the controller or to anyone else: it is the therapist who prints or shares the card, with whomever they choose.</p>
+      <p>The application communicates over the network only with Apple, to display, purchase and verify the subscription and for any request for a rating. Those communications <strong>do not carry</strong> the programme, the templates, the exercises or any text written by the therapist in the application.</p>
     </div>
 
     <h2>1. Data controller</h2>
@@ -115,18 +120,28 @@
     <h2>2. What data the application processes</h2>
     <p>rehabpro is a tool that a physiotherapist uses to compose a home-exercise programme and hand a printed card of it to their patient. The data the application handles are exclusively the following, and all of them remain on the device:</p>
     <ul>
-      <li><strong>the exercises chosen</strong> from the catalogue included in the application, with the doses, limits and notes that the therapist writes;</li>
+      <li><strong>the current programme</strong>: the exercises chosen from the catalogue included in the application, with the doses, limits and notes the therapist writes, and the weeks of the exercise diary, if any;</li>
+      <li><strong>programmes saved as templates</strong>: a name of up to 40 characters chosen by the therapist, the exercises, the doses, the limits and the weeks of the diary. <strong>Notes are never saved</strong> in a template;</li>
+      <li><strong>the standard values</strong> the therapist sets for repetitions, sets, hold and frequency;</li>
+      <li><strong>the practice’s contact details</strong>, optional: name of the therapist or of the practice, telephone and e-mail. They are printed on the cards, and therefore reach whoever receives them;</li>
       <li><strong>the activation status of the subscription</strong>, as communicated by Apple.</li>
     </ul>
-    <p>There is not, and there is not intended to be, any field whose function is to identify a patient: no name, no date of birth, no code, no free-text heading at programme level. This is not a configuration choice but a property of the product, verified by automated checks on the source code at every change.</p>
+    <p>There is no field, and none is planned, whose function is to identify a patient: no name, no date of birth, no code, no free heading printed on the card. The name of a template helps the therapist find it again, does not appear on the card, and beside the field the application warns that the patient’s name must not be written there. This is not a configuration choice but a property of the product, verified by automated checks on the source code at every change.</p>
 
     <h3>The residual risk, declared rather than left unsaid</h3>
-    <p>Some fields the therapist fills in are <strong>free text</strong>: the pain limit, the load and the note. None of them asks for a patient's data, and nothing in the application prompts for it. A therapist may nonetheless, on their own initiative, write a name or other personal data in them. No product can prevent that.</p>
-    <p>If this happens, that text remains <strong>on the therapist's device</strong> and reaches no one else. For that processing the <strong>controller is the therapist themselves</strong>, within the scope of their professional activity and of the obligations they already owe to their patients. The controller named in this policy has no access to those data, does not receive them and cannot extract them.</p>
-    <p>The circumstances that contain this risk are three, and they are verifiable: there is <strong>only one programme at a time</strong>, resetting is explicit and complete, and no copy of the exported card is kept by the application.</p>
+    <p>Some fields the therapist fills in are <strong>free text</strong>: the limit (“Stop when”), the range, the load, the note and the name of a template. None of them asks for a patient's data, and nothing in the application prompts for it. A therapist may nonetheless, on their own initiative, write a name or other personal data in them. No product can prevent that.</p>
+    <p>If this happens, that text remains <strong>on the therapist’s device</strong> and, if it is written in a field of the card, appears on the copies the therapist prints or shares. For that processing the <strong>controller is the therapist themselves</strong>, within the scope of their professional activity and of the obligations they already owe to their patients. The controller named in this policy has no access to those data, does not receive them and cannot extract them.</p>
+    <p>The circumstances that contain this risk can be verified: there is <strong>only one current programme at a time</strong>, which “New programme” deletes entirely; the note, the field where a name is most likely to end up, <strong>is not saved in templates</strong>; and the application keeps no copy of the exported card.</p>
+    <p>The limitation must also be stated: <strong>a template keeps</strong> its own name and the text of limit, range and load, and “New programme” <strong>does not delete it</strong>. Personal data written in one of those fields remain in the template until the therapist deletes it.</p>
 
     <h2>3. Where the data are stored, and for how long</h2>
-    <p>In the application's local storage, on the device, and nowhere else. There are no servers, remote backups or cloud services operated by the controller. The data remain until the therapist resets the programme or uninstalls the application; in either case they are removed from the device.</p>
+    <p>In the application's local storage, on the device, and nowhere else. There are no servers, remote backups or cloud services operated by the controller. How long depends on the data, and the therapist decides:</p>
+    <ul>
+      <li><strong>the current programme</strong> remains until a new one is started or a template is opened in its place;</li>
+      <li><strong>templates</strong> remain until they are deleted, one by one, from “Saved programmes”;</li>
+      <li><strong>standard values and contact details</strong> remain until they are changed or cleared in the settings.</li>
+    </ul>
+    <p>Uninstalling the application removes everything from the device. If the templates file proves unreadable, the application leaves it intact and says so: in that case only uninstalling removes it.</p>
     <p>If the therapist has enabled the iCloud backup provided by Apple, the local storage may be included in that backup according to the device settings and the <a href="https://www.apple.com/legal/privacy/it/" rel="noopener">Apple privacy policy</a>. This is processing that takes place between the user and Apple, to which the controller is extraneous.</p>
 
     <h2>4. No tracking</h2>
@@ -139,6 +154,7 @@
       <li>cookies or equivalent technologies.</li>
     </ul>
     <p>In the privacy declaration attached to the application, the controller declares to Apple that it <strong>collects no category of data</strong> and <strong>performs no tracking</strong>.</p>
+    <p>After printing or sharing, the application may ask iOS to show <strong>Apple’s rating request</strong>. Apple decides whether to show it and receives the answer; the application does not know whether a rating was left. A review published on the App Store is visible to anyone, the controller included, under the name the user has chosen with Apple.</p>
 
     <h2>5. Subscription and payments</h2>
     <p>The subscription is purchased <strong>through the App Store</strong>: the seller is Apple, which handles payment, renewal, any trial period and refund requests. The controller <strong>neither receives nor processes</strong> the payment card data or the user's Apple Account data.</p>
@@ -147,7 +163,7 @@
       <li><strong>aggregated sales reports</strong>, which show how many activations took place and in which country, without making it possible to identify a person;</li>
       <li><strong>any aggregated diagnostic and crash data</strong>, and only concerning users who have chosen to share analytics information with developers in their device settings. This sharing is a choice the user makes towards Apple, which can be withdrawn at any time from the iOS settings.</li>
     </ul>
-    <p>Verifying whether the subscription is active requires a communication between the application and Apple. That communication concerns exclusively the right of use: <strong>no data of the programme, the patient or the catalogue pass through it</strong>, and this too is verified by an automated check on the source code.</p>
+    <p>Verifying whether the subscription is active requires a communication between the application and Apple. That communication concerns only the right of use: <strong>no data of the programme, the templates, the patient or the catalogue passes through it</strong>, and this too is verified by an automatic check on the source code.</p>
 
     <h2>6. Legal basis and purposes</h2>
     <p>For the data that remain on the device, the processing is carried out by the therapist for their own professional purpose and under their own responsibility. The controller named in this policy determines neither its purposes nor its means beyond providing the tool.</p>
@@ -160,7 +176,7 @@
     <p>Regulation (EU) 2016/679 grants the rights of access, rectification, erasure, restriction, objection and portability (Articles 15–22). How they apply here must be stated precisely:</p>
     <ul>
       <li><strong>towards the controller</strong>: since the controller holds no personal data of the users or of their patients, there is nothing to extract, rectify or erase. A request is nonetheless answered, and this will be the answer.</li>
-      <li><strong>on the device</strong>: control is direct and immediate. The therapist can reset the programme from the application or uninstall it, obtaining complete removal without having to request it from anyone.</li>
+      <li><strong>on the device</strong>: control is direct and immediate. The therapist can start a new programme, delete the templates, clear standard values and contact details, or uninstall the application for complete removal, without having to request it from anyone.</li>
       <li><strong>towards Apple</strong>: for account, payment and subscription data, requests must be addressed to Apple.</li>
     </ul>
     <p>A complaint may also be lodged with the Italian supervisory authority, the <strong>Garante per la protezione dei dati personali</strong> (<a href="https://www.garanteprivacy.it" rel="noopener">garanteprivacy.it</a>).</p>

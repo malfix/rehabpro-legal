@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- DERIVED from the Italian privacy.html of malfix/rehabpro-legal@7e0d0be06c323833ea667543a9ad2197eadc4632 (sha256 2032dde353a228e59ed229aa039d204bfdb4746db979a79c23f552669f5142f4) by `node scripts/translate.mjs ingest sv legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
+<!-- DERIVED from the Italian privacy.html of malfix/rehabpro-legal@9de5b41e6a95b9b6a5e07cf87d4f59737c08ef8c (sha256 704cddc84af8e085774d7b9def2d9ead5ee9cb04e9e988ac27d9470c467df7a8) by `node scripts/translate.mjs ingest sv legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
 <html lang="sv">
   <head>
     <meta charset="utf-8" />
@@ -99,13 +99,18 @@
   <body>
     <h1>Integritetspolicy för rehabpro</h1>
     <p class="non-rivista" style="border: 2px solid var(--accent); border-radius: 10px; padding: 12px 16px; margin: 0 0 26px; font-family: ui-sans-serif, -apple-system, sans-serif; font-size: 15px"><strong>Översättningen är inte granskad av en jurist. Vid avvikelser gäller den italienska texten.</strong> <a href="../privacy.html">Originaltext på italienska</a></p>
-    <p class="meta">Senast uppdaterad: 11 september 2026</p>
+    <p class="meta">Senast uppdaterad: 28 december 2026</p>
+
+    <div class="sintesi">
+      <h3 style="margin-top: 0">Vad som har ändrats</h3>
+      <p>Från version 2.1 kan terapeuten <strong>spara ett program som mall</strong> och öppna det igen senare. Mallarna finns kvar på enheten tills de raderas. Den här versionen av integritetspolicyn beskriver även <strong>standardvärdena</strong> och <strong>mottagningens kontaktuppgifter</strong>, som appen sparar och som den tidigare versionen inte räknade upp. Precis som tidigare når inget av detta den personuppgiftsansvarige.</p>
+    </div>
 
     <div class="sintesi">
       <h3 style="margin-top: 0">Sammanfattning</h3>
       <p>rehabpro <strong>samlar inte in några personuppgifter</strong>. Appen kräver inte att ett konto skapas, har ingen server, innehåller inget system för analys, statistik, reklam eller felrapportering och har inget fält avsett att identifiera en patient.</p>
-      <p>Det övningsprogram som terapeuten sätter samman stannar <strong>på terapeutens enhet</strong>. Det överförs inte till någon, inte heller till den personuppgiftsansvarige.</p>
-      <p>Den enda nätverkskommunikation som appen utför sker med Apple, för att kontrollera om prenumerationen är aktiv. Den kommunikationen <strong>överför inte</strong> programmet, övningarna eller någon text som terapeuten har skrivit.</p>
+      <p>Övningsprogrammet som terapeuten sätter samman, mallarna som sparas och inställningarna stannar <strong>på terapeutens enhet</strong>. Appen överför dem varken till den personuppgiftsansvarige eller till andra: det är terapeuten som skriver ut eller delar programkortet, med vem terapeuten själv bestämmer.</p>
+      <p>Appen kommunicerar över nätet endast med Apple, för att visa, köpa och kontrollera prenumerationen och för en eventuell begäran om betyg. Den kommunikationen <strong>innehåller inte</strong> programmet, mallarna, övningarna eller någon text som terapeuten har skrivit i appen.</p>
     </div>
 
     <h2>1. Personuppgiftsansvarig</h2>
@@ -115,18 +120,28 @@
     <h2>2. Vilka uppgifter appen behandlar</h2>
     <p>rehabpro är ett verktyg som en fysioterapeut använder för att sätta samman ett program med hemövningar och ge sin patient ett utskrivet programkort. De uppgifter som appen hanterar är uteslutande följande, och de stannar alla på enheten:</p>
     <ul>
-      <li><strong>de valda övningarna</strong> ur den katalog som ingår i appen, med de doser, begränsningar och anteckningar som terapeuten skriver;</li>
+      <li><strong>det pågående programmet</strong>: övningarna som valts ur katalogen i appen, med de doser, gränser och anteckningar som terapeuten skriver, och veckorna i den eventuella övningsdagboken;</li>
+      <li><strong>program som sparats som mallar</strong>: ett namn på högst 40 tecken som terapeuten väljer, övningarna, doserna, gränserna och dagbokens veckor. <strong>Anteckningar sparas aldrig</strong> i en mall;</li>
+      <li><strong>standardvärdena</strong> som terapeuten ställer in för repetitioner, set, hålltid och frekvens;</li>
+      <li><strong>mottagningens kontaktuppgifter</strong>, frivilliga: terapeutens eller mottagningens namn, telefon och e-post. De skrivs ut på programkorten och når därför den som får dem;</li>
       <li><strong>prenumerationens aktiveringsstatus</strong>, så som den meddelas av Apple.</li>
     </ul>
-    <p>Det finns inte, och det är inte planerat, något fält vars funktion är att identifiera en patient: inget namn, inget födelsedatum, ingen kod, ingen fri rubrik på programnivå. Detta är inte ett konfigurationsval utan en egenskap hos produkten, som kontrolleras av automatiska kontroller av källkoden vid varje ändring.</p>
+    <p>Det finns inget fält, och inget är planerat, som har till uppgift att identifiera en patient: inget namn, inget födelsedatum, ingen kod, ingen fri rubrik som skrivs ut på programkortet. En malls namn hjälper terapeuten att hitta den igen, visas inte på programkortet, och bredvid fältet varnar appen för att patientens namn inte ska skrivas där. Detta är inte ett konfigurationsval utan en egenskap hos produkten, som kontrolleras av automatiska kontroller av källkoden vid varje ändring.</p>
 
     <h3>Den kvarstående risken – redovisad i stället för förtigen</h3>
-    <p>Vissa fält som terapeuten fyller i är <strong>fritext</strong>: smärtgränsen, belastningen och anteckningen. Inget av dem efterfrågar uppgifter om en patient, och ingenting i appen uppmanar till det. En terapeut kan dock på eget initiativ skriva ett namn eller en annan personuppgift där. Ingen produkt kan förhindra det.</p>
-    <p>Om detta sker stannar texten <strong>på terapeutens enhet</strong> och når ingen annan. För den behandlingen är <strong>terapeuten själv personuppgiftsansvarig</strong>, inom ramen för sin yrkesverksamhet och de skyldigheter som terapeuten redan har gentemot sina patienter. Den personuppgiftsansvarige för denna integritetspolicy har inte tillgång till dessa uppgifter, tar inte emot dem och kan inte hämta ut dem.</p>
-    <p>Det finns tre omständigheter som begränsar denna risk, och de går att kontrollera: det finns <strong>bara ett program åt gången</strong>, nollställningen är uttrycklig och fullständig, och appen sparar ingen kopia av det exporterade programkortet.</p>
+    <p>Vissa fält som terapeuten fyller i är <strong>fritext</strong>: gränsen (”Sluta när”), rörelseomfånget, belastningen, anteckningen och en malls namn. Inget av dem efterfrågar uppgifter om en patient, och ingenting i appen uppmanar till det. En terapeut kan dock på eget initiativ skriva ett namn eller en annan personuppgift där. Ingen produkt kan förhindra det.</p>
+    <p>Om detta sker stannar texten <strong>på terapeutens enhet</strong> och syns, om den är skriven i ett fält på programkortet, på de exemplar som terapeuten skriver ut eller delar. För den behandlingen är <strong>terapeuten själv personuppgiftsansvarig</strong>, inom ramen för sin yrkesverksamhet och de skyldigheter som terapeuten redan har gentemot sina patienter. Den personuppgiftsansvarige för denna integritetspolicy har inte tillgång till dessa uppgifter, tar inte emot dem och kan inte hämta ut dem.</p>
+    <p>Omständigheterna som begränsar denna risk går att kontrollera: det finns <strong>bara ett pågående program åt gången</strong>, som ”Nytt program” raderar helt; anteckningen, det fält där ett namn lättast hamnar, <strong>sparas inte i mallarna</strong>; och appen behåller ingen kopia av det exporterade programkortet.</p>
+    <p>Även begränsningen måste nämnas: <strong>en mall behåller</strong> sitt namn och texterna för gräns, rörelseomfång och belastning, och ”Nytt program” <strong>raderar den inte</strong>. En personuppgift som skrivits i något av dessa fält finns kvar i mallen tills terapeuten raderar den.</p>
 
     <h2>3. Var uppgifterna lagras, och hur länge</h2>
-    <p>I appens lokala lagring, på enheten, och ingen annanstans. Det finns inga servrar, fjärrsäkerhetskopior eller molntjänster som förvaltas av den personuppgiftsansvarige. Uppgifterna finns kvar tills terapeuten nollställer programmet eller avinstallerar appen; i båda fallen tas de bort från enheten.</p>
+    <p>I appens lokala lagring, på enheten, och ingen annanstans. Det finns inga servrar, fjärrsäkerhetskopior eller molntjänster som förvaltas av den personuppgiftsansvarige. Hur länge beror på uppgiften, och det är terapeuten som bestämmer:</p>
+    <ul>
+      <li><strong>det pågående programmet</strong> finns kvar tills ett nytt påbörjas eller en mall öppnas i dess ställe;</li>
+      <li><strong>mallarna</strong> finns kvar tills de raderas, en och en, från ”Sparade program”;</li>
+      <li><strong>standardvärdena och kontaktuppgifterna</strong> finns kvar tills de ändras eller töms i inställningarna.</li>
+    </ul>
+    <p>När appen avinstalleras tas allt bort från enheten. Om filen med mallarna visar sig vara oläslig lämnar appen den orörd och meddelar det: i så fall tas den bara bort genom avinstallation.</p>
     <p>Om terapeuten har aktiverat säkerhetskopiering till iCloud, som tillhandahålls av Apple, kan den lokala lagringen ingå i den säkerhetskopian enligt enhetens inställningar och <a href="https://www.apple.com/legal/privacy/it/" rel="noopener">Apples integritetspolicy</a>. Det är en behandling som sker mellan användaren och Apple, och som den personuppgiftsansvarige inte är part i.</p>
 
     <h2>4. Ingen spårning</h2>
@@ -139,6 +154,7 @@
       <li>kakor (cookies) eller likvärdig teknik.</li>
     </ul>
     <p>I den integritetsdeklaration som bifogas appen uppger den personuppgiftsansvarige för Apple att <strong>inga kategorier av uppgifter samlas in</strong> och att <strong>ingen spårning sker</strong>.</p>
+    <p>Efter en utskrift eller delning kan appen be iOS att visa <strong>Apples begäran om betyg</strong>. Det är Apple som avgör om den visas och som tar emot svaret; appen vet inte om något betyg har lämnats. En recension som publiceras i App Store är synlig för alla, även för den personuppgiftsansvarige, under det namn som användaren har valt hos Apple.</p>
 
     <h2>5. Prenumeration och betalningar</h2>
     <p>Prenumerationen köps <strong>via App Store</strong>: säljaren är Apple, som hanterar betalningen, förnyelsen, en eventuell provperiod och begäranden om återbetalning. Den personuppgiftsansvarige <strong>tar inte emot och behandlar inte</strong> betalkortsuppgifter eller uppgifter om användarens Apple-konto.</p>
@@ -147,7 +163,7 @@
       <li><strong>aggregerade försäljningsrapporter</strong>, som visar hur många aktiveringar som har skett och i vilket land, utan att det går att identifiera en person;</li>
       <li><strong>eventuella aggregerade diagnos- och kraschdata</strong>, och endast för de användare som i sin enhets inställningar har valt att dela analysinformation med utvecklare. Denna delning är användarens val gentemot Apple och kan när som helst återkallas i inställningarna för iOS.</li>
     </ul>
-    <p>Att kontrollera om prenumerationen är aktiv kräver kommunikation mellan appen och Apple. Den kommunikationen gäller uteslutande nyttjanderätten: <strong>inga uppgifter om programmet, patienten eller katalogen passerar genom den</strong>, och även detta kontrolleras av en automatisk kontroll av källkoden.</p>
+    <p>Att kontrollera om prenumerationen är aktiv kräver kommunikation mellan appen och Apple. Den kommunikationen gäller endast rätten att använda appen: <strong>inga uppgifter om programmet, mallarna, patienten eller katalogen passerar genom den</strong>, och även detta kontrolleras genom en automatisk kontroll av källkoden.</p>
 
     <h2>6. Rättslig grund och ändamål</h2>
     <p>För de uppgifter som stannar på enheten utförs behandlingen av terapeuten för dennes egna yrkesmässiga ändamål och på dennes eget ansvar. Den personuppgiftsansvarige för denna integritetspolicy bestämmer inte ändamålen eller medlen för behandlingen, utöver att tillhandahålla verktyget.</p>
@@ -160,7 +176,7 @@
     <p>Förordning (EU) 2016/679 ger rätt till tillgång, rättelse, radering, begränsning, invändning och dataportabilitet (artiklarna 15–22). Det bör sägas exakt hur de tillämpas här:</p>
     <ul>
       <li><strong>gentemot den personuppgiftsansvarige</strong>: eftersom denne inte innehar några personuppgifter om användarna eller deras patienter finns det inget att lämna ut, rätta eller radera. En begäran besvaras ändå, och svaret blir detta.</li>
-      <li><strong>på enheten</strong>: kontrollen är direkt och omedelbar. Terapeuten kan nollställa programmet i appen eller avinstallera den och därmed uppnå fullständig radering utan att behöva begära det av någon.</li>
+      <li><strong>på enheten</strong>: kontrollen är direkt och omedelbar. Terapeuten kan påbörja ett nytt program, radera mallarna, tömma standardvärden och kontaktuppgifter eller avinstallera appen för att ta bort allt, utan att behöva begära det av någon.</li>
       <li><strong>gentemot Apple</strong>: för uppgifter om kontot, betalningen och prenumerationen ska Apple kontaktas.</li>
     </ul>
     <p>Det går också att lämna in ett klagomål till den italienska tillsynsmyndigheten, <strong>Garante per la protezione dei dati personali</strong> (<a href="https://www.garanteprivacy.it" rel="noopener">garanteprivacy.it</a>).</p>

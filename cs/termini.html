@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- DERIVED from the Italian termini.html of malfix/rehabpro-legal@7e0d0be06c323833ea667543a9ad2197eadc4632 (sha256 f09ed1ada9ddb994470db79e2e72ef79b5ad4c0fb10eaa67df900df37273f09b) by `node scripts/translate.mjs ingest cs legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
+<!-- DERIVED from the Italian termini.html of malfix/rehabpro-legal@9de5b41e6a95b9b6a5e07cf87d4f59737c08ef8c (sha256 dbb3ae6e712860979508df22b92b075d2973cc40464e3f131f391d5b4388dfd1) by `node scripts/translate.mjs ingest cs legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
 <html lang="cs">
   <head>
     <meta charset="utf-8" />
@@ -107,14 +107,16 @@
   <body>
     <h1>Podmínky a upozornění aplikace rehabpro</h1>
     <p class="non-rivista" style="border: 2px solid var(--accent); border-radius: 10px; padding: 12px 16px; margin: 0 0 26px; font-family: ui-sans-serif, -apple-system, sans-serif; font-size: 15px"><strong>Překlad nebyl zkontrolován právníkem. V případě rozporu má přednost italský text.</strong> <a href="../termini.html">Původní text v italštině</a></p>
-    <p class="meta">Poslední aktualizace: 11. září 2026</p>
+    <p class="meta">Poslední aktualizace: 28. prosince 2026</p>
 
     <div class="clinica">
       <h2>Klinické upozornění</h2>
       <p>rehabpro je <strong>nástroj pro sestavování a tisk</strong>. Není zdravotnickým prostředkem, nestanovuje diagnózy, nenavrhuje terapie a v žádném případě nenahrazuje posouzení zdravotnickým pracovníkem.</p>
       <p><strong>Klinický úsudek náleží výhradně fyzioterapeutovi</strong>, který program sestavuje: výběr cvičení, jejich dávkování, omezení, která je třeba dodržet, a vhodnost pro konkrétního pacienta jsou a zůstávají jeho odborným rozhodnutím, přijatým na jeho odpovědnost.</p>
-      <p>Aplikace nevyplňuje ani nenavrhuje žádnou hodnotu dávky: pole jsou na začátku prázdná na základě záměrného návrhového rozhodnutí a to, co není zapsáno, se nevytiskne.</p>
+      <p>Aplikace nenavrhuje žádnou hodnotu dávky. Pole jsou zpočátku prázdná, s výjimkou <strong>standardních hodnot nastavených samotným fyzioterapeutem</strong>: ty se navrhují u nových cvičení, jsou viditelně odlišené a tisknou se až poté, co je fyzioterapeut potvrdí. Co není napsáno nebo potvrzeno, se netiskne.</p>
+      <p><strong>Program uložený jako šablona</strong> obsahuje dávky a omezení zvolené v okamžiku uložení. Před předáním jinému pacientovi je nutné je pro danou osobu znovu posoudit.</p>
       <p><strong>Před předáním listu pacientovi</strong> je fyzioterapeut povinen ověřit, že vybraná cvičení, popisy pohybů a uvedená omezení jsou vhodné pro danou osobu a daný stav. Popisné texty obsažené v katalogu jsou podpůrným materiálem pro sestavování a nepředstavují klinický pokyn.</p>
+      <p><strong>Popisy cvičení nebyly zkontrolovány zdravotnickým pracovníkem.</strong> V jiných jazycích než v italštině jsou navíc přeloženy pomocí nástrojů umělé inteligence a nebyly zkontrolovány překladatelem. Před předáním je proto nutné je přečíst celé.</p>
     </div>
 
     <h2>1. Licence k užívání</h2>
@@ -131,17 +133,29 @@
     <ul>
       <li><strong>Automatické obnovení.</strong> Předplatné se na konci každého období automaticky obnovuje, pokud není zrušeno. Platba se strhává z Apple účtu uživatele.</li>
       <li><strong>Zkušební období.</strong> Roční tarif může zahrnovat bezplatné zkušební období v délce <strong>jednoho měsíce</strong>. Zkušební období poskytuje společnost Apple <strong>pouze jednou na každý Apple účet</strong>; po jeho uplynutí, není-li předplatné zrušeno, pokračuje roční předplatné jako placené.</li>
+      <li><strong>Další nabídky.</strong> Tarif může mít sníženou počáteční cenu nebo přijímat kód nabídky. Doba trvání, cena a podmínky jsou ty, které Apple zobrazí před potvrzením nákupu; poté tarif pokračuje za běžnou cenu, není-li zrušen.</li>
       <li><strong>Zrušení.</strong> Provádí se kdykoli v nastavení Apple účtu (<em>Nastavení → vlastní jméno → Předplatné</em>), nejpozději dvacet čtyři hodin před koncem běžícího období. Přístup trvá až do konce již zaplaceného období.</li>
       <li><strong>Změna tarifu.</strong> Přechod na vyšší tarif nabývá účinnosti okamžitě, s poměrným vyúčtováním, které provádí společnost Apple; přechod na nižší tarif nabývá účinnosti od následujícího obnovení.</li>
       <li><strong>Vrácení peněz.</strong> Vyřizuje výhradně společnost Apple podle svých podmínek. Poskytovatel není oprávněn o vrácení peněz rozhodovat.</li>
     </ul>
 
-    <h3>Co se stane, když předplatné není aktivní</h3>
-    <p>Bez aktivního předplatného aplikace neumožňuje sestavit nový program ani exportovat již sestavený program. Je třeba to říci jasně, protože jde o podmínku, která se týká již odvedené práce: program sestavený během zkušebního období nebo předplatného <strong>se nevymaže</strong>. Zůstává uložen v zařízení, nepřístupný, a v okamžiku opětovné aktivace předplatného se vrací v nezměněné podobě.</p>
-    <p>Katalog cvičení zůstává k dispozici. V důsledku uplynutí předplatného nejsou ze zařízení odstraněny žádné údaje.</p>
+    <h3>K čemu je předplatné potřeba a k čemu ne</h3>
+    <p>Bez aktivního předplatného je možné:</p>
+    <ul>
+      <li>prohlížet katalog cvičení;</li>
+      <li>sestavovat a upravovat program;</li>
+      <li>uložit <strong>až tři</strong> programy jako šablony.</li>
+    </ul>
+    <p>Aktivní předplatné je nutné k tomu, aby bylo možné:</p>
+    <ul>
+      <li><strong>předat</strong> program, tedy vytisknout nebo sdílet jeho listy;</li>
+      <li>ukládat nové šablony, jsou-li již uloženy tři nebo více.</li>
+    </ul>
+    <p>Po vypršení <strong>se nic nesmaže ani neznepřístupní</strong>: rozpracovaný program lze dále upravovat a všechny již uložené šablony, i když jsou více než tři, lze otevírat a odstraňovat.</p>
 
     <h2>3. Požadavky a fungování</h2>
-    <p>rehabpro funguje <strong>bez připojení k internetu</strong> a nevyžaduje založení účtu. Připojení je nutné pouze pro nákup a pro pravidelné ověřování předplatného u společnosti Apple.</p>
+    <p>rehabpro funguje <strong>bez připojení k internetu</strong> a nevyžaduje založení účtu. Připojení je nutné pouze k nákupu a k ověření předplatného u společnosti Apple. Nelze-li předplatné při předání ověřit, aplikace požádá o opakování pokusu s připojením; program zůstává neporušený.</p>
+    <p>Programy, šablony a nastavení jsou uloženy pouze v zařízení: poskytovatel nemá jejich kopii a po odinstalování aplikace nebo ztrátě zařízení je <strong>nemůže obnovit</strong>.</p>
     <p>Tisk a sdílení listu využívají funkce operačního systému zařízení.</p>
 
     <h2>4. Zpracování údajů</h2>

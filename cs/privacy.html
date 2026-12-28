@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- DERIVED from the Italian privacy.html of malfix/rehabpro-legal@7e0d0be06c323833ea667543a9ad2197eadc4632 (sha256 2032dde353a228e59ed229aa039d204bfdb4746db979a79c23f552669f5142f4) by `node scripts/translate.mjs ingest cs legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
+<!-- DERIVED from the Italian privacy.html of malfix/rehabpro-legal@9de5b41e6a95b9b6a5e07cf87d4f59737c08ef8c (sha256 704cddc84af8e085774d7b9def2d9ead5ee9cb04e9e988ac27d9470c467df7a8) by `node scripts/translate.mjs ingest cs legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
 <html lang="cs">
   <head>
     <meta charset="utf-8" />
@@ -99,13 +99,18 @@
   <body>
     <h1>Zásady ochrany osobních údajů aplikace rehabpro</h1>
     <p class="non-rivista" style="border: 2px solid var(--accent); border-radius: 10px; padding: 12px 16px; margin: 0 0 26px; font-family: ui-sans-serif, -apple-system, sans-serif; font-size: 15px"><strong>Překlad nebyl zkontrolován právníkem. V případě rozporu má přednost italský text.</strong> <a href="../privacy.html">Původní text v italštině</a></p>
-    <p class="meta">Poslední aktualizace: 11. září 2026</p>
+    <p class="meta">Poslední aktualizace: 28. prosince 2026</p>
+
+    <div class="sintesi">
+      <h3 style="margin-top: 0">Co se změnilo</h3>
+      <p>Od verze 2.1 může terapeut <strong>uložit program jako šablonu</strong> a později jej znovu otevřít. Šablony zůstávají v zařízení, dokud nejsou odstraněny. Tato verze zásad popisuje také <strong>standardní hodnoty</strong> a <strong>kontakty pracoviště</strong>, které aplikace uchovává a které předchozí verze neuváděla. Stejně jako dříve se nic z toho nedostane ke správci.</p>
+    </div>
 
     <div class="sintesi">
       <h3 style="margin-top: 0">Stručně</h3>
       <p>rehabpro <strong>neshromažďuje osobní údaje</strong>. Nevyžaduje založení účtu, nemá server, neobsahuje žádný systém analýzy, statistiky, reklamy ani hlášení chyb a nemá žádné pole určené k identifikaci pacienta.</p>
-      <p>Program cvičení, který terapeut sestaví, zůstává <strong>v jeho zařízení</strong>. Nikomu se nepředává, a to ani správci.</p>
-      <p>Jedinou síťovou komunikaci aplikace provádí se společností Apple, aby ověřila, zda je předplatné aktivní. Tato komunikace <strong>nepřenáší</strong> program, cvičení ani žádný text napsaný terapeutem.</p>
+      <p>Program cvičení, který terapeut sestaví, uložené šablony a nastavení zůstávají <strong>v jeho zařízení</strong>. Aplikace je nepředává správci ani nikomu jinému: list tiskne nebo sdílí terapeut, a to s kým sám rozhodne.</p>
+      <p>Aplikace komunikuje po síti pouze se společností Apple, a to kvůli zobrazení, nákupu a ověření předplatného a případné žádosti o hodnocení. Tato komunikace <strong>nepřenáší</strong> program, šablony, cvičení ani žádný text, který terapeut v aplikaci napsal.</p>
     </div>
 
     <h2>1. Správce</h2>
@@ -115,18 +120,28 @@
     <h2>2. Jaké údaje aplikace zpracovává</h2>
     <p>rehabpro je nástroj, který fyzioterapeut používá k sestavení programu domácích cvičení a k předání vytištěného listu svému pacientovi. Údaje, s nimiž aplikace pracuje, jsou výhradně následující a všechny zůstávají v zařízení:</p>
     <ul>
-      <li><strong>vybraná cvičení</strong> z katalogu obsaženého v aplikaci, s dávkami, omezeními a poznámkami, které terapeut zapíše;</li>
+      <li><strong>rozpracovaný program</strong>: cvičení vybraná z katalogu obsaženého v aplikaci, s dávkami, omezeními a poznámkami, které terapeut napíše, a týdny případného deníku cvičení;</li>
+      <li><strong>programy uložené jako šablony</strong>: název o nejvýše 40 znacích zvolený terapeutem, cvičení, dávky, omezení a týdny deníku. <strong>Poznámky se do šablony nikdy neukládají</strong>;</li>
+      <li><strong>standardní hodnoty</strong>, které terapeut nastaví pro opakování, série, výdrž a frekvenci;</li>
+      <li><strong>kontakty pracoviště</strong>, nepovinné: jméno terapeuta nebo název pracoviště, telefon a e-mail. Tisknou se na listy, a dostanou se tedy k tomu, kdo je obdrží;</li>
       <li><strong>stav aktivace předplatného</strong>, jak jej sděluje společnost Apple.</li>
     </ul>
-    <p>Neexistuje a není zamýšleno žádné pole, jehož účelem by byla identifikace pacienta: žádné jméno, žádné datum narození, žádný kód, žádné volné záhlaví na úrovni programu. Nejde o volbu konfigurace, nýbrž o vlastnost produktu, kterou při každé změně ověřují automatické kontroly zdrojového kódu.</p>
+    <p>Neexistuje a neplánuje se žádné pole, jehož funkcí by bylo identifikovat pacienta: žádné jméno, žádné datum narození, žádný kód, žádné volné záhlaví tištěné na listu. Název šablony slouží terapeutovi k tomu, aby ji znovu našel, na listu se neobjevuje a vedle pole aplikace upozorňuje, že jméno pacienta tam nepatří. Nejde o volbu konfigurace, nýbrž o vlastnost produktu, kterou při každé změně ověřují automatické kontroly zdrojového kódu.</p>
 
     <h3>Zbytkové riziko, uvedené, nikoli zamlčené</h3>
-    <p>Některá pole, která terapeut vyplňuje, jsou <strong>volný text</strong>: hranice bolesti, zátěž a poznámka. Žádné z nich nežádá údaje o pacientovi a nic v aplikaci k tomu nevybízí. Terapeut však může z vlastní iniciativy zapsat jméno nebo jiný osobní údaj. Žádný produkt tomu nemůže zabránit.</p>
-    <p>Pokud k tomu dojde, zůstává tento text <strong>v zařízení terapeuta</strong> a nedostane se k nikomu jinému. Pro toto zpracování je <strong>správcem sám terapeut</strong>, v rámci své profesní činnosti a povinností, které již vůči svým pacientům má. Správce uvedený v těchto zásadách k těmto údajům nemá přístup, nepřijímá je a nemůže je získat.</p>
-    <p>Okolnosti, které toto riziko omezují, jsou tři a jsou ověřitelné: existuje <strong>vždy jen jeden program</strong>, vynulování je výslovné a úplné a aplikace neuchovává žádnou kopii exportovaného listu.</p>
+    <p>Některá pole, která terapeut vyplňuje, jsou <strong>volný text</strong>: omezení („Přestat, když“), rozsah pohybu, zátěž, poznámka a název šablony. Žádné z nich nežádá údaje o pacientovi a nic v aplikaci k tomu nevybízí. Terapeut však může z vlastní iniciativy zapsat jméno nebo jiný osobní údaj. Žádný produkt tomu nemůže zabránit.</p>
+    <p>Pokud k tomu dojde, zůstává tento text <strong>v zařízení terapeuta</strong>, a je-li napsán v poli listu, objeví se na výtiscích, které terapeut vytiskne nebo sdílí. Pro toto zpracování je <strong>správcem sám terapeut</strong>, v rámci své profesní činnosti a povinností, které již vůči svým pacientům má. Správce uvedený v těchto zásadách k těmto údajům nemá přístup, nepřijímá je a nemůže je získat.</p>
+    <p>Okolnosti, které toto riziko omezují, lze ověřit: existuje <strong>vždy jen jeden rozpracovaný program</strong>, který „Nový program“ zcela smaže; poznámka, tedy pole, kde se jméno ocitne nejspíše, <strong>se do šablon neukládá</strong>; a aplikace neuchovává žádnou kopii exportovaného listu.</p>
+    <p>Je třeba uvést i omezení: <strong>šablona si zachovává</strong> svůj název a texty omezení, rozsahu pohybu a zátěže a „Nový program“ <strong>ji nesmaže</strong>. Osobní údaj napsaný v některém z těchto polí zůstává v šabloně, dokud ji terapeut neodstraní.</p>
 
     <h2>3. Kde jsou údaje uloženy a jak dlouho</h2>
-    <p>V místním úložišti aplikace, v zařízení, a nikde jinde. Neexistují žádné servery, vzdálené zálohy ani cloudové služby provozované správcem. Údaje zůstávají uloženy, dokud terapeut program nevynuluje nebo aplikaci neodinstaluje; v obou případech jsou ze zařízení odstraněny.</p>
+    <p>V místním úložišti aplikace, v zařízení, a nikde jinde. Neexistují žádné servery, vzdálené zálohy ani cloudové služby provozované správcem. Doba uchování závisí na druhu údaje a rozhoduje o ní terapeut:</p>
+    <ul>
+      <li><strong>rozpracovaný program</strong> zůstává, dokud se nezahájí nový nebo se místo něj neotevře šablona;</li>
+      <li><strong>šablony</strong> zůstávají, dokud nejsou jednotlivě odstraněny v části „Uložené programy“;</li>
+      <li><strong>standardní hodnoty a kontakty</strong> zůstávají, dokud nejsou v nastavení změněny nebo vymazány.</li>
+    </ul>
+    <p>Odinstalování aplikace odstraní ze zařízení vše. Pokud by se soubor se šablonami ukázal jako nečitelný, aplikace jej ponechá beze změny a upozorní na to: v takovém případě jej odstraní pouze odinstalování.</p>
     <p>Má-li terapeut zapnuté zálohování na iCloud poskytované společností Apple, může být místní úložiště do této zálohy zahrnuto podle nastavení zařízení a <a href="https://www.apple.com/legal/privacy/it/" rel="noopener">zásad ochrany osobních údajů společnosti Apple</a>. Jde o zpracování probíhající mezi uživatelem a společností Apple, na kterém se správce nepodílí.</p>
 
     <h2>4. Žádné sledování</h2>
@@ -139,6 +154,7 @@
       <li>soubory cookie ani obdobné technologie.</li>
     </ul>
     <p>V prohlášení o ochraně soukromí připojeném k aplikaci správce společnosti Apple prohlašuje, že <strong>neshromažďuje žádnou kategorii údajů</strong> a <strong>neprovádí sledování</strong>.</p>
+    <p>Po vytištění nebo sdílení může aplikace požádat iOS o zobrazení <strong>žádosti společnosti Apple o hodnocení</strong>. O jejím zobrazení rozhoduje Apple, který také dostává odpověď; aplikace neví, zda bylo hodnocení odesláno. Recenze zveřejněná v App Storu je viditelná pro kohokoli, včetně správce, pod jménem, které si uživatel u společnosti Apple zvolil.</p>
 
     <h2>5. Předplatné a platby</h2>
     <p>Předplatné se kupuje <strong>prostřednictvím App Storu</strong>: prodávajícím je společnost Apple, která spravuje platbu, obnovení, případné zkušební období a žádosti o vrácení peněz. Správce <strong>nepřijímá ani nezpracovává</strong> údaje o platební kartě ani údaje o Apple účtu uživatele.</p>
@@ -147,7 +163,7 @@
       <li><strong>souhrnné zprávy o prodeji</strong>, které uvádějí, kolik aktivací proběhlo a v které zemi, aniž by umožňovaly identifikovat osobu;</li>
       <li><strong>případné souhrnné diagnostické údaje a údaje o pádech aplikace</strong>, a to pouze u uživatelů, kteří v nastavení svého zařízení zvolili sdílení analytických informací s vývojáři. Toto sdílení je volbou uživatele vůči společnosti Apple a lze je kdykoli odvolat v nastavení iOS.</li>
     </ul>
-    <p>Ověření, zda je předplatné aktivní, vyžaduje komunikaci mezi aplikací a společností Apple. Tato komunikace se týká výhradně práva k užívání: <strong>neprochází jí žádné údaje o programu, pacientovi ani katalogu</strong>, a i to ověřuje automatická kontrola zdrojového kódu.</p>
+    <p>Ověření, zda je předplatné aktivní, vyžaduje komunikaci mezi aplikací a společností Apple. Tato komunikace se týká výhradně práva na užívání: <strong>neprocházejí jí žádné údaje o programu, šablonách, pacientovi ani katalogu</strong>, a i to ověřuje automatická kontrola zdrojového kódu.</p>
 
     <h2>6. Právní základ a účel</h2>
     <p>U údajů, které zůstávají v zařízení, provádí zpracování terapeut pro svůj vlastní profesní účel a na vlastní odpovědnost. Správce uvedený v těchto zásadách neurčuje účel ani prostředky zpracování, kromě toho, že poskytuje nástroj.</p>
@@ -160,7 +176,7 @@
     <p>Nařízení (EU) 2016/679 přiznává právo na přístup, opravu, výmaz, omezení zpracování, vznesení námitky a přenositelnost (čl. 15–22). Je třeba přesně uvést, jak se zde uplatní:</p>
     <ul>
       <li><strong>vůči správci</strong>: jelikož správce neuchovává osobní údaje uživatelů ani jejich pacientů, není co poskytnout, opravit ani vymazat. Na žádost bude přesto odpovězeno, a odpověď bude tato.</li>
-      <li><strong>v zařízení</strong>: kontrola je přímá a okamžitá. Terapeut může program v aplikaci vynulovat nebo aplikaci odinstalovat, a dosáhnout tak úplného odstranění, aniž by o to musel kohokoli žádat.</li>
+      <li><strong>v zařízení</strong>: kontrola je přímá a okamžitá. Terapeut může zahájit nový program, odstranit šablony, vymazat standardní hodnoty a kontakty nebo aplikaci odinstalovat, a tím odstranit vše, aniž by o to musel kohokoli žádat.</li>
       <li><strong>vůči společnosti Apple</strong>: ohledně údajů o účtu, platbě a předplatném je třeba obrátit se na společnost Apple.</li>
     </ul>
     <p>Stížnost lze podat také u italského dozorového úřadu, kterým je <strong>Garante per la protezione dei dati personali</strong> (<a href="https://www.garanteprivacy.it" rel="noopener">garanteprivacy.it</a>).</p>
