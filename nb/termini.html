@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- DERIVED from the Italian termini.html of malfix/rehabpro-legal@7e0d0be06c323833ea667543a9ad2197eadc4632 (sha256 f09ed1ada9ddb994470db79e2e72ef79b5ad4c0fb10eaa67df900df37273f09b) by `node scripts/translate.mjs ingest nb legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
+<!-- DERIVED from the Italian termini.html of malfix/rehabpro-legal@9de5b41e6a95b9b6a5e07cf87d4f59737c08ef8c (sha256 dbb3ae6e712860979508df22b92b075d2973cc40464e3f131f391d5b4388dfd1) by `node scripts/translate.mjs ingest nb legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
 <html lang="nb">
   <head>
     <meta charset="utf-8" />
@@ -107,14 +107,16 @@
   <body>
     <h1>Vilkår og merknader for rehabpro</h1>
     <p class="non-rivista" style="border: 2px solid var(--accent); border-radius: 10px; padding: 12px 16px; margin: 0 0 26px; font-family: ui-sans-serif, -apple-system, sans-serif; font-size: 15px"><strong>Oversettelsen er ikke gjennomgått av en jurist. Ved avvik gjelder den italienske teksten.</strong> <a href="../termini.html">Originaltekst på italiensk</a></p>
-    <p class="meta">Sist oppdatert: 11. september 2026</p>
+    <p class="meta">Sist oppdatert: 28. desember 2026</p>
 
     <div class="clinica">
       <h2>Klinisk merknad</h2>
       <p>rehabpro er et <strong>verktøy for å sette sammen og skrive ut</strong>. Det er ikke medisinsk utstyr, stiller ingen diagnoser, foreslår ingen behandlinger og erstatter på ingen måte vurderingen til helsepersonell.</p>
       <p>Den <strong>kliniske vurderingen tilhører fullt ut fysioterapeuten</strong> som setter sammen programmet: valget av øvelser, doseringen av dem, grensene som skal overholdes, og egnetheten for den enkelte pasient er og forblir fysioterapeutens faglige beslutning, truffet under fysioterapeutens eget ansvar.</p>
-      <p>Appen fyller ikke ut og foreslår ikke noen doseverdi: feltene er tomme fra start som et bevisst designvalg, og det som ikke skrives, skrives ikke ut.</p>
+      <p>Appen foreslår ingen doseverdier. Feltene er tomme fra starten, bortsett fra <strong>standardverdiene fysioterapeuten selv har angitt</strong>: Disse foreslås for nye øvelser, er synlig atskilt og skrives ut først når fysioterapeuten har bekreftet dem. Det som ikke skrives eller bekreftes, skrives ikke ut.</p>
+      <p>Et <strong>program lagret som mal</strong> inneholder dosene og grensene som var valgt da det ble lagret. Før det gis til en annen pasient, må de vurderes på nytt for den personen.</p>
       <p><strong>Før et øvelsesark gis til en pasient</strong>, plikter fysioterapeuten å kontrollere at de valgte øvelsene, bevegelsesbeskrivelsene og de angitte grensene er egnet for den aktuelle personen og den aktuelle tilstanden. Beskrivelsestekstene i katalogen er hjelpemateriale for sammensetningen og utgjør ingen klinisk anvisning.</p>
+      <p><strong>Øvelsesbeskrivelsene er ikke gjennomgått av helsepersonell.</strong> På andre språk enn italiensk er de dessuten oversatt med verktøy for kunstig intelligens og er ikke gjennomgått av en oversetter. De må derfor leses i sin helhet før de utleveres.</p>
     </div>
 
     <h2>1. Bruksrett</h2>
@@ -131,17 +133,29 @@
     <ul>
       <li><strong>Automatisk fornyelse.</strong> Abonnementet fornyes automatisk ved utløpet av hver periode, med mindre det sies opp. Belastningen skjer på brukerens Apple-konto.</li>
       <li><strong>Prøveperiode.</strong> Årsplanen kan inkludere en gratis prøveperiode på <strong>én måned</strong>. Prøveperioden gis av Apple <strong>bare én gang per Apple-konto</strong>; når den utløper, fortsetter årsabonnementet mot betaling dersom det ikke er sagt opp.</li>
+      <li><strong>Andre tilbud.</strong> En plan kan ha redusert startpris eller godta en tilbudskode. Varighet, pris og vilkår er de som Apple viser før kjøpet bekreftes; deretter fortsetter planen til ordinær pris, med mindre den sies opp.</li>
       <li><strong>Oppsigelse.</strong> Skjer når som helst i innstillingene for Apple-kontoen (<em>Innstillinger → eget navn → Abonnementer</em>), senest tjuefire timer før utløpet av inneværende periode. Tilgangen fortsetter til slutten av perioden som allerede er betalt.</li>
       <li><strong>Bytte av plan.</strong> Overgang til en høyere plan får virkning umiddelbart, med forholdsmessig avregning håndtert av Apple; overgang til en lavere plan får virkning fra neste fornyelse.</li>
       <li><strong>Refusjon.</strong> Håndteres utelukkende av Apple, i henhold til Apples vilkår. Leverandøren har ikke myndighet til å gi refusjon.</li>
     </ul>
 
-    <h3>Hva som skjer hvis abonnementet ikke er aktivt</h3>
-    <p>Uten et aktivt abonnement er det ikke mulig å sette sammen et nytt program i appen eller å eksportere et program som allerede er satt sammen. Dette må sies tydelig, fordi det er et vilkår som gjelder arbeid som allerede er utført: et program som er satt sammen i prøve- eller abonnementsperioden, <strong>slettes ikke</strong>. Det forblir lagret på enheten, utilgjengelig, og kommer tilbake uendret i det øyeblikket abonnementet aktiveres igjen.</p>
-    <p>Øvelseskatalogen er fortsatt tilgjengelig. Ingen data fjernes fra enheten som følge av utløpet.</p>
+    <h3>Hva som krever abonnement, og hva som ikke gjør det</h3>
+    <p>Uten et aktivt abonnement er det mulig å:</p>
+    <ul>
+      <li>se i øvelseskatalogen;</li>
+      <li>sette sammen og endre et program;</li>
+      <li>lagre <strong>opptil tre</strong> programmer som maler.</li>
+    </ul>
+    <p>Et aktivt abonnement er nødvendig for å:</p>
+    <ul>
+      <li><strong>utlevere</strong> et program, det vil si skrive ut eller dele øvelsesarkene;</li>
+      <li>lagre nye maler når tre eller flere allerede er lagret.</li>
+    </ul>
+    <p>Når abonnementet utløper, <strong>slettes ingenting, og ingenting blir utilgjengelig</strong>: Det pågående programmet kan fortsatt endres, og alle maler som allerede er lagret, kan åpnes og slettes, også om det er flere enn tre.</p>
 
     <h2>3. Krav og funksjon</h2>
-    <p>rehabpro fungerer <strong>uten internettilkobling</strong> og krever ikke at det opprettes en konto. Tilkobling er bare nødvendig for kjøpet og for den periodiske kontrollen av abonnementet hos Apple.</p>
+    <p>rehabpro fungerer <strong>uten internettilkobling</strong> og krever ikke at det opprettes en konto. En tilkobling er bare nødvendig for kjøpet og for å kontrollere abonnementet hos Apple. Hvis abonnementet ikke kan kontrolleres ved utleveringen, ber appen om et nytt forsøk med tilkobling; programmet forblir uendret.</p>
+    <p>Programmer, maler og innstillinger lagres bare på enheten: Tilbyderen har ingen kopi av dem og <strong>kan ikke gjenopprette dem</strong> etter en avinstallering eller hvis enheten går tapt.</p>
     <p>Utskrift og deling av øvelsesarket skjer ved hjelp av funksjonene i enhetens operativsystem.</p>
 
     <h2>4. Behandling av data</h2>

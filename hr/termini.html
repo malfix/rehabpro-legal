@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- DERIVED from the Italian termini.html of malfix/rehabpro-legal@7e0d0be06c323833ea667543a9ad2197eadc4632 (sha256 f09ed1ada9ddb994470db79e2e72ef79b5ad4c0fb10eaa67df900df37273f09b) by `node scripts/translate.mjs ingest hr legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
+<!-- DERIVED from the Italian termini.html of malfix/rehabpro-legal@9de5b41e6a95b9b6a5e07cf87d4f59737c08ef8c (sha256 dbb3ae6e712860979508df22b92b075d2973cc40464e3f131f391d5b4388dfd1) by `node scripts/translate.mjs ingest hr legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
 <html lang="hr">
   <head>
     <meta charset="utf-8" />
@@ -107,14 +107,16 @@
   <body>
     <h1>Uvjeti i upozorenja aplikacije rehabpro</h1>
     <p class="non-rivista" style="border: 2px solid var(--accent); border-radius: 10px; padding: 12px 16px; margin: 0 0 26px; font-family: ui-sans-serif, -apple-system, sans-serif; font-size: 15px"><strong>Prijevod nije pregledao pravnik. U slučaju neslaganja mjerodavan je talijanski tekst.</strong> <a href="../termini.html">Izvorni tekst na talijanskom</a></p>
-    <p class="meta">Posljednje ažuriranje: 11. rujna 2026.</p>
+    <p class="meta">Zadnje ažuriranje: 28. prosinca 2026.</p>
 
     <div class="clinica">
       <h2>Kliničko upozorenje</h2>
       <p>rehabpro je <strong>alat za sastavljanje i ispis</strong>. Nije medicinski proizvod, ne postavlja dijagnoze, ne predlaže terapije i ni na koji način ne zamjenjuje procjenu zdravstvenog radnika.</p>
       <p><strong>Klinička prosudba u cijelosti pripada fizioterapeutu</strong> koji sastavlja program: odabir vježbi, njihovo doziranje, ograničenja kojih se treba pridržavati i prikladnost za pojedinog pacijenta jesu i ostaju njegova profesionalna odluka, donesena pod njegovom odgovornošću.</p>
-      <p>Aplikacija ne ispunjava i ne predlaže nikakvu vrijednost doze: polja su namjerno prazna na početku, a ono što nije upisano ne ispisuje se.</p>
+      <p>Aplikacija ne predlaže nijednu vrijednost doze. Polja su na početku prazna, osim <strong>standardnih vrijednosti koje je postavio sam fizioterapeut</strong>: one se predlažu kod novih vježbi, vidljivo su označene i ispisuju se tek nakon što ih fizioterapeut potvrdi. Što se ne napiše ili ne potvrdi, ne ispisuje se.</p>
+      <p><strong>Program spremljen kao predložak</strong> sadrži doze i ograničenja odabrana u trenutku spremanja. Prije predaje drugom pacijentu treba ih ponovno procijeniti za tu osobu.</p>
       <p><strong>Prije predaje kartice pacijentu</strong> fizioterapeut je dužan provjeriti jesu li odabrane vježbe, opisi pokreta i navedena ograničenja prikladni za tu osobu i to stanje. Opisni tekstovi uključeni u katalog pomoćni su materijal za sastavljanje i ne predstavljaju kliničku uputu.</p>
+      <p><strong>Opise vježbi nije pregledao zdravstveni djelatnik.</strong> Osim toga, na jezicima koji nisu talijanski prevedeni su alatima umjetne inteligencije i nije ih pregledao prevoditelj. Zato ih prije predaje treba pročitati u cijelosti.</p>
     </div>
 
     <h2>1. Licencija za korištenje</h2>
@@ -131,17 +133,29 @@
     <ul>
       <li><strong>Automatska obnova.</strong> Pretplata se automatski obnavlja na isteku svakog razdoblja, osim ako se ne otkaže. Terećenje se provodi na korisnikov Apple račun.</li>
       <li><strong>Probno razdoblje.</strong> Godišnji plan može uključivati besplatno probno razdoblje od <strong>mjesec dana</strong>. Apple odobrava probno razdoblje <strong>samo jednom po Apple računu</strong>; po njegovu isteku, ako pretplata nije otkazana, godišnja se pretplata nastavlja uz plaćanje.</li>
+      <li><strong>Ostale ponude.</strong> Plan može predviđati sniženu početnu cijenu ili prihvaćati kôd ponude. Trajanje, cijena i uvjeti oni su koje Apple prikaže prije potvrde kupnje; nakon toga plan se nastavlja po redovnoj cijeni, osim ako se otkaže.</li>
       <li><strong>Otkazivanje.</strong> Provodi se u bilo kojem trenutku u postavkama Apple računa (<em>Postavke → vlastito ime → Pretplate</em>), najmanje dvadeset i četiri sata prije isteka tekućeg razdoblja. Pristup se nastavlja do kraja već plaćenog razdoblja.</li>
       <li><strong>Promjena plana.</strong> Prijelaz na viši plan stupa na snagu odmah, uz razmjerno poravnanje kojim upravlja Apple; prijelaz na niži plan stupa na snagu od sljedeće obnove.</li>
       <li><strong>Povrat novca.</strong> Njime upravlja isključivo Apple, u skladu sa svojim uvjetima. Vlasnik nema ovlast odobravati povrate novca.</li>
     </ul>
 
-    <h3>Što se događa ako pretplata nije aktivna</h3>
-    <p>Bez aktivne pretplate aplikacija ne omogućuje sastavljanje novog programa ni izvoz već sastavljenog. To treba jasno reći, jer je riječ o uvjetu koji se odnosi na već obavljeni rad: program sastavljen tijekom probnog razdoblja ili pretplate <strong>ne briše se</strong>. Ostaje spremljen na uređaju, nedostupan, i vraća se netaknut u trenutku ponovne aktivacije pretplate.</p>
-    <p>Katalog vježbi i dalje se može pregledavati. Istek pretplate ne uzrokuje uklanjanje nijednog podatka s uređaja.</p>
+    <h3>Za što je pretplata potrebna, a za što nije</h3>
+    <p>Bez aktivne pretplate moguće je:</p>
+    <ul>
+      <li>pregledavati katalog vježbi;</li>
+      <li>sastaviti i mijenjati program;</li>
+      <li>spremiti <strong>do tri</strong> programa kao predloške.</li>
+    </ul>
+    <p>Aktivna pretplata potrebna je za:</p>
+    <ul>
+      <li><strong>predaju</strong> programa, odnosno ispis ili dijeljenje njegovih kartica;</li>
+      <li>spremanje novih predložaka kada su već spremljena tri ili više njih.</li>
+    </ul>
+    <p>Po isteku se <strong>ništa ne briše niti postaje nedostupno</strong>: program u tijeku i dalje se može mijenjati, a svi već spremljeni predlošci, čak i ako ih je više od tri, mogu se otvarati i brisati.</p>
 
     <h2>3. Zahtjevi i rad aplikacije</h2>
-    <p>rehabpro radi <strong>bez internetske veze</strong> i ne zahtijeva otvaranje korisničkog računa. Veza je potrebna samo za kupnju i za povremenu provjeru pretplate kod Applea.</p>
+    <p>rehabpro radi <strong>bez internetske veze</strong> i ne zahtijeva otvaranje korisničkog računa. Veza je potrebna samo za kupnju i za provjeru pretplate kod Applea. Ako se pretplata u trenutku predaje ne može provjeriti, aplikacija traži da se pokuša ponovno uz vezu; program ostaje netaknut.</p>
+    <p>Programi, predlošci i postavke čuvaju se samo na uređaju: pružatelj nema njihovu kopiju i <strong>ne može ih vratiti</strong> nakon deinstalacije ili gubitka uređaja.</p>
     <p>Ispis i dijeljenje kartice oslanjaju se na funkcije operacijskog sustava uređaja.</p>
 
     <h2>4. Obrada podataka</h2>

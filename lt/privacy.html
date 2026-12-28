@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- DERIVED from the Italian privacy.html of malfix/rehabpro-legal@7e0d0be06c323833ea667543a9ad2197eadc4632 (sha256 2032dde353a228e59ed229aa039d204bfdb4746db979a79c23f552669f5142f4) by `node scripts/translate.mjs ingest lt legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
+<!-- DERIVED from the Italian privacy.html of malfix/rehabpro-legal@9de5b41e6a95b9b6a5e07cf87d4f59737c08ef8c (sha256 704cddc84af8e085774d7b9def2d9ead5ee9cb04e9e988ac27d9470c467df7a8) by `node scripts/translate.mjs ingest lt legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
 <html lang="lt">
   <head>
     <meta charset="utf-8" />
@@ -99,13 +99,18 @@
   <body>
     <h1>rehabpro privatumo politika</h1>
     <p class="non-rivista" style="border: 2px solid var(--accent); border-radius: 10px; padding: 12px 16px; margin: 0 0 26px; font-family: ui-sans-serif, -apple-system, sans-serif; font-size: 15px"><strong>Vertimo nepatikrino teisininkas. Esant neatitikimų, viršenybę turi tekstas italų kalba.</strong> <a href="../privacy.html">Originalus tekstas italų kalba</a></p>
-    <p class="meta">Paskutinį kartą atnaujinta: 2026 m. rugsėjo 11 d.</p>
+    <p class="meta">Paskutinis atnaujinimas: 2026 m. gruodžio 28 d.</p>
+
+    <div class="sintesi">
+      <h3 style="margin-top: 0">Kas pasikeitė</h3>
+      <p>Nuo 2.1 versijos terapeutas gali <strong>išsaugoti programą kaip šabloną</strong> ir vėliau ją vėl atidaryti. Šablonai lieka įrenginyje, kol ištrinami. Šioje politikos versijoje aprašomos ir <strong>standartinės vertės</strong> bei <strong>klinikos kontaktai</strong>, kuriuos programėlė saugo ir kurių ankstesnė versija neišvardijo. Kaip ir anksčiau, niekas iš to nepasiekia duomenų valdytojo.</p>
+    </div>
 
     <div class="sintesi">
       <h3 style="margin-top: 0">Trumpai</h3>
       <p>rehabpro <strong>nerenka asmens duomenų</strong>. Ji nereikalauja kurti paskyros, neturi serverio, neturi jokios analizės, statistikos, reklamos ar klaidų pranešimo sistemos ir nenumato jokio lauko, skirto pacientui identifikuoti.</p>
-      <p>Terapeuto sudaryta pratimų programa lieka <strong>jo įrenginyje</strong>. Ji niekam neperduodama, įskaitant duomenų valdytoją.</p>
-      <p>Vienintelis tinklo ryšys, kurį užmezga programėlė, yra su Apple, siekiant patikrinti, ar prenumerata aktyvi. Šiuo ryšiu <strong>neperduodama</strong> nei programa, nei pratimai, nei joks terapeuto parašytas tekstas.</p>
+      <p>Terapeuto sudaryta pratimų programa, išsaugoti šablonai ir nustatymai lieka <strong>jo įrenginyje</strong>. Programėlė jų neperduoda nei duomenų valdytojui, nei kitiems: kortelę spausdina arba bendrina pats terapeutas su tuo, su kuo nusprendžia.</p>
+      <p>Programėlė tinkle bendrauja tik su „Apple“, kad parodytų, leistų įsigyti ir patikrintų prenumeratą, taip pat dėl galimo prašymo įvertinti. Šiuo ryšiu <strong>neperduodama</strong> nei programa, nei šablonai, nei pratimai, nei joks terapeuto programėlėje parašytas tekstas.</p>
     </div>
 
     <h2>1. Duomenų valdytojas</h2>
@@ -115,18 +120,28 @@
     <h2>2. Kokius duomenis tvarko programėlė</h2>
     <p>rehabpro yra priemonė, kuria kineziterapeutas sudaro namų pratimų programą ir įteikia savo pacientui atspausdintą jos kortelę. Programėlė tvarko tik šiuos duomenis, ir visi jie lieka įrenginyje:</p>
     <ul>
-      <li><strong>pasirinkti pratimai</strong> iš programėlėje esančio katalogo, su terapeuto įrašytomis dozėmis, ribomis ir pastabomis;</li>
+      <li><strong>dabartinė programa</strong>: iš programėlėje esančio katalogo pasirinkti pratimai su terapeuto parašytomis dozėmis, ribomis ir pastabomis bei galimo pratimų dienoraščio savaitės;</li>
+      <li><strong>kaip šablonai išsaugotos programos</strong>: terapeuto pasirinktas ne ilgesnis kaip 40 simbolių pavadinimas, pratimai, dozės, ribos ir dienoraščio savaitės. <strong>Pastabos niekada neišsaugomos</strong> šablone;</li>
+      <li><strong>standartinės vertės</strong>, kurias terapeutas nustato pakartojimams, serijoms, išlaikymo trukmei ir dažniui;</li>
+      <li><strong>klinikos kontaktai</strong>, neprivalomi: terapeuto vardas ar klinikos pavadinimas, telefonas ir el. paštas. Jie spausdinami kortelėse, todėl pasiekia tą, kas jas gauna;</li>
       <li><strong>prenumeratos aktyvavimo būsena</strong>, kaip ją praneša Apple.</li>
     </ul>
-    <p>Nėra ir nenumatyta jokio lauko, kurio paskirtis būtų identifikuoti pacientą: jokio vardo, jokios gimimo datos, jokio kodo, jokios laisvos antraštės programos lygmeniu. Tai ne konfigūracijos pasirinkimas, o produkto savybė, kurią po kiekvieno pakeitimo patikrina automatiniai šaltinio kodo patikrinimai.</p>
+    <p>Nėra ir nenumatyta jokio lauko, kurio paskirtis būtų nustatyti paciento tapatybę: jokio vardo, jokios gimimo datos, jokio kodo, jokios laisvos antraštės, spausdinamos kortelėje. Šablono pavadinimas padeda terapeutui jį vėl rasti, kortelėje jis nerodomas, o šalia lauko programėlė įspėja, kad paciento vardo ten rašyti nereikia. Tai ne konfigūracijos pasirinkimas, o produkto savybė, kurią po kiekvieno pakeitimo patikrina automatiniai šaltinio kodo patikrinimai.</p>
 
     <h3>Likutinė rizika – atskleista, o ne nutylėta</h3>
-    <p>Kai kurie terapeuto pildomi laukai yra <strong>laisvas tekstas</strong>: skausmo riba, krūvis ir pastaba. Nė vienas iš jų neprašo paciento duomenų, ir niekas programėlėje neragina jų įrašyti. Tačiau terapeutas savo iniciatyva gali juose įrašyti vardą ar kitus asmens duomenis. Jokis produktas negali to užkirsti.</p>
-    <p>Jei taip nutinka, tas tekstas lieka <strong>terapeuto įrenginyje</strong> ir nepasiekia niekieno kito. Šio tvarkymo atveju <strong>duomenų valdytojas yra pats terapeutas</strong>, vykdydamas savo profesinę veiklą ir laikydamasis pareigų, kurias jis jau turi savo pacientams. Šios politikos duomenų valdytojas neturi prieigos prie šių duomenų, jų negauna ir negali jų išgauti.</p>
-    <p>Šią riziką riboja trys patikrinamos aplinkybės: vienu metu yra <strong>tik viena programa</strong>, jos išvalymas yra aiškus ir visiškas, o programėlė nesaugo jokios eksportuotos kortelės kopijos.</p>
+    <p>Kai kurie terapeuto pildomi laukai yra <strong>laisvas tekstas</strong>: riba („Sustoti, kai“), amplitudė, krūvis, pastaba ir šablono pavadinimas. Nė vienas iš jų neprašo paciento duomenų, ir niekas programėlėje neragina jų įrašyti. Tačiau terapeutas savo iniciatyva gali juose įrašyti vardą ar kitus asmens duomenis. Jokis produktas negali to užkirsti.</p>
+    <p>Jei taip nutinka, tas tekstas lieka <strong>terapeuto įrenginyje</strong> ir, jei parašytas kortelės lauke, matomas egzemplioriuose, kuriuos terapeutas spausdina arba bendrina. Šio tvarkymo atveju <strong>duomenų valdytojas yra pats terapeutas</strong>, vykdydamas savo profesinę veiklą ir laikydamasis pareigų, kurias jis jau turi savo pacientams. Šios politikos duomenų valdytojas neturi prieigos prie šių duomenų, jų negauna ir negali jų išgauti.</p>
+    <p>Aplinkybes, kurios riboja šią riziką, galima patikrinti: vienu metu yra <strong>tik viena dabartinė programa</strong>, kurią „Nauja programa“ visiškai ištrina; pastaba, laukas, kuriame vardas atsidurtų labiausiai tikėtinai, <strong>šablonuose neišsaugoma</strong>; o programėlė nesaugo jokios eksportuotos kortelės kopijos.</p>
+    <p>Reikia nurodyti ir trūkumą: <strong>šablonas išsaugo</strong> savo pavadinimą ir ribos, amplitudės bei krūvio tekstus, o „Nauja programa“ <strong>jo neištrina</strong>. Viename iš šių laukų parašyti asmens duomenys lieka šablone, kol terapeutas jį ištrina.</p>
 
     <h2>3. Kur ir kiek laiko saugomi duomenys</h2>
-    <p>Vietinėje programėlės saugykloje, įrenginyje, ir niekur kitur. Nėra jokių duomenų valdytojo valdomų serverių, nuotolinių atsarginių kopijų ar debesijos paslaugų. Duomenys saugomi tol, kol terapeutas neišvalo programos arba nepašalina programėlės; abiem atvejais jie ištrinami iš įrenginio.</p>
+    <p>Vietinėje programėlės saugykloje, įrenginyje, ir niekur kitur. Nėra jokių duomenų valdytojo valdomų serverių, nuotolinių atsarginių kopijų ar debesijos paslaugų. Trukmė priklauso nuo duomenų, ir ją nusprendžia terapeutas:</p>
+    <ul>
+      <li><strong>dabartinė programa</strong> lieka, kol pradedama nauja arba vietoj jos atidaromas šablonas;</li>
+      <li><strong>šablonai</strong> lieka, kol po vieną ištrinami skiltyje „Išsaugotos programos“;</li>
+      <li><strong>standartinės vertės ir kontaktai</strong> lieka, kol nustatymuose pakeičiami arba išvalomi.</li>
+    </ul>
+    <p>Pašalinus programėlę, iš įrenginio pašalinama viskas. Jei šablonų failas pasirodytų neįskaitomas, programėlė jį palieka nepaliestą ir apie tai praneša: tokiu atveju jis pašalinamas tik pašalinus programėlę.</p>
     <p>Jei terapeutas yra įjungęs Apple teikiamą iCloud atsarginį kopijavimą, vietinė saugykla gali būti įtraukta į tą atsarginę kopiją pagal įrenginio nustatymus ir <a href="https://www.apple.com/legal/privacy/it/" rel="noopener">Apple privatumo politiką</a>. Tai tvarkymas, vykstantis tarp naudotojo ir Apple, su kuriuo duomenų valdytojas nesusijęs.</p>
 
     <h2>4. Jokio sekimo</h2>
@@ -139,6 +154,7 @@
       <li>slapukų ar lygiaverčių technologijų.</li>
     </ul>
     <p>Prie programėlės pridėtoje privatumo deklaracijoje duomenų valdytojas pareiškia Apple, kad <strong>nerenka jokios kategorijos duomenų</strong> ir <strong>nevykdo sekimo</strong>.</p>
+    <p>Po spausdinimo ar bendrinimo programėlė gali paprašyti „iOS“ parodyti <strong>„Apple“ prašymą įvertinti</strong>. Ar jį rodyti, sprendžia „Apple“, ji gauna ir atsakymą; programėlė nežino, ar įvertinimas pateiktas. „App Store“ paskelbtas atsiliepimas matomas visiems, taip pat ir duomenų valdytojui, su vardu, kurį naudotojas pasirinko „Apple“.</p>
 
     <h2>5. Prenumerata ir mokėjimai</h2>
     <p>Prenumerata perkama <strong>per App Store</strong>: pardavėja yra Apple, kuri tvarko mokėjimą, pratęsimą, galimą bandomąjį laikotarpį ir prašymus grąžinti pinigus. Duomenų valdytojas <strong>negauna ir netvarko</strong> nei mokėjimo kortelės duomenų, nei naudotojo Apple paskyros duomenų.</p>
@@ -147,7 +163,7 @@
       <li><strong>apibendrintas pardavimų ataskaitas</strong>, kuriose nurodoma, kiek aktyvavimų įvyko ir kurioje šalyje, tačiau pagal jas neįmanoma nustatyti asmens tapatybės;</li>
       <li><strong>galimus apibendrintus diagnostikos ir strigčių duomenis</strong>, ir tik apie tuos naudotojus, kurie savo įrenginio nustatymuose pasirinko dalytis analizės informacija su kūrėjais. Šis dalijimasis yra naudotojo pasirinkimas Apple atžvilgiu, kurį jis gali bet kada atšaukti iOS nustatymuose.</li>
     </ul>
-    <p>Norint patikrinti, ar prenumerata aktyvi, reikia ryšio tarp programėlės ir Apple. Šis ryšys susijęs tik su naudojimo teise: <strong>juo neperduodami jokie programos, paciento ar katalogo duomenys</strong>, ir tai taip pat patikrina automatinis šaltinio kodo patikrinimas.</p>
+    <p>Norint patikrinti, ar prenumerata aktyvi, reikia ryšio tarp programėlės ir Apple. Šis ryšys susijęs tik su teise naudotis: <strong>juo neperduodami jokie programos, šablonų, paciento ar katalogo duomenys</strong>, ir tai taip pat tikrinama automatine pirminio kodo patikra.</p>
 
     <h2>6. Teisinis pagrindas ir tikslai</h2>
     <p>Įrenginyje liekančius duomenis tvarko terapeutas savo profesiniu tikslu ir savo atsakomybe. Šios politikos duomenų valdytojas nenustato jų tvarkymo tikslų ar priemonių, išskyrus tai, kad pateikia priemonę.</p>
@@ -160,7 +176,7 @@
     <p>Reglamentas (ES) 2016/679 suteikia teisę susipažinti su duomenimis, teisę reikalauti ištaisyti, ištrinti duomenis, apriboti jų tvarkymą, teisę nesutikti ir teisę į duomenų perkeliamumą (15–22 straipsniai). Būtina tiksliai nurodyti, kaip jos taikomos šiuo atveju:</p>
     <ul>
       <li><strong>duomenų valdytojo atžvilgiu</strong>: kadangi jis neturi naudotojų ar jų pacientų asmens duomenų, nėra ko išgauti, ištaisyti ar ištrinti. Į prašymą vis tiek atsakoma, ir atsakymas bus būtent toks.</li>
-      <li><strong>įrenginyje</strong>: kontrolė yra tiesioginė ir nedelsiama. Terapeutas gali išvalyti programą programėlėje arba ją pašalinti ir taip visiškai ištrinti duomenis, nieko apie tai neprašydamas.</li>
+      <li><strong>įrenginyje</strong>: kontrolė yra tiesioginė ir nedelsiama. Terapeutas gali pradėti naują programą, ištrinti šablonus, išvalyti standartines vertes ir kontaktus arba, norėdamas pašalinti viską, pašalinti programėlę, ir dėl to nereikia į nieką kreiptis.</li>
       <li><strong>Apple atžvilgiu</strong>: dėl paskyros, mokėjimo ir prenumeratos duomenų reikia kreiptis į Apple.</li>
     </ul>
     <p>Skundą taip pat galima pateikti Italijos priežiūros institucijai – <strong>Garante per la protezione dei dati personali</strong> (<a href="https://www.garanteprivacy.it" rel="noopener">garanteprivacy.it</a>).</p>

@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- DERIVED from the Italian privacy.html of malfix/rehabpro-legal@7e0d0be06c323833ea667543a9ad2197eadc4632 (sha256 2032dde353a228e59ed229aa039d204bfdb4746db979a79c23f552669f5142f4) by `node scripts/translate.mjs ingest fr legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
+<!-- DERIVED from the Italian privacy.html of malfix/rehabpro-legal@9de5b41e6a95b9b6a5e07cf87d4f59737c08ef8c (sha256 704cddc84af8e085774d7b9def2d9ead5ee9cb04e9e988ac27d9470c467df7a8) by `node scripts/translate.mjs ingest fr legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
 <html lang="fr">
   <head>
     <meta charset="utf-8" />
@@ -99,13 +99,18 @@
   <body>
     <h1>Politique de confidentialité de rehabpro</h1>
     <p class="non-rivista" style="border: 2px solid var(--accent); border-radius: 10px; padding: 12px 16px; margin: 0 0 26px; font-family: ui-sans-serif, -apple-system, sans-serif; font-size: 15px"><strong>Traduction non relue par un juriste. En cas de divergence, le texte italien fait foi.</strong> <a href="../privacy.html">Texte original en italien</a></p>
-    <p class="meta">Dernière mise à jour : 11 septembre 2026</p>
+    <p class="meta">Dernière mise à jour : 28 décembre 2026</p>
+
+    <div class="sintesi">
+      <h3 style="margin-top: 0">Ce qui a changé</h3>
+      <p>À partir de la version 2.1, le thérapeute peut <strong>enregistrer un programme comme modèle</strong> et le rouvrir plus tard. Les modèles restent sur l’appareil tant qu’ils ne sont pas supprimés. Cette version de la politique décrit aussi les <strong>valeurs standard</strong> et les <strong>coordonnées du cabinet</strong>, que l’application conserve et que la version précédente ne mentionnait pas. Comme auparavant, rien de tout cela ne parvient au responsable du traitement.</p>
+    </div>
 
     <div class="sintesi">
       <h3 style="margin-top: 0">En résumé</h3>
       <p>rehabpro <strong>ne collecte aucune donnée à caractère personnel</strong>. Elle ne demande la création d’aucun compte, ne dispose d’aucun serveur, ne contient aucun système d’analyse, de statistiques, de publicité ou de signalement d’erreurs, et ne prévoit aucun champ destiné à identifier un patient.</p>
-      <p>Le programme d’exercices que le thérapeute compose reste <strong>sur son appareil</strong>. Il n’est transmis à personne, responsable du traitement compris.</p>
-      <p>La seule communication réseau qu’effectue l’application est adressée à Apple, afin de vérifier si l’abonnement est actif. Cette communication <strong>ne transporte</strong> ni le programme, ni les exercices, ni aucun texte rédigé par le thérapeute.</p>
+      <p>Le programme d’exercices que le thérapeute compose, les modèles qu’il enregistre et les réglages restent <strong>sur son appareil</strong>. L’application ne les transmet ni au responsable du traitement ni à d’autres : c’est le thérapeute qui imprime ou partage la fiche, avec qui il décide.</p>
+      <p>L’application ne communique sur le réseau qu’avec Apple, pour présenter, acheter et vérifier l’abonnement et pour l’éventuelle demande d’évaluation. Ces communications <strong>ne transportent</strong> ni le programme, ni les modèles, ni les exercices, ni aucun texte écrit par le thérapeute dans l’application.</p>
     </div>
 
     <h2>1. Responsable du traitement</h2>
@@ -115,18 +120,28 @@
     <h2>2. Données traitées par l’application</h2>
     <p>rehabpro est un outil qu’un kinésithérapeute utilise pour composer un programme d’exercices à domicile et en remettre une fiche imprimée à son patient. Les données que l’application gère sont exclusivement les suivantes, et elles restent toutes sur l’appareil :</p>
     <ul>
-      <li><strong>les exercices choisis</strong> dans le catalogue inclus dans l’application, avec les doses, les limites et les notes que le thérapeute rédige ;</li>
+      <li><strong>le programme en cours</strong> : les exercices choisis dans le catalogue inclus dans l’application, avec les doses, les limites et les notes que le thérapeute écrit, et les semaines de l’éventuel journal d’exercices ;</li>
+      <li><strong>les programmes enregistrés comme modèles</strong> : un nom de 40 caractères au maximum choisi par le thérapeute, les exercices, les doses, les limites et les semaines du journal. Les <strong>notes ne sont jamais enregistrées</strong> dans un modèle ;</li>
+      <li><strong>les valeurs standard</strong> que le thérapeute définit pour les répétitions, les séries, le temps de maintien et la fréquence ;</li>
+      <li><strong>les coordonnées du cabinet</strong>, facultatives : nom du thérapeute ou du cabinet, téléphone et e-mail. Elles sont imprimées sur les fiches et parviennent donc à qui les reçoit ;</li>
       <li><strong>l’état d’activation de l’abonnement</strong>, tel que communiqué par Apple.</li>
     </ul>
-    <p>Il n’existe, et il n’est prévu, aucun champ dont la fonction serait d’identifier un patient : aucun nom, aucune date de naissance, aucun code, aucun intitulé libre au niveau du programme. Il ne s’agit pas d’un choix de configuration mais d’une propriété du produit, vérifiée par des contrôles automatiques du code source à chaque modification.</p>
+    <p>Il n’existe, et il n’est prévu, aucun champ dont la fonction soit d’identifier un patient : aucun nom, aucune date de naissance, aucun code, aucun en-tête libre imprimé sur la fiche. Le nom d’un modèle sert au thérapeute à le retrouver, il ne figure pas sur la fiche et, à côté du champ, l’application avertit que le nom du patient ne doit pas y être écrit. Il ne s’agit pas d’un choix de configuration mais d’une propriété du produit, vérifiée par des contrôles automatiques du code source à chaque modification.</p>
 
     <h3>Le risque résiduel, déclaré plutôt que passé sous silence</h3>
-    <p>Certains champs que le thérapeute remplit sont du <strong>texte libre</strong> : la limite de douleur, la charge et la note. Aucun d’eux ne demande de données relatives à un patient, et rien dans l’application n’incite à en saisir. Un thérapeute peut toutefois, de sa propre initiative, y inscrire un nom ou une autre donnée à caractère personnel. Aucun produit ne peut l’empêcher.</p>
-    <p>Si cela se produit, ce texte reste <strong>sur l’appareil du thérapeute</strong> et ne parvient à personne d’autre. Pour ce traitement, le <strong>responsable du traitement est le thérapeute lui-même</strong>, dans le cadre de son activité professionnelle et des obligations qui lui incombent déjà envers ses patients. Le responsable de la présente politique n’a pas accès à ces données, ne les reçoit pas et ne peut pas les extraire.</p>
-    <p>Les circonstances qui limitent ce risque sont au nombre de trois et sont vérifiables : il n’existe <strong>qu’un seul programme à la fois</strong>, la réinitialisation est explicite et complète, et l’application ne conserve aucune copie de la fiche exportée.</p>
+    <p>Certains champs que le thérapeute remplit sont du <strong>texte libre</strong> : la limite (« S’arrêter quand »), l’amplitude, la charge, la note et le nom d’un modèle. Aucun d’eux ne demande de données relatives à un patient, et rien dans l’application n’incite à en saisir. Un thérapeute peut toutefois, de sa propre initiative, y inscrire un nom ou une autre donnée à caractère personnel. Aucun produit ne peut l’empêcher.</p>
+    <p>Si cela se produit, ce texte reste <strong>sur l’appareil du thérapeute</strong> et, s’il est écrit dans un champ de la fiche, il figure sur les exemplaires que le thérapeute imprime ou partage. Pour ce traitement, le <strong>responsable du traitement est le thérapeute lui-même</strong>, dans le cadre de son activité professionnelle et des obligations qui lui incombent déjà envers ses patients. Le responsable de la présente politique n’a pas accès à ces données, ne les reçoit pas et ne peut pas les extraire.</p>
+    <p>Les circonstances qui limitent ce risque sont vérifiables : il existe <strong>un seul programme en cours à la fois</strong>, que « Nouveau programme » efface entièrement ; la note, le champ où un nom a le plus de chances de se retrouver, <strong>n’est pas enregistrée dans les modèles</strong> ; et l’application ne conserve aucune copie de la fiche exportée.</p>
+    <p>Il faut aussi en dire la limite : <strong>un modèle conserve</strong> son nom et les textes de limite, d’amplitude et de charge, et « Nouveau programme » <strong>ne l’efface pas</strong>. Une donnée à caractère personnel écrite dans l’un de ces champs reste dans le modèle tant que le thérapeute ne le supprime pas.</p>
 
     <h2>3. Lieu et durée de conservation des données</h2>
-    <p>Dans le stockage local de l’application, sur l’appareil, et nulle part ailleurs. Il n’existe ni serveur, ni sauvegarde distante, ni service cloud géré par le responsable du traitement. Les données sont conservées jusqu’à ce que le thérapeute réinitialise le programme ou désinstalle l’application ; dans les deux cas, elles sont supprimées de l’appareil.</p>
+    <p>Dans le stockage local de l’application, sur l’appareil, et nulle part ailleurs. Il n’existe ni serveur, ni sauvegarde distante, ni service cloud géré par le responsable du traitement. La durée dépend de la donnée, et c’est le thérapeute qui en décide :</p>
+    <ul>
+      <li><strong>le programme en cours</strong> reste jusqu’à ce qu’un nouveau soit commencé ou qu’un modèle soit ouvert à sa place ;</li>
+      <li><strong>les modèles</strong> restent jusqu’à leur suppression, un par un, depuis « Programmes enregistrés » ;</li>
+      <li><strong>les valeurs standard et les coordonnées</strong> restent jusqu’à ce qu’elles soient modifiées ou effacées dans les réglages.</li>
+    </ul>
+    <p>La désinstallation de l’application supprime tout de l’appareil. Si le fichier des modèles s’avérait illisible, l’application le laisse intact et le signale : dans ce cas, seule la désinstallation le supprime.</p>
     <p>Si le thérapeute a activé la sauvegarde iCloud fournie par Apple, le stockage local peut être inclus dans cette sauvegarde conformément aux réglages de l’appareil et à la <a href="https://www.apple.com/legal/privacy/it/" rel="noopener">politique de confidentialité d’Apple</a>. Il s’agit d’un traitement qui a lieu entre l’utilisateur et Apple, auquel le responsable du traitement est étranger.</p>
 
     <h2>4. Absence de traçage</h2>
@@ -139,6 +154,7 @@
       <li>de cookies ou de technologies équivalentes.</li>
     </ul>
     <p>Dans la déclaration de confidentialité jointe à l’application, le responsable du traitement déclare à Apple <strong>ne collecter aucune catégorie de données</strong> et <strong>ne procéder à aucun traçage</strong>.</p>
+    <p>Après une impression ou un partage, l’application peut demander à iOS d’afficher la <strong>demande d’évaluation d’Apple</strong>. C’est Apple qui décide de l’afficher et qui reçoit la réponse ; l’application ne sait pas si une évaluation a été laissée. Un avis publié sur l’App Store est visible par tous, responsable du traitement compris, sous le nom choisi par l’utilisateur auprès d’Apple.</p>
 
     <h2>5. Abonnement et paiements</h2>
     <p>L’abonnement est souscrit <strong>par l’intermédiaire de l’App Store</strong> : le vendeur est Apple, qui gère le paiement, le renouvellement, l’éventuelle période d’essai et les demandes de remboursement. Le responsable du traitement <strong>ne reçoit ni ne traite</strong> les données de la carte de paiement ni les données du compte Apple de l’utilisateur.</p>
@@ -147,7 +163,7 @@
       <li><strong>des rapports de ventes agrégés</strong>, qui indiquent combien d’activations ont eu lieu et dans quel pays, sans permettre d’identifier une personne ;</li>
       <li><strong>le cas échéant, des données agrégées de diagnostic et de plantages</strong>, et uniquement pour les utilisateurs qui ont choisi de partager les informations d’analyse avec les développeurs dans les réglages de leur appareil. Ce partage est un choix de l’utilisateur à l’égard d’Apple, qu’il peut révoquer à tout moment dans les réglages d’iOS.</li>
     </ul>
-    <p>Vérifier si l’abonnement est actif nécessite une communication entre l’application et Apple. Cette communication porte exclusivement sur le droit d’utilisation : <strong>aucune donnée du programme, du patient ou du catalogue ne la traverse</strong>, et cela aussi est vérifié par un contrôle automatique du code source.</p>
+    <p>Vérifier si l’abonnement est actif nécessite une communication entre l’application et Apple. Cette communication porte exclusivement sur le droit d’utilisation : <strong>aucune donnée du programme, des modèles, du patient ou du catalogue n’y transite</strong>, et cela aussi est vérifié par un contrôle automatique du code source.</p>
 
     <h2>6. Base juridique et finalités</h2>
     <p>Pour les données qui restent sur l’appareil, le traitement est effectué par le thérapeute pour sa propre finalité professionnelle et sous sa propre responsabilité. Le responsable de la présente politique n’en détermine ni les finalités ni les moyens, au-delà de la fourniture de l’outil.</p>
@@ -160,7 +176,7 @@
     <p>Le règlement (UE) 2016/679 confère les droits d’accès, de rectification, d’effacement, de limitation, d’opposition et de portabilité (articles 15 à 22). Il convient de préciser comment ils s’appliquent ici :</p>
     <ul>
       <li><strong>à l’égard du responsable du traitement</strong> : celui-ci ne détenant aucune donnée à caractère personnel des utilisateurs ni de leurs patients, il n’y a rien à extraire, à rectifier ou à effacer. Toute demande reçoit néanmoins une réponse, et la réponse sera celle-ci.</li>
-      <li><strong>sur l’appareil</strong> : le contrôle est direct et immédiat. Le thérapeute peut réinitialiser le programme depuis l’application ou désinstaller celle-ci, et obtenir ainsi la suppression complète sans avoir à en faire la demande à quiconque.</li>
+      <li><strong>sur l’appareil</strong> : le contrôle est direct et immédiat. Le thérapeute peut commencer un nouveau programme, supprimer les modèles, effacer les valeurs standard et les coordonnées, ou désinstaller l’application pour une suppression complète, sans devoir en faire la demande à quiconque.</li>
       <li><strong>à l’égard d’Apple</strong> : pour les données du compte, du paiement et de l’abonnement, il convient de s’adresser à Apple.</li>
     </ul>
     <p>Il est également possible d’introduire une réclamation auprès de l’autorité de contrôle italienne, le <strong>Garante per la protezione dei dati personali</strong> (<a href="https://www.garanteprivacy.it" rel="noopener">garanteprivacy.it</a>).</p>
