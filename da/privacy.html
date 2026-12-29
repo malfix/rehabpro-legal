@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- DERIVED from the Italian privacy.html of malfix/rehabpro-legal@9de5b41e6a95b9b6a5e07cf87d4f59737c08ef8c (sha256 704cddc84af8e085774d7b9def2d9ead5ee9cb04e9e988ac27d9470c467df7a8) by `node scripts/translate.mjs ingest da legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
+<!-- DERIVED from the Italian privacy.html of malfix/rehabpro-legal@48468d1146082ca8a0bc56cf8234daae12ee0be6 (sha256 4c9c15fd311a2e5f33f424981d78bcc81f314006a7d75f414b77c4c10bf200f3) by `node scripts/translate.mjs ingest da legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
 <html lang="da">
   <head>
     <meta charset="utf-8" />
@@ -99,18 +99,19 @@
   <body>
     <h1>Privatlivspolitik for rehabpro</h1>
     <p class="non-rivista" style="border: 2px solid var(--accent); border-radius: 10px; padding: 12px 16px; margin: 0 0 26px; font-family: ui-sans-serif, -apple-system, sans-serif; font-size: 15px"><strong>Oversættelsen er ikke gennemgået af en jurist. I tilfælde af uoverensstemmelse har den italienske tekst forrang.</strong> <a href="../privacy.html">Originaltekst på italiensk</a></p>
-    <p class="meta">Senest opdateret: 28. december 2026</p>
+    <p class="meta">Senest opdateret: 29. december 2026</p>
 
     <div class="sintesi">
       <h3 style="margin-top: 0">Hvad der er ændret</h3>
+      <p>Fra version 2.2 kan terapeuten <strong>knytte et program til en patients navn</strong> og senere finde frem til, hvad der er udleveret og hvornår. Det er valgfrit. Disse data bliver på terapeutens enhed: den dataansvarlige modtager dem ikke og kan ikke læse dem. Til og med version 2.1 har applikationen intet felt til en patients navn.</p>
       <p>Fra version 2.1 kan terapeuten <strong>gemme et program som skabelon</strong> og åbne det igen senere. Skabelonerne bliver på enheden, indtil de slettes. Denne version af politikken beskriver også <strong>standardværdierne</strong> og <strong>klinikkens kontaktoplysninger</strong>, som applikationen gemmer, og som den tidligere version ikke nævnte. Som hidtil når intet af dette frem til den dataansvarlige.</p>
     </div>
 
     <div class="sintesi">
       <h3 style="margin-top: 0">Sammenfatning</h3>
-      <p>rehabpro <strong>indsamler ikke personoplysninger</strong>. Applikationen kræver ikke oprettelse af en konto, har ingen server, indeholder intet system til analyse, statistik, reklame eller fejlrapportering og har intet felt beregnet til at identificere en patient.</p>
-      <p>Det øvelsesprogram, terapeuten sammensætter, de gemte skabeloner og indstillingerne bliver <strong>på terapeutens enhed</strong>. Applikationen sender dem hverken til den dataansvarlige eller til andre: det er terapeuten, der udskriver eller deler øvelseskortet, med hvem terapeuten selv bestemmer.</p>
-      <p>Applikationen kommunikerer kun over nettet med Apple, for at vise, købe og kontrollere abonnementet og i forbindelse med en eventuel anmodning om en vurdering. Denne kommunikation <strong>indeholder ikke</strong> programmet, skabelonerne, øvelserne eller nogen tekst, som terapeuten har skrevet i applikationen.</p>
+      <p>rehabpro <strong>indsamler ikke personoplysninger</strong>. Applikationen kræver ikke oprettelse af en konto, har ingen server og indeholder intet system til analyse, statistik, reklame eller fejlrapportering. Hvis terapeuten noterer en patients navn, bliver dette navn og det, der er udleveret til patienten, på terapeutens enhed.</p>
+      <p>Det øvelsesprogram, terapeuten sammensætter, de gemte skabeloner, patienterne og indstillingerne bliver <strong>på terapeutens enhed</strong>. Applikationen sender dem hverken til den dataansvarlige eller til andre: det er terapeuten, der udskriver eller deler øvelseskortet, med hvem terapeuten selv bestemmer.</p>
+      <p>Applikationen kommunikerer kun over nettet med Apple, for at vise, købe og kontrollere abonnementet og i forbindelse med en eventuel anmodning om en vurdering. Denne kommunikation <strong>indeholder ikke</strong> programmet, skabelonerne, patienterne, øvelserne eller nogen tekst, som terapeuten har skrevet i applikationen.</p>
     </div>
 
     <h2>1. Dataansvarlig</h2>
@@ -122,27 +123,42 @@
     <ul>
       <li><strong>det igangværende program</strong>: øvelserne valgt fra kataloget i applikationen med de doser, grænser og noter, som terapeuten skriver, og ugerne i den eventuelle øvelsesdagbog;</li>
       <li><strong>programmer gemt som skabeloner</strong>: et navn på højst 40 tegn valgt af terapeuten, øvelserne, doserne, grænserne og dagbogens uger. <strong>Noter gemmes aldrig</strong> i en skabelon;</li>
+      <li><strong>patienterne og udleveringerne</strong>, som er valgfrie, fra version 2.2: det navn, terapeuten skriver eller henter fra en enkelt kontakt, og for hvert øvelseskort, der udskrives eller deles til den pågældende patient, øvelserne, doserne, grænserne, noterne, dagbogens uger, datoen, klokkeslættet, sproget, og om kortet er udskrevet eller delt. Tilsammen <strong>kan disse data afsløre oplysninger om helbred</strong>;</li>
       <li><strong>standardværdierne</strong>, som terapeuten angiver for gentagelser, sæt, holdetid og hyppighed;</li>
       <li><strong>klinikkens kontaktoplysninger</strong>, som er valgfrie: terapeutens eller klinikkens navn, telefon og e-mail. De udskrives på øvelseskortene og når derfor frem til den, der modtager dem;</li>
       <li><strong>abonnementets aktiveringsstatus</strong>, som meddelt af Apple.</li>
     </ul>
-    <p>Der findes ikke, og der er ikke planlagt, noget felt, som har til formål at identificere en patient: intet navn, ingen fødselsdato, ingen kode, ingen fri overskrift, der udskrives på øvelseskortet. En skabelons navn hjælper terapeuten med at finde den igen, vises ikke på øvelseskortet, og ved siden af feltet advarer applikationen om, at patientens navn ikke skal skrives der. Dette er ikke et konfigurationsvalg, men en egenskab ved produktet, som kontrolleres af automatiske kontroller af kildekoden ved hver ændring.</p>
+    <p>Om patienten beder applikationen <strong>kun om navnet</strong>: ingen fødselsdato, ingen kode, ingen kontaktoplysninger, ingen diagnose, ingen oplysninger om smerter eller om behandlingens forløb. Navnet <strong>vises ikke på øvelseskortet</strong> og heller ikke i den delte fils navn. For at hente det fra Kontakter åbner applikationen listen i iOS og modtager kun den valgte kontakt, hvorfra navnet gemmes: applikationen beder ikke om adgang til kontaktlisten.</p>
+    <p>En skabelons navn hjælper terapeuten med at finde den igen, vises ikke på øvelseskortet, og ved siden af feltet advarer applikationen om, at patientens navn ikke skal skrives der.</p>
+
+    <h3>Patienternes data: hvem der har ansvaret for dem</h3>
+    <p>For egne patienters data er <strong>terapeuten dataansvarlig</strong>: terapeuten fastlægger retsgrundlaget, informerer patienterne og bestemmer, hvor længe dataene skal opbevares. Den dataansvarlige for denne politik stiller værktøjet til rådighed, modtager ikke disse data og kan ikke læse, gendanne eller slette dem.</p>
 
     <h3>Den tilbageværende risiko, oplyst i stedet for fortiet</h3>
-    <p>Nogle felter, som terapeuten udfylder, er <strong>fritekst</strong>: grænsen (»Stop, når«), bevægeudslaget, belastningen, noten og en skabelons navn. Ingen af dem beder om oplysninger om en patient, og intet i applikationen opfordrer til det. En terapeut kan dog på eget initiativ skrive et navn eller en anden personoplysning i dem. Intet produkt kan forhindre det.</p>
+    <p>Nogle felter, som terapeuten udfylder, er <strong>fritekst</strong>: grænsen (»Stop, når«), bevægeudslaget, belastningen, noten og en skabelons navn. Ingen af dem beder om en patients navn, og intet i applikationen opfordrer til det. En terapeut kan dog på eget initiativ skrive et navn eller en anden personoplysning i dem. Intet produkt kan forhindre det.</p>
     <p>Hvis det sker, forbliver teksten <strong>på terapeutens enhed</strong> og fremgår, hvis den er skrevet i et felt på øvelseskortet, af de eksemplarer, terapeuten udskriver eller deler. For denne behandling er <strong>terapeuten selv dataansvarlig</strong> som led i sin erhvervsmæssige virksomhed og de forpligtelser, terapeuten allerede har over for sine patienter. Den dataansvarlige for denne politik har ikke adgang til disse data, modtager dem ikke og kan ikke udtrække dem.</p>
-    <p>De omstændigheder, der begrænser denne risiko, kan kontrolleres: der findes <strong>kun ét igangværende program ad gangen</strong>, som »Nyt program« sletter helt; noten, det felt, hvor et navn lettest havner, <strong>gemmes ikke i skabelonerne</strong>; og applikationen beholder ingen kopi af det eksporterede øvelseskort.</p>
-    <p>Begrænsningen skal også nævnes: <strong>en skabelon beholder</strong> sit navn og teksterne om grænse, bevægeudslag og belastning, og »Nyt program« <strong>sletter den ikke</strong>. En personoplysning, der er skrevet i et af disse felter, bliver i skabelonen, indtil terapeuten sletter den.</p>
+    <p>De omstændigheder, der begrænser denne risiko, kan kontrolleres: der findes <strong>kun ét igangværende program ad gangen</strong>, som »Nyt program« sletter helt; noten, det felt, hvor et navn lettest havner, <strong>gemmes ikke i skabelonerne</strong>; og hvis programmet ikke er knyttet til en patient, gemmer applikationen ikke det, der er udleveret.</p>
+    <p>Begrænsningen skal også nævnes: <strong>en skabelon beholder</strong> sit navn og teksterne om grænse, bevægeudslag og belastning, og »Nyt program« <strong>sletter den ikke</strong>. En personoplysning, der er skrevet i et af disse felter, bliver i skabelonen, indtil terapeuten sletter den. Hvis programmet er knyttet til en patient, <strong>beholder udleveringen også noterne</strong>, indtil terapeuten sletter den.</p>
 
     <h2>3. Hvor data opbevares, og hvor længe</h2>
     <p>I applikationens lokale lager på enheden og ingen andre steder. Der findes ingen servere, fjernsikkerhedskopier eller cloudtjenester, som den dataansvarlige driver. Hvor længe afhænger af oplysningen, og det er terapeuten, der bestemmer det:</p>
     <ul>
       <li><strong>det igangværende program</strong> bliver, indtil et nyt påbegyndes, eller en skabelon åbnes i stedet for det;</li>
       <li><strong>skabelonerne</strong> bliver, indtil de slettes én for én fra »Gemte programmer«;</li>
+      <li><strong>patienterne og udleveringerne</strong> bliver, indtil terapeuten sletter dem, én udlevering ad gangen eller en hel patient;</li>
       <li><strong>standardværdierne og kontaktoplysningerne</strong> bliver, indtil de ændres eller ryddes i indstillingerne.</li>
     </ul>
-    <p>Når applikationen afinstalleres, fjernes alt fra enheden. Hvis filen med skabelonerne viser sig at være ulæselig, lader applikationen den være urørt og gør opmærksom på det: i så fald fjernes den kun ved afinstallation.</p>
-    <p>Hvis terapeuten har aktiveret sikkerhedskopiering til iCloud fra Apple, kan det lokale lager indgå i denne sikkerhedskopi i overensstemmelse med enhedens indstillinger og <a href="https://www.apple.com/legal/privacy/it/" rel="noopener">Apples privatlivspolitik</a>. Der er tale om en behandling, der foregår mellem brugeren og Apple, og som den dataansvarlige ikke er part i.</p>
+    <p>Når applikationen afinstalleres, fjernes alt fra enheden. Hvis filen med skabelonerne eller en patients fil viser sig at være ulæselig, lader applikationen den være urørt og gør opmærksom på det: i så fald fjernes den kun ved afinstallation.</p>
+
+    <h3>Sådan beskyttes patienterne og udleveringerne</h3>
+    <ul>
+      <li>hvis der er indstillet en kode på enheden, er filerne <strong>krypteret af iOS</strong>, når enheden er låst. Uden en kode er de det ikke, og applikationen gør opmærksom på det;</li>
+      <li>listen åbnes med <strong>Face ID, Touch ID eller koden</strong>, så længe terapeuten ikke slår denne beskyttelse fra i indstillingerne;</li>
+      <li>de er <strong>undtaget fra sikkerhedskopier</strong> i iCloud og på computeren. Hvis enheden går tabt, går de også tabt, medmindre der findes en kopi, som terapeuten har eksporteret;</li>
+      <li>den <strong>eksporterede kopi</strong> er krypteret med en adgangskode, som terapeuten vælger, og som ingen, heller ikke den dataansvarlige, kan gendanne. Kopien ligger der, hvor terapeuten beslutter at lægge den, og fra det øjeblik er det terapeuten, der har ansvaret for at opbevare den.</li>
+    </ul>
+    <h3>Sikkerhedskopiering til iCloud</h3>
+    <p>Hvis terapeuten har aktiveret sikkerhedskopiering til iCloud fra Apple, kan det lokale lager indgå i denne sikkerhedskopi, <strong>undtagen patienterne og udleveringerne</strong>, i overensstemmelse med enhedens indstillinger og <a href="https://www.apple.com/legal/privacy/it/" rel="noopener">Apples privatlivspolitik</a>. Der er tale om en behandling, der foregår mellem brugeren og Apple, og som den dataansvarlige ikke er part i.</p>
 
     <h2>4. Ingen sporing</h2>
     <p>rehabpro indeholder ikke, heller ikke i deaktiveret form:</p>
@@ -150,7 +166,7 @@
       <li>systemer til statistik, brugsanalyse eller telemetri;</li>
       <li>værktøjer til automatisk fejlrapportering;</li>
       <li>reklame-id'er, reklame, profilering eller automatiske afgørelser;</li>
-      <li>adgang til kameraet eller fotobiblioteket;</li>
+      <li>adgang til kameraet, fotobiblioteket eller hele kontaktlisten;</li>
       <li>cookies eller tilsvarende teknologier.</li>
     </ul>
     <p>I den privatlivserklæring, der ledsager applikationen, erklærer den dataansvarlige over for Apple <strong>ikke at indsamle nogen kategori af data</strong> og <strong>ikke at foretage sporing</strong>.</p>
@@ -176,7 +192,8 @@
     <p>Forordning (EU) 2016/679 giver ret til indsigt, berigtigelse, sletning, begrænsning, indsigelse og dataportabilitet (artikel 15–22). Det skal præciseres, hvordan de finder anvendelse her:</p>
     <ul>
       <li><strong>over for den dataansvarlige</strong>: da den dataansvarlige ikke er i besiddelse af personoplysninger om brugerne eller om brugernes patienter, er der intet at udtrække, berigtige eller slette. En anmodning besvares ikke desto mindre, og svaret vil være dette.</li>
-      <li><strong>på enheden</strong>: kontrollen er direkte og øjeblikkelig. Terapeuten kan påbegynde et nyt program, slette skabelonerne, rydde standardværdier og kontaktoplysninger eller afinstallere applikationen for at fjerne alt uden at skulle anmode nogen om det.</li>
+      <li><strong>for patienterne</strong>: anmodningen skal rettes til terapeuten, som direkte i applikationen kan se oplysningerne, rette navnet, slette en udlevering eller slette patienten.</li>
+      <li><strong>på enheden</strong>: kontrollen er direkte og øjeblikkelig. Terapeuten kan påbegynde et nyt program, slette skabelonerne, udleveringerne og patienterne, rydde standardværdier og kontaktoplysninger eller afinstallere applikationen for at fjerne alt uden at skulle anmode nogen om det.</li>
       <li><strong>over for Apple</strong>: vedrørende data om kontoen, betalingen og abonnementet skal henvendelse rettes til Apple.</li>
     </ul>
     <p>Der kan også indgives klage til den italienske tilsynsmyndighed, <strong>Garante per la protezione dei dati personali</strong> (<a href="https://www.garanteprivacy.it" rel="noopener">garanteprivacy.it</a>).</p>
@@ -186,7 +203,7 @@
     </ul>
 
     <h2>9. Applikationens målgruppe</h2>
-    <p>rehabpro er beregnet til sundhedspersoner. Den henvender sig ikke til mindreårige og behandler ikke bevidst oplysninger om mindreårige.</p>
+    <p>rehabpro er beregnet til sundhedspersoner og henvender sig ikke til mindreårige. Applikationen spørger ikke om patienternes alder: hvis en patient er mindreårig, påhviler det terapeuten at overholde de regler, der gælder for den pågældende.</p>
 
     <h2>10. Ændringer af denne politik</h2>
     <p>Eventuelle ændringer offentliggøres på denne side med en ny opdateringsdato. Hvis en ændring vedrører arten af de behandlede data, vil det blive fremhævet øverst på siden.</p>

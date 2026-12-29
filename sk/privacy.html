@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- DERIVED from the Italian privacy.html of malfix/rehabpro-legal@9de5b41e6a95b9b6a5e07cf87d4f59737c08ef8c (sha256 704cddc84af8e085774d7b9def2d9ead5ee9cb04e9e988ac27d9470c467df7a8) by `node scripts/translate.mjs ingest sk legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
+<!-- DERIVED from the Italian privacy.html of malfix/rehabpro-legal@48468d1146082ca8a0bc56cf8234daae12ee0be6 (sha256 4c9c15fd311a2e5f33f424981d78bcc81f314006a7d75f414b77c4c10bf200f3) by `node scripts/translate.mjs ingest sk legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
 <html lang="sk">
   <head>
     <meta charset="utf-8" />
@@ -99,18 +99,19 @@
   <body>
     <h1>Zásady ochrany osobných údajov aplikácie rehabpro</h1>
     <p class="non-rivista" style="border: 2px solid var(--accent); border-radius: 10px; padding: 12px 16px; margin: 0 0 26px; font-family: ui-sans-serif, -apple-system, sans-serif; font-size: 15px"><strong>Preklad neskontroloval právnik. V prípade rozporu má prednosť taliansky text.</strong> <a href="../privacy.html">Pôvodný text v taliančine</a></p>
-    <p class="meta">Posledná aktualizácia: 28. decembra 2026</p>
+    <p class="meta">Posledná aktualizácia: 29. decembra 2026</p>
 
     <div class="sintesi">
       <h3 style="margin-top: 0">Čo sa zmenilo</h3>
+      <p>Od verzie 2.2 môže terapeut <strong>spojiť program s menom pacienta</strong> a neskôr dohľadať, čo odovzdal a kedy. Je to nepovinné. Tieto údaje zostávajú v jeho zariadení: prevádzkovateľ ich nedostáva a nemôže ich čítať. Do verzie 2.1 vrátane nemá aplikácia žiadne pole na meno pacienta.</p>
       <p>Od verzie 2.1 môže terapeut <strong>uložiť program ako šablónu</strong> a neskôr ho znova otvoriť. Šablóny zostávajú v zariadení, kým nie sú odstránené. Táto verzia zásad opisuje aj <strong>štandardné hodnoty</strong> a <strong>kontakty ambulancie</strong>, ktoré aplikácia uchováva a ktoré predchádzajúca verzia neuvádzala. Rovnako ako predtým sa nič z toho nedostane k prevádzkovateľovi.</p>
     </div>
 
     <div class="sintesi">
       <h3 style="margin-top: 0">Zhrnutie</h3>
-      <p>rehabpro <strong>nezhromažďuje osobné údaje</strong>. Nevyžaduje vytvorenie účtu, nemá server, neobsahuje žiadny systém analýzy, štatistiky, reklamy ani hlásenia chýb a neobsahuje žiadne pole určené na identifikáciu pacienta.</p>
-      <p>Program cvičení, ktorý terapeut zostaví, uložené šablóny a nastavenia zostávajú <strong>v jeho zariadení</strong>. Aplikácia ich neodovzdáva prevádzkovateľovi ani nikomu inému: kartu tlačí alebo zdieľa terapeut, a to s kým sám rozhodne.</p>
-      <p>Aplikácia komunikuje po sieti iba so spoločnosťou Apple, a to pre zobrazenie, nákup a overenie predplatného a pre prípadnú žiadosť o hodnotenie. Táto komunikácia <strong>neprenáša</strong> program, šablóny, cvičenia ani žiadny text, ktorý terapeut v aplikácii napísal.</p>
+      <p>rehabpro <strong>nezhromažďuje osobné údaje</strong>. Nevyžaduje vytvorenie účtu, nemá server, neobsahuje žiadny systém analýzy, štatistiky, reklamy ani hlásenia chýb. Ak si terapeut poznačí meno pacienta, toto meno aj to, čo bolo pacientovi odovzdané, zostáva v zariadení terapeuta.</p>
+      <p>Program cvičení, ktorý terapeut zostaví, šablóny, ktoré uloží, pacienti a nastavenia zostávajú <strong>v jeho zariadení</strong>. Aplikácia ich neodovzdáva prevádzkovateľovi ani nikomu inému: kartu tlačí alebo zdieľa terapeut, a to s kým sám rozhodne.</p>
+      <p>Aplikácia komunikuje po sieti iba so spoločnosťou Apple, a to na zobrazenie, nákup a overenie predplatného a pre prípadnú žiadosť o hodnotenie. Táto komunikácia <strong>neprenáša</strong> program, šablóny, pacientov, cvičenia ani žiadny text, ktorý terapeut v aplikácii napísal.</p>
     </div>
 
     <h2>1. Prevádzkovateľ</h2>
@@ -122,27 +123,42 @@
     <ul>
       <li><strong>rozpracovaný program</strong>: cvičenia vybrané z katalógu obsiahnutého v aplikácii, s dávkami, obmedzeniami a poznámkami, ktoré terapeut napíše, a týždne prípadného denníka cvičení;</li>
       <li><strong>programy uložené ako šablóny</strong>: názov s najviac 40 znakmi zvolený terapeutom, cvičenia, dávky, obmedzenia a týždne denníka. <strong>Poznámky sa do šablóny nikdy neukladajú</strong>;</li>
+      <li><strong>pacienti a odovzdania</strong>, nepovinne, od verzie 2.2: meno, ktoré terapeut napíše alebo prevezme z jedného kontaktu, a pri každej karte vytlačenej alebo zdieľanej pre daného pacienta cvičenia, dávky, obmedzenia, poznámky, týždne denníka, dátum, čas, jazyk a to, či bola vytlačená alebo zdieľaná. Spolu môžu tieto údaje <strong>vypovedať o zdravotnom stave</strong>;</li>
       <li><strong>štandardné hodnoty</strong>, ktoré terapeut nastaví pre opakovania, série, výdrž a frekvenciu;</li>
       <li><strong>kontakty ambulancie</strong>, nepovinné: meno terapeuta alebo názov ambulancie, telefón a e-mail. Tlačia sa na karty, a dostanú sa teda k tomu, kto ich dostane;</li>
       <li><strong>stav aktivácie predplatného</strong>, ako ho oznámi spoločnosť Apple.</li>
     </ul>
-    <p>Neexistuje a neplánuje sa žiadne pole, ktorého funkciou by bolo identifikovať pacienta: žiadne meno, žiadny dátum narodenia, žiadny kód, žiadne voľné záhlavie tlačené na karte. Názov šablóny slúži terapeutovi na to, aby ju znova našiel, na karte sa neobjavuje a vedľa poľa aplikácia upozorňuje, že meno pacienta tam nepatrí. Nejde o voľbu nastavenia, ale o vlastnosť produktu, ktorú pri každej zmene overujú automatické kontroly zdrojového kódu.</p>
+    <p>O pacientovi aplikácia žiada <strong>iba meno</strong>: žiadny dátum narodenia, žiadny kód, žiadny kontaktný údaj, žiadnu diagnózu, žiadny údaj o bolesti ani o priebehu liečby. Meno sa <strong>neobjavuje na karte</strong> ani v názve zdieľaného súboru. Na prevzatie mena z Kontaktov aplikácia otvorí zoznam systému iOS a dostane iba zvolený kontakt, z ktorého uchová meno: o prístup k adresáru nežiada.</p>
+    <p>Názov šablóny slúži terapeutovi na to, aby ju znova našiel, na karte sa neobjavuje a vedľa poľa aplikácia upozorňuje, že meno pacienta tam nepatrí.</p>
+
+    <h3>Údaje o pacientoch: kto za ne zodpovedá</h3>
+    <p>Pri údajoch o vlastných pacientoch je <strong>prevádzkovateľom terapeut</strong>: určuje právny základ ich spracúvania, informuje pacientov a rozhoduje, ako dlho ich uchovávať. Prevádzkovateľ uvedený v týchto zásadách poskytuje nástroj, tieto údaje nedostáva a nemôže ich čítať, obnoviť ani vymazať.</p>
 
     <h3>Zostatkové riziko, priznané namiesto zamlčania</h3>
-    <p>Niektoré polia, ktoré terapeut vypĺňa, sú <strong>voľný text</strong>: obmedzenie („Prestať, keď“), rozsah pohybu, záťaž, poznámka a názov šablóny. Žiadne z nich nežiada údaje o pacientovi a nič v aplikácii k tomu nenabáda. Terapeut však môže z vlastnej iniciatívy napísať do nich meno alebo iný osobný údaj. Žiadny produkt tomu nemôže zabrániť.</p>
+    <p>Niektoré polia, ktoré terapeut vypĺňa, sú <strong>voľný text</strong>: obmedzenie („Prestať, keď“), rozsah pohybu, záťaž, poznámka a názov šablóny. Žiadne z nich nežiada meno pacienta a nič v aplikácii k jeho zapísaniu nenabáda. Terapeut však môže z vlastnej iniciatívy napísať do nich meno alebo iný osobný údaj. Žiadny produkt tomu nemôže zabrániť.</p>
     <p>Ak k tomu dôjde, tento text zostáva <strong>v zariadení terapeuta</strong>, a ak je napísaný v poli karty, objaví sa na výtlačkoch, ktoré terapeut vytlačí alebo zdieľa. Pre toto spracúvanie je <strong>prevádzkovateľom samotný terapeut</strong>, v rámci svojej odbornej činnosti a povinností, ktoré mu už voči jeho pacientom prislúchajú. Prevádzkovateľ uvedený v týchto zásadách nemá k týmto údajom prístup, nedostáva ich a nemôže ich získať.</p>
-    <p>Okolnosti, ktoré toto riziko obmedzujú, možno overiť: existuje <strong>vždy iba jeden rozpracovaný program</strong>, ktorý „Nový program“ úplne vymaže; poznámka, teda pole, kde sa meno ocitne najskôr, <strong>sa do šablón neukladá</strong>; a aplikácia neuchováva žiadnu kópiu exportovanej karty.</p>
-    <p>Treba uviesť aj obmedzenie: <strong>šablóna si zachováva</strong> svoj názov a texty obmedzenia, rozsahu pohybu a záťaže a „Nový program“ <strong>ju nevymaže</strong>. Osobný údaj napísaný v niektorom z týchto polí zostáva v šablóne, kým ju terapeut neodstráni.</p>
+    <p>Okolnosti, ktoré toto riziko obmedzujú, možno overiť: existuje <strong>vždy iba jeden rozpracovaný program</strong>, ktorý „Nový program“ úplne vymaže; poznámka, teda pole, kde sa meno ocitne najskôr, <strong>sa do šablón neukladá</strong>; a ak program nie je priradený k pacientovi, aplikácia neuchováva to, čo bolo odovzdané.</p>
+    <p>Treba uviesť aj obmedzenie: <strong>šablóna si zachováva</strong> svoj názov a texty obmedzenia, rozsahu pohybu a záťaže a „Nový program“ <strong>ju nevymaže</strong>. Osobný údaj napísaný v niektorom z týchto polí zostáva v šablóne, kým ju terapeut neodstráni. Ak je program priradený k pacientovi, <strong>odovzdanie uchováva aj poznámky</strong>, kým toto odovzdanie terapeut neodstráni.</p>
 
     <h2>3. Kde sa údaje uchovávajú a ako dlho</h2>
     <p>V lokálnom úložisku aplikácie, v zariadení, a nikde inde. Neexistujú žiadne servery, vzdialené zálohy ani cloudové služby spravované prevádzkovateľom. Doba uchovávania závisí od druhu údaja a rozhoduje o nej terapeut:</p>
     <ul>
       <li><strong>rozpracovaný program</strong> zostáva, kým sa nezačne nový alebo sa namiesto neho neotvorí šablóna;</li>
       <li><strong>šablóny</strong> zostávajú, kým nie sú jednotlivo odstránené v časti „Uložené programy“;</li>
+      <li><strong>pacienti a odovzdania</strong> zostávajú, kým ich terapeut neodstráni, a to jednotlivé odovzdania po jednom, alebo celého pacienta;</li>
       <li><strong>štandardné hodnoty a kontakty</strong> zostávajú, kým nie sú v nastaveniach zmenené alebo vymazané.</li>
     </ul>
-    <p>Odinštalovanie aplikácie odstráni zo zariadenia všetko. Ak by sa súbor so šablónami ukázal ako nečitateľný, aplikácia ho ponechá nezmenený a upozorní na to: v takom prípade ho odstráni iba odinštalovanie.</p>
-    <p>Ak má terapeut zapnuté zálohovanie iCloud poskytované spoločnosťou Apple, lokálne úložisko môže byť do tejto zálohy zahrnuté podľa nastavení zariadenia a <a href="https://www.apple.com/legal/privacy/it/" rel="noopener">zásad ochrany osobných údajov spoločnosti Apple</a>. Ide o spracúvanie, ktoré prebieha medzi používateľom a spoločnosťou Apple a na ktorom sa prevádzkovateľ nepodieľa.</p>
+    <p>Odinštalovanie aplikácie odstráni zo zariadenia všetko. Ak by sa súbor so šablónami alebo súbor niektorého pacienta ukázal ako nečitateľný, aplikácia ho ponechá nezmenený a upozorní na to: v takom prípade ho odstráni iba odinštalovanie.</p>
+
+    <h3>Ako sú pacienti a odovzdania chránení</h3>
+    <ul>
+      <li>ak je v zariadení nastavený kód, súbory sú pri zamknutom zariadení <strong>zašifrované systémom iOS</strong>. Bez kódu zašifrované nie sú a aplikácia na to upozorní;</li>
+      <li>zoznam sa otvára pomocou <strong>Face ID, Touch ID alebo kódu</strong>, kým terapeut túto ochranu v nastaveniach nevypne;</li>
+      <li>sú <strong>vylúčení zo záloh</strong> na iCloude aj v počítači. Ak sa stratí zariadenie, stratia sa aj tieto údaje, s výnimkou kópie exportovanej terapeutom;</li>
+      <li><strong>exportovaná kópia</strong> je zašifrovaná heslom, ktoré zvolí terapeut a ktoré nikto, ani prevádzkovateľ, nemôže obnoviť. Kópia sa nachádza tam, kam sa ju terapeut rozhodne umiestniť, a od tej chvíle ju opatruje on.</li>
+    </ul>
+    <h3>Zálohovanie iCloud</h3>
+    <p>Ak má terapeut zapnuté zálohovanie iCloud poskytované spoločnosťou Apple, lokálne úložisko, <strong>s výnimkou pacientov a odovzdaní</strong>, môže byť do tejto zálohy zahrnuté podľa nastavení zariadenia a <a href="https://www.apple.com/legal/privacy/it/" rel="noopener">zásad ochrany osobných údajov spoločnosti Apple</a>. Ide o spracúvanie, ktoré prebieha medzi používateľom a spoločnosťou Apple a na ktorom sa prevádzkovateľ nepodieľa.</p>
 
     <h2>4. Absencia sledovania</h2>
     <p>rehabpro neobsahuje, a to ani v deaktivovanej podobe:</p>
@@ -150,7 +166,7 @@
       <li>systémy štatistiky, analýzy používania ani telemetrie;</li>
       <li>nástroje automatického hlásenia chýb;</li>
       <li>reklamné identifikátory, reklamu, profilovanie ani automatizované rozhodovanie;</li>
-      <li>prístup k fotoaparátu ani ku knižnici fotografií;</li>
+      <li>prístup k fotoaparátu, ku knižnici fotografií ani k celému adresáru kontaktov;</li>
       <li>súbory cookie ani rovnocenné technológie.</li>
     </ul>
     <p>V údajoch o ochrane súkromia priložených k aplikácii prevádzkovateľ spoločnosti Apple deklaruje, že <strong>nezhromažďuje žiadnu kategóriu údajov</strong> a <strong>nevykonáva sledovanie</strong>.</p>
@@ -176,7 +192,8 @@
     <p>Nariadenie (EÚ) 2016/679 priznáva právo na prístup, opravu, vymazanie, obmedzenie spracúvania, právo namietať a právo na prenosnosť (čl. 15 – 22). Je potrebné presne uviesť, ako sa tu uplatňujú:</p>
     <ul>
       <li><strong>voči prevádzkovateľovi</strong>: keďže nemá žiadne osobné údaje používateľov ani ich pacientov, nie je čo získať, opraviť ani vymazať. Na žiadosť sa napriek tomu odpovie, a odpoveď bude práve táto.</li>
-      <li><strong>v zariadení</strong>: kontrola je priama a okamžitá. Terapeut môže začať nový program, odstrániť šablóny, vymazať štandardné hodnoty a kontakty alebo aplikáciu odinštalovať, a tým odstrániť všetko, bez toho, aby o to musel niekoho žiadať.</li>
+      <li><strong>pre pacientov</strong>: so žiadosťou sa treba obrátiť na terapeuta, ktorý môže priamo v aplikácii údaje zobraziť, opraviť meno, odstrániť odovzdanie alebo odstrániť pacienta.</li>
+      <li><strong>v zariadení</strong>: kontrola je priama a okamžitá. Terapeut môže začať nový program, odstrániť šablóny, odovzdania a pacientov, vymazať štandardné hodnoty a kontakty alebo aplikáciu odinštalovať, a tým odstrániť všetko, bez toho, aby o to musel niekoho žiadať.</li>
       <li><strong>voči spoločnosti Apple</strong>: v súvislosti s údajmi o účte, platbe a predplatnom je potrebné obrátiť sa na spoločnosť Apple.</li>
     </ul>
     <p>Sťažnosť možno podať aj na taliansky dozorný orgán, ktorým je <strong>Garante per la protezione dei dati personali</strong> (<a href="https://www.garanteprivacy.it" rel="noopener">garanteprivacy.it</a>).</p>
@@ -186,7 +203,7 @@
     </ul>
 
     <h2>9. Komu je aplikácia určená</h2>
-    <p>rehabpro je určená zdravotníckym pracovníkom. Nie je určená maloletým a vedome nespracúva údaje maloletých.</p>
+    <p>rehabpro je určená zdravotníckym pracovníkom a nie je určená maloletým. Na vek pacientov sa nepýta: ak je pacient maloletý, prislúcha terapeutovi dodržiavať pravidlá, ktoré sa na pacienta vzťahujú.</p>
 
     <h2>10. Zmeny týchto zásad</h2>
     <p>Prípadné zmeny budú zverejnené na tejto stránke s novým dátumom aktualizácie. Ak by sa zmena týkala povahy spracúvaných údajov, bude to zreteľne uvedené na začiatku.</p>

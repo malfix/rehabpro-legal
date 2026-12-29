@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- DERIVED from the Italian privacy.html of malfix/rehabpro-legal@9de5b41e6a95b9b6a5e07cf87d4f59737c08ef8c (sha256 704cddc84af8e085774d7b9def2d9ead5ee9cb04e9e988ac27d9470c467df7a8) by `node scripts/translate.mjs ingest hr legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
+<!-- DERIVED from the Italian privacy.html of malfix/rehabpro-legal@48468d1146082ca8a0bc56cf8234daae12ee0be6 (sha256 4c9c15fd311a2e5f33f424981d78bcc81f314006a7d75f414b77c4c10bf200f3) by `node scripts/translate.mjs ingest hr legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
 <html lang="hr">
   <head>
     <meta charset="utf-8" />
@@ -99,18 +99,19 @@
   <body>
     <h1>Obavijest o privatnosti aplikacije rehabpro</h1>
     <p class="non-rivista" style="border: 2px solid var(--accent); border-radius: 10px; padding: 12px 16px; margin: 0 0 26px; font-family: ui-sans-serif, -apple-system, sans-serif; font-size: 15px"><strong>Prijevod nije pregledao pravnik. U slučaju neslaganja mjerodavan je talijanski tekst.</strong> <a href="../privacy.html">Izvorni tekst na talijanskom</a></p>
-    <p class="meta">Zadnje ažuriranje: 28. prosinca 2026.</p>
+    <p class="meta">Zadnje ažuriranje: 29. prosinca 2026.</p>
 
     <div class="sintesi">
       <h3 style="margin-top: 0">Što se promijenilo</h3>
+      <p>Od verzije 2.2 terapeut može <strong>povezati program s imenom pacijenta</strong> i kasnije ponovno pronaći što je predao i kada. To nije obvezno. Ti podaci ostaju na njegovu uređaju: voditelj obrade ih ne prima i ne može ih čitati. Do verzije 2.1 aplikacija ne predviđa nijedno polje za ime pacijenta.</p>
       <p>Od verzije 2.1 terapeut može <strong>spremiti program kao predložak</strong> i kasnije ga ponovno otvoriti. Predlošci ostaju na uređaju dok se ne izbrišu. Ova verzija obavijesti opisuje i <strong>standardne vrijednosti</strong> i <strong>kontakt podatke ordinacije</strong>, koje aplikacija čuva, a koje prethodna verzija nije navodila. Kao i prije, ništa od toga ne dopire do voditelja obrade.</p>
     </div>
 
     <div class="sintesi">
       <h3 style="margin-top: 0">Ukratko</h3>
-      <p>rehabpro <strong>ne prikuplja osobne podatke</strong>. Ne traži otvaranje korisničkog računa, nema poslužitelj, ne sadrži nikakav sustav analitike, statistike, oglašavanja ili prijave pogrešaka te nema nijedno polje namijenjeno identifikaciji pacijenta.</p>
-      <p>Program vježbi koji terapeut sastavi, spremljeni predlošci i postavke ostaju <strong>na njegovu uređaju</strong>. Aplikacija ih ne prenosi ni voditelju obrade ni drugima: terapeut je taj koji ispisuje ili dijeli karticu, s kim sam odluči.</p>
-      <p>Aplikacija mrežom komunicira samo s Appleom, radi prikaza, kupnje i provjere pretplate te radi eventualnog zahtjeva za ocjenu. Ta komunikacija <strong>ne prenosi</strong> ni program, ni predloške, ni vježbe, ni ikakav tekst koji je terapeut napisao u aplikaciji.</p>
+      <p>rehabpro <strong>ne prikuplja osobne podatke</strong>. Ne traži otvaranje korisničkog računa, nema poslužitelj, ne sadrži nikakav sustav analitike, statistike, oglašavanja ili prijave pogrešaka. Ako terapeut zabilježi ime pacijenta, to ime i ono što je pacijentu predano ostaju na terapeutovu uređaju.</p>
+      <p>Program vježbi koji terapeut sastavi, predlošci koje spremi, pacijenti i postavke ostaju <strong>na njegovu uređaju</strong>. Aplikacija ih ne prenosi ni voditelju obrade ni drugima: terapeut je taj koji ispisuje ili dijeli karticu, s kim sam odluči.</p>
+      <p>Aplikacija mrežom komunicira samo s Appleom, radi prikaza, kupnje i provjere pretplate te radi eventualnog zahtjeva za ocjenu. Ta komunikacija <strong>ne prenosi</strong> ni program, ni predloške, ni pacijente, ni vježbe, ni ikakav tekst koji je terapeut napisao u aplikaciji.</p>
     </div>
 
     <h2>1. Voditelj obrade</h2>
@@ -122,27 +123,42 @@
     <ul>
       <li><strong>program u tijeku</strong>: vježbe odabrane iz kataloga uključenog u aplikaciju, s dozama, ograničenjima i napomenama koje terapeut napiše, te tjedni eventualnog dnevnika vježbi;</li>
       <li><strong>programi spremljeni kao predlošci</strong>: naziv od najviše 40 znakova koji odabere terapeut, vježbe, doze, ograničenja i tjedni dnevnika. <strong>Napomene se nikada ne spremaju</strong> u predložak;</li>
+      <li><strong>pacijenti i predaje</strong>, neobvezno, od verzije 2.2: ime koje terapeut upiše ili preuzme iz pojedinačnog kontakta te, za svaku karticu ispisanu ili podijeljenu za tog pacijenta, vježbe, doze, ograničenja, napomene, tjedni dnevnika, datum, vrijeme, jezik i podatak je li kartica ispisana ili podijeljena. Zajedno ti podaci <strong>mogu otkriti informacije o zdravlju</strong>;</li>
       <li><strong>standardne vrijednosti</strong> koje terapeut postavi za ponavljanja, serije, vrijeme zadržavanja i učestalost;</li>
       <li><strong>kontakt podaci ordinacije</strong>, neobvezni: ime terapeuta ili naziv ordinacije, telefon i e-pošta. Ispisuju se na karticama i stoga dopiru do onoga tko ih primi;</li>
       <li><strong>status aktivacije pretplate</strong>, kako ga dostavlja Apple.</li>
     </ul>
-    <p>Ne postoji, niti je predviđeno, ijedno polje čija bi funkcija bila identificirati pacijenta: ni ime, ni datum rođenja, ni šifra, ni slobodno zaglavlje ispisano na kartici. Naziv predloška služi terapeutu da ga ponovno pronađe, ne pojavljuje se na kartici, a uz polje aplikacija upozorava da se ime pacijenta ondje ne upisuje. To nije stvar postavki, nego svojstvo proizvoda, koje se pri svakoj izmjeni provjerava automatskim kontrolama izvornog koda.</p>
+    <p>O pacijentu aplikacija traži <strong>samo ime</strong>: ni datum rođenja, ni šifru, ni kontakt podatke, ni dijagnozu, ni podatke o boli ili tijeku liječenja. Ime se <strong>ne pojavljuje na kartici</strong> ni u nazivu podijeljene datoteke. Za preuzimanje imena iz Kontakata aplikacija otvara popis sustava iOS i prima samo odabrani kontakt, od kojeg čuva ime: ne traži pristup imeniku.</p>
+    <p>Naziv predloška služi terapeutu da ga ponovno pronađe, ne pojavljuje se na kartici, a uz polje aplikacija upozorava da se ime pacijenta ondje ne upisuje.</p>
+
+    <h3>Podaci o pacijentima: tko za njih odgovara</h3>
+    <p>Za podatke vlastitih pacijenata <strong>voditelj obrade je terapeut</strong>: on utvrđuje njihovu pravnu osnovu, informira pacijente i odlučuje koliko će ih dugo čuvati. Voditelj obrade iz ove obavijesti pruža alat, ne prima te podatke i ne može ih čitati, vratiti ni izbrisati.</p>
 
     <h3>Preostali rizik, naveden umjesto prešućen</h3>
-    <p>Neka polja koja terapeut ispunjava <strong>slobodan su tekst</strong>: ograničenje („Prekinuti kada”), opseg pokreta, opterećenje, napomena i naziv predloška. Nijedno od njih ne traži podatke o pacijentu i ništa ih u aplikaciji ne potiče. Terapeut ipak može, na vlastitu inicijativu, u njih upisati ime ili neki drugi osobni podatak. Nijedan proizvod to ne može spriječiti.</p>
+    <p>Neka polja koja terapeut ispunjava <strong>slobodan su tekst</strong>: ograničenje („Prekinuti kada”), opseg pokreta, opterećenje, napomena i naziv predloška. Nijedno od njih ne traži ime pacijenta i ništa u aplikaciji ne potiče na njegov upis. Terapeut ipak može, na vlastitu inicijativu, u njih upisati ime ili neki drugi osobni podatak. Nijedan proizvod to ne može spriječiti.</p>
     <p>Ako se to dogodi, taj tekst ostaje <strong>na terapeutovu uređaju</strong> i, ako je napisan u polju kartice, pojavljuje se na primjercima koje terapeut ispiše ili podijeli. Za tu obradu <strong>voditelj obrade je sam terapeut</strong>, u okviru svoje profesionalne djelatnosti i obveza koje već ima prema svojim pacijentima. Voditelj obrade iz ove obavijesti nema pristup tim podacima, ne prima ih i ne može ih izdvojiti.</p>
-    <p>Okolnosti koje ograničavaju taj rizik mogu se provjeriti: postoji <strong>samo jedan program u tijeku istodobno</strong>, koji „Novi program” u cijelosti briše; napomena, polje u kojem se ime najvjerojatnije može naći, <strong>ne sprema se u predloške</strong>; a aplikacija ne čuva nikakvu kopiju izvezene kartice.</p>
-    <p>Treba navesti i ograničenost: <strong>predložak čuva</strong> svoj naziv i tekstove ograničenja, opsega pokreta i opterećenja, a „Novi program” <strong>ga ne briše</strong>. Osobni podatak napisan u jednom od tih polja ostaje u predlošku dok ga terapeut ne izbriše.</p>
+    <p>Okolnosti koje ograničavaju taj rizik mogu se provjeriti: postoji <strong>samo jedan program u tijeku istodobno</strong>, koji „Novi program” u cijelosti briše; napomena, polje u kojem se ime najvjerojatnije može naći, <strong>ne sprema se u predloške</strong>; a ako program nije povezan s pacijentom, aplikacija ne čuva ono što je predano.</p>
+    <p>Treba navesti i ograničenost: <strong>predložak čuva</strong> svoj naziv i tekstove ograničenja, opsega pokreta i opterećenja, a „Novi program” <strong>ga ne briše</strong>. Osobni podatak napisan u jednom od tih polja ostaje u predlošku dok ga terapeut ne izbriše. Ako je program povezan s pacijentom, <strong>predaja čuva i napomene</strong>, dok je terapeut ne izbriše.</p>
 
     <h2>3. Gdje se podaci čuvaju i koliko dugo</h2>
     <p>U lokalnoj pohrani aplikacije, na uređaju, i nigdje drugdje. Ne postoje poslužitelji, udaljene sigurnosne kopije ni usluge u oblaku kojima upravlja voditelj obrade. Trajanje ovisi o podatku, a o njemu odlučuje terapeut:</p>
     <ul>
       <li><strong>program u tijeku</strong> ostaje dok se ne započne novi ili se umjesto njega ne otvori predložak;</li>
       <li><strong>predlošci</strong> ostaju dok se ne izbrišu, jedan po jedan, iz „Spremljeni programi”;</li>
+      <li><strong>pacijenti i predaje</strong> ostaju dok ih terapeut ne izbriše, jednu po jednu predaju ili pacijenta u cijelosti;</li>
       <li><strong>standardne vrijednosti i kontakt podaci</strong> ostaju dok se ne promijene ili isprazne u postavkama.</li>
     </ul>
-    <p>Deinstalacija aplikacije uklanja sve s uređaja. Ako se datoteka s predlošcima pokaže nečitljivom, aplikacija je ostavlja netaknutu i na to upozorava: u tom je slučaju uklanja samo deinstalacija.</p>
-    <p>Ako terapeut ima uključenu sigurnosnu kopiju iCloud koju pruža Apple, lokalna pohrana može biti uključena u tu sigurnosnu kopiju u skladu s postavkama uređaja i <a href="https://www.apple.com/legal/privacy/it/" rel="noopener">Appleovom obaviješću o privatnosti</a>. Riječ je o obradi koja se odvija između korisnika i Applea, u kojoj voditelj obrade ne sudjeluje.</p>
+    <p>Deinstalacija aplikacije uklanja sve s uređaja. Ako se datoteka s predlošcima ili datoteka nekog pacijenta pokaže nečitljivom, aplikacija je ostavlja netaknutu i na to upozorava: u tom je slučaju uklanja samo deinstalacija.</p>
+
+    <h3>Kako su zaštićeni pacijenti i predaje</h3>
+    <ul>
+      <li>ako je na uređaju postavljena šifra, datoteke <strong>šifrira iOS</strong> kada je uređaj zaključan. Bez šifre nisu šifrirane, a aplikacija na to upozorava;</li>
+      <li>popis se otvara uz <strong>Face ID, Touch ID ili šifru</strong>, dok terapeut ne isključi tu zaštitu u postavkama;</li>
+      <li><strong>isključeni su iz sigurnosnih kopija</strong> na iCloudu i računalu. Ako se uređaj izgubi, gube se i oni, osim ako postoji kopija koju je terapeut izvezao;</li>
+      <li><strong>izvezena kopija</strong> šifrirana je lozinkom koju odabere terapeut i koju nitko, pa ni voditelj obrade, ne može vratiti. Kopija se nalazi ondje gdje je terapeut odluči smjestiti i od tog je trenutka on taj koji je čuva.</li>
+    </ul>
+    <h3>Sigurnosna kopija iCloud</h3>
+    <p>Ako terapeut ima uključenu sigurnosnu kopiju iCloud koju pruža Apple, lokalna pohrana može biti uključena u tu sigurnosnu kopiju, <strong>osim pacijenata i predaja</strong>, u skladu s postavkama uređaja i <a href="https://www.apple.com/legal/privacy/it/" rel="noopener">Appleovom obaviješću o privatnosti</a>. Riječ je o obradi koja se odvija između korisnika i Applea, u kojoj voditelj obrade ne sudjeluje.</p>
 
     <h2>4. Nepostojanje praćenja</h2>
     <p>rehabpro ne sadrži, pa ni u isključenom obliku:</p>
@@ -150,7 +166,7 @@
       <li>sustave statistike, analize korištenja ili telemetrije;</li>
       <li>alate za automatsku prijavu pogrešaka;</li>
       <li>oglašivačke identifikatore, oglašavanje, izradu profila ili automatizirano donošenje odluka;</li>
-      <li>pristup kameri ili fototeci;</li>
+      <li>pristup kameri, fototeci ili cijelom imeniku kontakata;</li>
       <li>kolačiće ili istovrijedne tehnologije.</li>
     </ul>
     <p>U izjavi o privatnosti priloženoj aplikaciji voditelj obrade izjavljuje Appleu da <strong>ne prikuplja nijednu kategoriju podataka</strong> i da <strong>ne provodi praćenje</strong>.</p>
@@ -176,7 +192,8 @@
     <p>Uredba (EU) 2016/679 dodjeljuje prava na pristup, ispravak, brisanje, ograničenje obrade, prigovor i prenosivost podataka (članci 15.–22.). Potrebno je precizno navesti kako se ona ovdje primjenjuju:</p>
     <ul>
       <li><strong>prema voditelju obrade</strong>: budući da ne posjeduje osobne podatke korisnika ni njihovih pacijenata, nema ničega što bi se moglo izdvojiti, ispraviti ili izbrisati. Na zahtjev se ipak odgovara, a odgovor će biti upravo ovaj.</li>
-      <li><strong>na uređaju</strong>: kontrola je izravna i trenutačna. Terapeut može započeti novi program, izbrisati predloške, isprazniti standardne vrijednosti i kontakt podatke ili deinstalirati aplikaciju radi potpunog uklanjanja, a da to ne mora ni od koga tražiti.</li>
+      <li><strong>za pacijente</strong>: zahtjev treba uputiti terapeutu, koji može izravno u aplikaciji pregledati podatke, ispraviti ime, izbrisati predaju ili izbrisati pacijenta.</li>
+      <li><strong>na uređaju</strong>: kontrola je izravna i trenutačna. Terapeut može započeti novi program, izbrisati predloške, predaje i pacijente, isprazniti standardne vrijednosti i kontakt podatke ili deinstalirati aplikaciju radi potpunog uklanjanja, a da to ne mora ni od koga tražiti.</li>
       <li><strong>prema Appleu</strong>: za podatke o računu, plaćanju i pretplati potrebno se obratiti Appleu.</li>
     </ul>
     <p>Pritužba se može podnijeti i talijanskom nadzornom tijelu, <strong>Garante per la protezione dei dati personali</strong> (<a href="https://www.garanteprivacy.it" rel="noopener">garanteprivacy.it</a>).</p>
@@ -186,7 +203,7 @@
     </ul>
 
     <h2>9. Kome je aplikacija namijenjena</h2>
-    <p>rehabpro je namijenjen zdravstvenim radnicima. Nije namijenjen maloljetnicima i svjesno ne obrađuje podatke maloljetnika.</p>
+    <p>rehabpro je namijenjen zdravstvenim radnicima i nije namijenjen maloljetnicima. Ne traži dob pacijenata: ako je pacijent maloljetan, na terapeutu je da poštuje pravila koja se na njega odnose.</p>
 
     <h2>10. Izmjene ove obavijesti</h2>
     <p>Eventualne izmjene bit će objavljene na ovoj stranici s novim datumom ažuriranja. Ako bi se izmjena odnosila na vrstu obrađenih podataka, to će biti istaknuto na početku.</p>

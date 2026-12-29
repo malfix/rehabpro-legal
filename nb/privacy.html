@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- DERIVED from the Italian privacy.html of malfix/rehabpro-legal@9de5b41e6a95b9b6a5e07cf87d4f59737c08ef8c (sha256 704cddc84af8e085774d7b9def2d9ead5ee9cb04e9e988ac27d9470c467df7a8) by `node scripts/translate.mjs ingest nb legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
+<!-- DERIVED from the Italian privacy.html of malfix/rehabpro-legal@48468d1146082ca8a0bc56cf8234daae12ee0be6 (sha256 4c9c15fd311a2e5f33f424981d78bcc81f314006a7d75f414b77c4c10bf200f3) by `node scripts/translate.mjs ingest nb legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
 <html lang="nb">
   <head>
     <meta charset="utf-8" />
@@ -99,18 +99,19 @@
   <body>
     <h1>Personvernerklæring for rehabpro</h1>
     <p class="non-rivista" style="border: 2px solid var(--accent); border-radius: 10px; padding: 12px 16px; margin: 0 0 26px; font-family: ui-sans-serif, -apple-system, sans-serif; font-size: 15px"><strong>Oversettelsen er ikke gjennomgått av en jurist. Ved avvik gjelder den italienske teksten.</strong> <a href="../privacy.html">Originaltekst på italiensk</a></p>
-    <p class="meta">Sist oppdatert: 28. desember 2026</p>
+    <p class="meta">Sist oppdatert: 29. desember 2026</p>
 
     <div class="sintesi">
       <h3 style="margin-top: 0">Hva som er endret</h3>
+      <p>Fra versjon 2.2 kan terapeuten <strong>knytte et program til navnet på en pasient</strong> og senere finne igjen hva som er utlevert, og når. Det er valgfritt. Disse dataene blir værende på terapeutens enhet: Den behandlingsansvarlige mottar dem ikke og kan ikke lese dem. Til og med versjon 2.1 har appen ikke noe felt for navnet på en pasient.</p>
       <p>Fra versjon 2.1 kan terapeuten <strong>lagre et program som mal</strong> og åpne det igjen senere. Malene blir værende på enheten til de slettes. Denne versjonen av erklæringen beskriver også <strong>standardverdiene</strong> og <strong>klinikkens kontaktinformasjon</strong>, som appen lagrer og som den forrige versjonen ikke nevnte. Som før når ingenting av dette den behandlingsansvarlige.</p>
     </div>
 
     <div class="sintesi">
       <h3 style="margin-top: 0">Sammendrag</h3>
-      <p>rehabpro <strong>samler ikke inn personopplysninger</strong>. Appen krever ikke at det opprettes en konto, har ingen server, inneholder ingen systemer for analyse, statistikk, reklame eller feilrapportering, og har ikke noe felt som er ment å identifisere en pasient.</p>
-      <p>Øvelsesprogrammet terapeuten setter sammen, malene som lagres, og innstillingene blir værende <strong>på terapeutens enhet</strong>. Appen overfører dem verken til den behandlingsansvarlige eller til andre: Det er terapeuten som skriver ut eller deler øvelsesarket, med den terapeuten selv velger.</p>
-      <p>Appen kommuniserer over nettet bare med Apple, for å vise, kjøpe og kontrollere abonnementet og for en eventuell forespørsel om vurdering. Denne kommunikasjonen <strong>inneholder ikke</strong> programmet, malene, øvelsene eller noen tekst terapeuten har skrevet i appen.</p>
+      <p>rehabpro <strong>samler ikke inn personopplysninger</strong>. Appen krever ikke at det opprettes en konto, har ingen server og inneholder ingen systemer for analyse, statistikk, reklame eller feilrapportering. Hvis terapeuten noterer navnet på en pasient, blir navnet og det som er utlevert til pasienten, værende på terapeutens enhet.</p>
+      <p>Øvelsesprogrammet terapeuten setter sammen, malene som lagres, pasientene og innstillingene blir værende <strong>på terapeutens enhet</strong>. Appen overfører dem verken til den behandlingsansvarlige eller til andre: Det er terapeuten som skriver ut eller deler øvelsesarket, med den terapeuten selv velger.</p>
+      <p>Appen kommuniserer over nettet bare med Apple, for å vise, kjøpe og kontrollere abonnementet og for en eventuell forespørsel om vurdering. Denne kommunikasjonen <strong>inneholder ikke</strong> programmet, malene, pasientene, øvelsene eller noen tekst terapeuten har skrevet i appen.</p>
     </div>
 
     <h2>1. Behandlingsansvarlig</h2>
@@ -122,27 +123,42 @@
     <ul>
       <li><strong>det pågående programmet</strong>: øvelsene valgt fra katalogen i appen, med dosene, grensene og merknadene terapeuten skriver, og ukene i den eventuelle øvelsesdagboken;</li>
       <li><strong>programmer lagret som maler</strong>: et navn på høyst 40 tegn valgt av terapeuten, øvelsene, dosene, grensene og ukene i dagboken. <strong>Merknader lagres aldri</strong> i en mal;</li>
+      <li><strong>pasientene og utleveringene</strong>, valgfritt, fra versjon 2.2: navnet terapeuten skriver eller henter fra en enkelt kontakt, og for hvert øvelsesark som skrives ut eller deles for den pasienten, øvelsene, dosene, grensene, merknadene, ukene i dagboken, datoen, klokkeslettet, språket og om arket er skrevet ut eller delt. Samlet <strong>kan disse dataene avsløre opplysninger om helse</strong>;</li>
       <li><strong>standardverdiene</strong> terapeuten angir for repetisjoner, sett, holdetid og frekvens;</li>
       <li><strong>klinikkens kontaktinformasjon</strong>, valgfritt: navnet på terapeuten eller klinikken, telefon og e-post. Den skrives ut på øvelsesarkene og når derfor den som mottar dem;</li>
       <li><strong>abonnementets aktiveringsstatus</strong>, slik Apple oppgir den.</li>
     </ul>
-    <p>Det finnes ikke, og det er ikke planlagt, noe felt som har til formål å identifisere en pasient: ikke navn, ikke fødselsdato, ikke kode, ingen fri overskrift som skrives ut på øvelsesarket. Navnet på en mal hjelper terapeuten med å finne den igjen, vises ikke på øvelsesarket, og ved siden av feltet advarer appen om at pasientens navn ikke skal skrives der. Dette er ikke et konfigurasjonsvalg, men en egenskap ved produktet, som kontrolleres av automatiske sjekker av kildekoden ved hver endring.</p>
+    <p>Om pasienten spør appen <strong>bare etter navnet</strong>: ingen fødselsdato, ingen kode, ingen kontaktinformasjon, ingen diagnose, ingen opplysninger om smerter eller om hvordan behandlingen forløper. Navnet <strong>vises ikke på øvelsesarket</strong> og heller ikke i navnet på den delte filen. For å hente det fra Kontakter åpner appen listen i iOS og mottar bare den valgte kontakten, der navnet er det som lagres: Appen ber ikke om tilgang til kontaktlisten.</p>
+    <p>Navnet på en mal hjelper terapeuten med å finne den igjen, vises ikke på øvelsesarket, og ved siden av feltet advarer appen om at pasientens navn ikke skal skrives der.</p>
+
+    <h3>Pasientenes data: hvem som har ansvaret for dem</h3>
+    <p>For dataene om egne pasienter er <strong>terapeuten behandlingsansvarlig</strong>: Terapeuten fastsetter behandlingsgrunnlaget, informerer pasientene og bestemmer hvor lenge dataene skal lagres. Den behandlingsansvarlige for denne erklæringen stiller verktøyet til rådighet, mottar ikke disse dataene og kan ikke lese, gjenopprette eller slette dem.</p>
 
     <h3>Den gjenværende risikoen, oppgitt i stedet for fortiet</h3>
-    <p>Noen felt som terapeuten fyller ut, er <strong>fritekst</strong>: grensen («Stopp når»), bevegelsesutslaget, belastningen, merknaden og navnet på en mal. Ingen av dem ber om opplysninger om en pasient, og ingenting i appen oppfordrer til det. En terapeut kan likevel, på eget initiativ, skrive et navn eller en annen personopplysning der. Ingen produkter kan hindre det.</p>
+    <p>Noen felt som terapeuten fyller ut, er <strong>fritekst</strong>: grensen («Stopp når»), bevegelsesutslaget, belastningen, merknaden og navnet på en mal. Ingen av dem ber om navnet på en pasient, og ingenting i appen oppfordrer til det. En terapeut kan likevel, på eget initiativ, skrive et navn eller en annen personopplysning der. Ingen produkter kan hindre det.</p>
     <p>Skjer dette, blir teksten værende <strong>på terapeutens enhet</strong>, og hvis den er skrevet i et felt på øvelsesarket, vises den på eksemplarene terapeuten skriver ut eller deler. For den behandlingen er <strong>terapeuten selv behandlingsansvarlig</strong>, innenfor egen yrkesutøvelse og de forpliktelsene terapeuten allerede har overfor egne pasienter. Den behandlingsansvarlige for denne erklæringen har ikke tilgang til disse dataene, mottar dem ikke og kan ikke hente dem ut.</p>
-    <p>Forholdene som begrenser denne risikoen, kan kontrolleres: Det finnes <strong>bare ett pågående program om gangen</strong>, som «Nytt program» sletter fullstendig; merknaden, feltet der et navn lettest havner, <strong>lagres ikke i malene</strong>; og appen beholder ingen kopi av det eksporterte øvelsesarket.</p>
-    <p>Begrensningen må også nevnes: <strong>En mal beholder</strong> navnet sitt og tekstene om grense, bevegelsesutslag og belastning, og «Nytt program» <strong>sletter den ikke</strong>. En personopplysning skrevet i et av disse feltene blir værende i malen til terapeuten sletter den.</p>
+    <p>Forholdene som begrenser denne risikoen, kan kontrolleres: Det finnes <strong>bare ett pågående program om gangen</strong>, som «Nytt program» sletter fullstendig; merknaden, feltet der et navn lettest havner, <strong>lagres ikke i malene</strong>; og hvis programmet ikke er knyttet til en pasient, beholder appen ikke det som er utlevert.</p>
+    <p>Begrensningen må også nevnes: <strong>En mal beholder</strong> navnet sitt og tekstene om grense, bevegelsesutslag og belastning, og «Nytt program» <strong>sletter den ikke</strong>. En personopplysning skrevet i et av disse feltene blir værende i malen til terapeuten sletter den. Hvis programmet er knyttet til en pasient, <strong>beholder utleveringen også merknadene</strong>, til terapeuten sletter den.</p>
 
     <h2>3. Hvor dataene lagres, og hvor lenge</h2>
     <p>I appens lokale lagring, på enheten, og ingen andre steder. Det finnes ingen servere, eksterne sikkerhetskopier eller skytjenester som drives av den behandlingsansvarlige. Hvor lenge avhenger av opplysningen, og det er terapeuten som bestemmer det:</p>
     <ul>
       <li><strong>det pågående programmet</strong> blir værende til et nytt startes eller en mal åpnes i stedet for det;</li>
       <li><strong>malene</strong> blir værende til de slettes, én for én, fra «Lagrede programmer»;</li>
+      <li><strong>pasientene og utleveringene</strong> blir værende til terapeuten sletter dem, én utlevering om gangen eller en hel pasient;</li>
       <li><strong>standardverdiene og kontaktinformasjonen</strong> blir værende til de endres eller tømmes i innstillingene.</li>
     </ul>
-    <p>Når appen avinstalleres, fjernes alt fra enheten. Hvis filen med malene viser seg å være uleselig, lar appen den være urørt og sier fra om det: I så fall fjernes den bare ved avinstallering.</p>
-    <p>Dersom terapeuten har aktivert iCloud-sikkerhetskopi fra Apple, kan den lokale lagringen inngå i denne sikkerhetskopien i henhold til enhetens innstillinger og <a href="https://www.apple.com/legal/privacy/it/" rel="noopener">Apples personvernerklæring</a>. Dette er en behandling som skjer mellom brukeren og Apple, og som den behandlingsansvarlige ikke er part i.</p>
+    <p>Når appen avinstalleres, fjernes alt fra enheten. Hvis filen med malene eller filen til en pasient viser seg å være uleselig, lar appen den være urørt og sier fra om det: I så fall fjernes den bare ved avinstallering.</p>
+
+    <h3>Hvordan pasientene og utleveringene er beskyttet</h3>
+    <ul>
+      <li>hvis det er angitt en kode på enheten, er filene <strong>kryptert av iOS</strong> når enheten er låst. Uten en kode er de ikke det, og appen sier fra om det;</li>
+      <li>listen åpnes med <strong>Face ID, Touch ID eller koden</strong>, så lenge terapeuten ikke slår av denne beskyttelsen i innstillingene;</li>
+      <li>de er <strong>utelatt fra sikkerhetskopier</strong> i iCloud og på datamaskinen. Hvis enheten går tapt, går også de tapt, med mindre det finnes en kopi som terapeuten har eksportert;</li>
+      <li>den <strong>eksporterte kopien</strong> er kryptert med et passord som terapeuten velger, og som ingen, heller ikke den behandlingsansvarlige, kan gjenopprette. Kopien ligger der terapeuten bestemmer seg for å legge den, og fra det øyeblikket er det terapeuten som har ansvaret for å oppbevare den.</li>
+    </ul>
+    <h3>Sikkerhetskopi i iCloud</h3>
+    <p>Dersom terapeuten har aktivert iCloud-sikkerhetskopi fra Apple, kan den lokale lagringen inngå i denne sikkerhetskopien, <strong>unntatt pasientene og utleveringene</strong>, i henhold til enhetens innstillinger og <a href="https://www.apple.com/legal/privacy/it/" rel="noopener">Apples personvernerklæring</a>. Dette er en behandling som skjer mellom brukeren og Apple, og som den behandlingsansvarlige ikke er part i.</p>
 
     <h2>4. Ingen sporing</h2>
     <p>rehabpro inneholder ikke, heller ikke i deaktivert form:</p>
@@ -150,7 +166,7 @@
       <li>systemer for statistikk, bruksanalyse eller telemetri;</li>
       <li>verktøy for automatisk feilrapportering;</li>
       <li>reklameidentifikatorer, reklame, profilering eller automatiserte avgjørelser;</li>
-      <li>tilgang til kameraet eller bildebiblioteket;</li>
+      <li>tilgang til kameraet, bildebiblioteket eller hele kontaktlisten;</li>
       <li>informasjonskapsler eller tilsvarende teknologier.</li>
     </ul>
     <p>I personvernopplysningene som følger med appen, erklærer den behandlingsansvarlige overfor Apple at det <strong>ikke samles inn noen kategori av data</strong> og at det <strong>ikke foretas sporing</strong>.</p>
@@ -176,7 +192,8 @@
     <p>Forordning (EU) 2016/679 gir rett til innsyn, retting, sletting, begrensning, protest og dataportabilitet (artikkel 15–22). Det må presiseres hvordan disse gjelder her:</p>
     <ul>
       <li><strong>overfor den behandlingsansvarlige</strong>: siden den behandlingsansvarlige ikke har personopplysninger om brukerne eller deres pasienter, er det ingenting å hente ut, rette eller slette. En henvendelse blir likevel besvart, og svaret vil være dette.</li>
-      <li><strong>på enheten</strong>: kontrollen er direkte og umiddelbar. Terapeuten kan starte et nytt program, slette malene, tømme standardverdier og kontaktinformasjon eller avinstallere appen for å fjerne alt, uten å måtte be noen om det.</li>
+      <li><strong>for pasientene</strong>: Henvendelsen rettes til terapeuten, som direkte i appen kan se opplysningene, rette navnet, slette en utlevering eller slette pasienten.</li>
+      <li><strong>på enheten</strong>: kontrollen er direkte og umiddelbar. Terapeuten kan starte et nytt program, slette malene, utleveringene og pasientene, tømme standardverdier og kontaktinformasjon eller avinstallere appen for å fjerne alt, uten å måtte be noen om det.</li>
       <li><strong>overfor Apple</strong>: for opplysninger om kontoen, betalingen og abonnementet må henvendelsen rettes til Apple.</li>
     </ul>
     <p>Det kan også klages til den italienske tilsynsmyndigheten, <strong>Garante per la protezione dei dati personali</strong> (<a href="https://www.garanteprivacy.it" rel="noopener">garanteprivacy.it</a>).</p>
@@ -186,7 +203,7 @@
     </ul>
 
     <h2>9. Appens målgruppe</h2>
-    <p>rehabpro er beregnet på helsepersonell. Appen er ikke rettet mot mindreårige og behandler ikke bevisst opplysninger om mindreårige.</p>
+    <p>rehabpro er beregnet på helsepersonell og er ikke rettet mot mindreårige. Appen spør ikke om pasientenes alder: Hvis en pasient er mindreårig, er det terapeuten som må følge reglene som gjelder for pasienten.</p>
 
     <h2>10. Endringer i denne erklæringen</h2>
     <p>Eventuelle endringer publiseres på denne siden med ny oppdateringsdato. Dersom en endring gjelder arten av data som behandles, vil dette fremheves øverst på siden.</p>

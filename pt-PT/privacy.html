@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- DERIVED from the Italian privacy.html of malfix/rehabpro-legal@9de5b41e6a95b9b6a5e07cf87d4f59737c08ef8c (sha256 704cddc84af8e085774d7b9def2d9ead5ee9cb04e9e988ac27d9470c467df7a8) by `node scripts/translate.mjs ingest pt-PT legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
+<!-- DERIVED from the Italian privacy.html of malfix/rehabpro-legal@48468d1146082ca8a0bc56cf8234daae12ee0be6 (sha256 4c9c15fd311a2e5f33f424981d78bcc81f314006a7d75f414b77c4c10bf200f3) by `node scripts/translate.mjs ingest pt-PT legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
 <html lang="pt-PT">
   <head>
     <meta charset="utf-8" />
@@ -99,18 +99,19 @@
   <body>
     <h1>Política de privacidade da rehabpro</h1>
     <p class="non-rivista" style="border: 2px solid var(--accent); border-radius: 10px; padding: 12px 16px; margin: 0 0 26px; font-family: ui-sans-serif, -apple-system, sans-serif; font-size: 15px"><strong>Tradução não revista por um jurista. Em caso de divergência, prevalece o texto italiano.</strong> <a href="../privacy.html">Texto original em italiano</a></p>
-    <p class="meta">Última atualização: 28 de dezembro de 2026</p>
+    <p class="meta">Última atualização: 29 de dezembro de 2026</p>
 
     <div class="sintesi">
       <h3 style="margin-top: 0">O que mudou</h3>
+      <p>A partir da versão 2.2, o terapeuta pode <strong>associar um programa ao nome de um paciente</strong> e reencontrar mais tarde o que entregou e quando. É facultativo. Estes dados permanecem no seu dispositivo: o responsável pelo tratamento não os recebe e não os pode ler. Até à versão 2.1, a aplicação não prevê qualquer campo para o nome de um paciente.</p>
       <p>A partir da versão 2.1, o terapeuta pode <strong>guardar um programa como modelo</strong> e reabri-lo mais tarde. Os modelos permanecem no dispositivo até serem eliminados. Esta versão da política descreve também os <strong>valores padrão</strong> e os <strong>contactos do consultório</strong>, que a aplicação conserva e que a versão anterior não enumerava. Tal como antes, nada disto chega ao responsável pelo tratamento.</p>
     </div>
 
     <div class="sintesi">
       <h3 style="margin-top: 0">Em síntese</h3>
-      <p>A rehabpro <strong>não recolhe dados pessoais</strong>. Não pede a criação de uma conta, não tem um servidor, não contém qualquer sistema de análise, estatística, publicidade ou comunicação de erros, e não prevê qualquer campo destinado a identificar um paciente.</p>
-      <p>O programa de exercícios que o terapeuta compõe, os modelos que guarda e as definições permanecem <strong>no seu dispositivo</strong>. A aplicação não os transmite ao responsável pelo tratamento nem a outros: é o terapeuta que imprime ou partilha a ficha, com quem decidir.</p>
-      <p>A aplicação comunica em rede apenas com a Apple, para apresentar, comprar e verificar a subscrição e para o eventual pedido de avaliação. Essas comunicações <strong>não transportam</strong> nem o programa, nem os modelos, nem os exercícios, nem qualquer texto escrito pelo terapeuta na aplicação.</p>
+      <p>A rehabpro <strong>não recolhe dados pessoais</strong>. Não pede a criação de uma conta, não tem um servidor, não contém qualquer sistema de análise, estatística, publicidade ou comunicação de erros. Se o terapeuta anotar o nome de um paciente, esse nome e aquilo que lhe foi entregue permanecem no dispositivo do terapeuta.</p>
+      <p>O programa de exercícios que o terapeuta compõe, os modelos que guarda, os pacientes e as definições permanecem <strong>no seu dispositivo</strong>. A aplicação não os transmite ao responsável pelo tratamento nem a outros: é o terapeuta que imprime ou partilha a ficha, com quem ele decidir.</p>
+      <p>A aplicação comunica em rede apenas com a Apple, para apresentar, comprar e verificar a subscrição e para o eventual pedido de avaliação. Essas comunicações <strong>não transportam</strong> nem o programa, nem os modelos, nem os pacientes, nem os exercícios, nem qualquer texto escrito pelo terapeuta na aplicação.</p>
     </div>
 
     <h2>1. Responsável pelo tratamento</h2>
@@ -122,27 +123,42 @@
     <ul>
       <li><strong>o programa em curso</strong>: os exercícios escolhidos do catálogo incluído na aplicação, com as doses, os limites e as notas que o terapeuta escreve, e as semanas do eventual diário de exercícios;</li>
       <li><strong>os programas guardados como modelos</strong>: um nome com o máximo de 40 caracteres escolhido pelo terapeuta, os exercícios, as doses, os limites e as semanas do diário. As <strong>notas nunca são guardadas</strong> num modelo;</li>
+      <li><strong>os pacientes e as entregas</strong>, facultativos, a partir da versão 2.2: o nome que o terapeuta escreve ou obtém de um único contacto e, para cada ficha impressa ou partilhada para esse paciente, os exercícios, as doses, os limites, as notas, as semanas do diário, a data, a hora, a língua e se foi impressa ou partilhada. Em conjunto, estes dados <strong>podem revelar informações sobre a saúde</strong>;</li>
       <li><strong>os valores padrão</strong> que o terapeuta define para repetições, séries, tempo de manutenção e frequência;</li>
       <li><strong>os contactos do consultório</strong>, facultativos: nome do terapeuta ou do consultório, telefone e e-mail. São impressos nas fichas e, por isso, chegam a quem as recebe;</li>
       <li><strong>o estado de ativação da subscrição</strong>, tal como comunicado pela Apple.</li>
     </ul>
-    <p>Não existe, nem está previsto, qualquer campo cuja função seja identificar um paciente: nenhum nome, nenhuma data de nascimento, nenhum código, nenhum cabeçalho livre impresso na ficha. O nome de um modelo serve ao terapeuta para o reencontrar, não aparece na ficha e, junto ao campo, a aplicação avisa que o nome do paciente não deve ser escrito ali. Não se trata de uma opção de configuração, mas de uma propriedade do produto, verificada por controlos automáticos do código-fonte a cada alteração.</p>
+    <p>Do paciente, a aplicação pede <strong>apenas o nome</strong>: nenhuma data de nascimento, nenhum código, nenhum contacto, nenhum diagnóstico, nenhum dado sobre a dor ou sobre a evolução do tratamento. O nome <strong>não aparece na ficha</strong> nem no nome do ficheiro partilhado. Para o obter dos Contactos, a aplicação abre a lista do iOS e recebe apenas o contacto escolhido, do qual conserva o nome: não pede acesso à lista de contactos.</p>
+    <p>O nome de um modelo serve ao terapeuta para o reencontrar, não aparece na ficha e, junto ao campo, a aplicação avisa que o nome do paciente não deve ser escrito ali.</p>
+
+    <h3>Os dados dos pacientes: quem responde por eles</h3>
+    <p>Relativamente aos dados dos seus próprios pacientes, o <strong>responsável pelo tratamento é o terapeuta</strong>: determina o respetivo fundamento jurídico, informa os pacientes e decide durante quanto tempo os conservar. O responsável por esta política fornece a ferramenta, não recebe esses dados e não os pode ler, recuperar ou apagar.</p>
 
     <h3>O risco residual, declarado em vez de omitido</h3>
-    <p>Alguns campos que o terapeuta preenche são de <strong>texto livre</strong>: o limite («Parar quando»), a amplitude, a carga, a nota e o nome de um modelo. Nenhum deles pede dados de um paciente, e nada na aplicação os solicita. Um terapeuta pode, contudo, por iniciativa própria, escrever neles um nome ou outro dado pessoal. Nenhum produto o pode impedir.</p>
+    <p>Alguns campos que o terapeuta preenche são de <strong>texto livre</strong>: o limite («Parar quando»), a amplitude, a carga, a nota e o nome de um modelo. Nenhum deles pede o nome de um paciente, e nada na aplicação o solicita. Um terapeuta pode, contudo, por iniciativa própria, escrever neles um nome ou outro dado pessoal. Nenhum produto o pode impedir.</p>
     <p>Se tal acontecer, esse texto permanece <strong>no dispositivo do terapeuta</strong> e, se estiver escrito num campo da ficha, aparece nas cópias que o terapeuta imprime ou partilha. Para esse tratamento, o <strong>responsável é o próprio terapeuta</strong>, no âmbito da sua atividade profissional e das obrigações que já lhe incumbem perante os seus pacientes. O responsável por esta política não tem acesso a esses dados, não os recebe e não os pode extrair.</p>
-    <p>As circunstâncias que contêm este risco são verificáveis: existe <strong>um só programa em curso de cada vez</strong>, que «Novo programa» apaga por inteiro; a nota, o campo em que é mais provável ir parar um nome, <strong>não é guardada nos modelos</strong>; e a aplicação não conserva qualquer cópia da ficha exportada.</p>
-    <p>Há que dizer também o limite: <strong>um modelo conserva</strong> o seu nome e os textos de limite, amplitude e carga, e «Novo programa» <strong>não o apaga</strong>. Um dado pessoal escrito num desses campos permanece no modelo até o terapeuta o eliminar.</p>
+    <p>As circunstâncias que contêm este risco são verificáveis: existe <strong>um só programa em curso de cada vez</strong>, que «Novo programa» apaga por inteiro; a nota, o campo em que é mais provável ir parar um nome, <strong>não é guardada nos modelos</strong>; e, se o programa não estiver associado a um paciente, a aplicação não conserva aquilo que foi entregue.</p>
+    <p>Há que dizer também o limite: <strong>um modelo conserva</strong> o seu nome e os textos de limite, amplitude e carga, e «Novo programa» <strong>não o apaga</strong>. Um dado pessoal escrito num desses campos permanece no modelo até o terapeuta o eliminar. Se o programa estiver associado a um paciente, <strong>a entrega conserva também as notas</strong>, até o terapeuta a eliminar.</p>
 
     <h2>3. Onde são conservados os dados, e durante quanto tempo</h2>
     <p>No armazenamento local da aplicação, no dispositivo, e em nenhum outro lugar. Não existem servidores, cópias de segurança remotas nem serviços de nuvem geridos pelo responsável pelo tratamento. A duração depende do dado, e é o terapeuta que a decide:</p>
     <ul>
       <li><strong>o programa em curso</strong> permanece até se iniciar um novo ou se abrir um modelo no seu lugar;</li>
       <li><strong>os modelos</strong> permanecem até serem eliminados, um a um, em «Programas guardados»;</li>
+      <li><strong>os pacientes e as entregas</strong> permanecem até o terapeuta os eliminar, uma entrega de cada vez ou um paciente por inteiro;</li>
       <li><strong>os valores padrão e os contactos</strong> permanecem até serem alterados ou esvaziados nas definições.</li>
     </ul>
-    <p>A desinstalação da aplicação remove tudo do dispositivo. Se o ficheiro dos modelos se revelar ilegível, a aplicação deixa-o intacto e assinala-o: nesse caso, só a desinstalação o remove.</p>
-    <p>Se o terapeuta tiver ativada a cópia de segurança do iCloud fornecida pela Apple, o armazenamento local pode ser incluído nessa cópia de segurança, de acordo com as definições do dispositivo e a <a href="https://www.apple.com/legal/privacy/it/" rel="noopener">política de privacidade da Apple</a>. Trata-se de um tratamento que ocorre entre o utilizador e a Apple, ao qual o responsável pelo tratamento é alheio.</p>
+    <p>A desinstalação da aplicação remove tudo do dispositivo. Se o ficheiro dos modelos ou o de um paciente se revelar ilegível, a aplicação deixa-o intacto e assinala-o: nesse caso, só a desinstalação o remove.</p>
+
+    <h3>Como são protegidos os pacientes e as entregas</h3>
+    <ul>
+      <li>se estiver definido um código no dispositivo, os ficheiros são <strong>cifrados pelo iOS</strong> quando o dispositivo está bloqueado. Sem um código não o são, e a aplicação assinala-o;</li>
+      <li>a lista abre-se com <strong>Face ID, Touch ID ou o código</strong>, enquanto o terapeuta não desativar esta proteção nas definições;</li>
+      <li>são <strong>excluídos das cópias de segurança</strong> do iCloud e do computador. Se o dispositivo se perder, perdem-se também eles, salvo se existir uma cópia exportada pelo terapeuta;</li>
+      <li>a <strong>cópia exportada</strong> é cifrada com uma palavra-passe escolhida pelo terapeuta, que ninguém, nem mesmo o responsável pelo tratamento, pode recuperar. A cópia encontra-se onde o terapeuta decide colocá-la e, a partir desse momento, é ele que a guarda.</li>
+    </ul>
+    <h3>Cópia de segurança do iCloud</h3>
+    <p>Se o terapeuta tiver ativada a cópia de segurança do iCloud fornecida pela Apple, o armazenamento local pode ser incluído nessa cópia de segurança, <strong>exceto os pacientes e as entregas</strong>, de acordo com as definições do dispositivo e a <a href="https://www.apple.com/legal/privacy/it/" rel="noopener">política de privacidade da Apple</a>. Trata-se de um tratamento que ocorre entre o utilizador e a Apple, ao qual o responsável pelo tratamento é alheio.</p>
 
     <h2>4. Ausência de rastreio</h2>
     <p>A rehabpro não contém, nem contém em forma desativada:</p>
@@ -150,7 +166,7 @@
       <li>sistemas de estatística, análise de utilização ou telemetria;</li>
       <li>ferramentas de comunicação automática de erros;</li>
       <li>identificadores publicitários, publicidade, definição de perfis ou decisões automatizadas;</li>
-      <li>acesso à câmara ou à fototeca;</li>
+      <li>acesso à câmara, à fototeca ou a toda a lista de contactos;</li>
       <li>cookies ou tecnologias equivalentes.</li>
     </ul>
     <p>Na declaração de privacidade anexa à aplicação, o responsável pelo tratamento declara à Apple que <strong>não recolhe qualquer categoria de dados</strong> e que <strong>não efetua rastreio</strong>.</p>
@@ -176,7 +192,8 @@
     <p>O Regulamento (UE) 2016/679 confere os direitos de acesso, retificação, apagamento, limitação, oposição e portabilidade (artigos 15.º a 22.º). Importa dizer com precisão como se aplicam aqui:</p>
     <ul>
       <li><strong>perante o responsável pelo tratamento</strong>: uma vez que este não detém dados pessoais dos utilizadores nem dos respetivos pacientes, não há nada a extrair, retificar ou apagar. Um pedido recebe, ainda assim, resposta, e a resposta será esta.</li>
-      <li><strong>no dispositivo</strong>: o controlo é direto e imediato. O terapeuta pode iniciar um novo programa, eliminar os modelos, esvaziar valores padrão e contactos, ou desinstalar a aplicação para uma remoção completa, sem ter de o pedir a ninguém.</li>
+      <li><strong>para os pacientes</strong>: o pedido deve ser dirigido ao terapeuta, que pode consultar os dados, corrigir o nome, eliminar uma entrega ou eliminar o paciente diretamente na aplicação.</li>
+      <li><strong>no dispositivo</strong>: o controlo é direto e imediato. O terapeuta pode iniciar um novo programa, eliminar os modelos, as entregas e os pacientes, esvaziar valores padrão e contactos, ou desinstalar a aplicação para uma remoção completa, sem ter de o pedir a ninguém.</li>
       <li><strong>perante a Apple</strong>: relativamente aos dados da conta, do pagamento e da subscrição, é necessário dirigir-se à Apple.</li>
     </ul>
     <p>É igualmente possível apresentar reclamação junto da autoridade de controlo italiana, o <strong>Garante per la protezione dei dati personali</strong> (<a href="https://www.garanteprivacy.it" rel="noopener">garanteprivacy.it</a>).</p>
@@ -186,7 +203,7 @@
     </ul>
 
     <h2>9. Destinatários da aplicação</h2>
-    <p>A rehabpro destina-se a profissionais de saúde. Não se dirige a menores e não trata conscientemente dados de menores.</p>
+    <p>A rehabpro destina-se a profissionais de saúde e não se dirige a menores. Não pede a idade dos pacientes: se um paciente for menor, cabe ao terapeuta observar as regras que lhe dizem respeito.</p>
 
     <h2>10. Alterações a esta política</h2>
     <p>Eventuais alterações serão publicadas nesta página com uma nova data de atualização. Se uma alteração disser respeito à natureza dos dados tratados, tal será assinalado no início.</p>

@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- DERIVED from the Italian privacy.html of malfix/rehabpro-legal@9de5b41e6a95b9b6a5e07cf87d4f59737c08ef8c (sha256 704cddc84af8e085774d7b9def2d9ead5ee9cb04e9e988ac27d9470c467df7a8) by `node scripts/translate.mjs ingest fi legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
+<!-- DERIVED from the Italian privacy.html of malfix/rehabpro-legal@48468d1146082ca8a0bc56cf8234daae12ee0be6 (sha256 4c9c15fd311a2e5f33f424981d78bcc81f314006a7d75f414b77c4c10bf200f3) by `node scripts/translate.mjs ingest fi legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
 <html lang="fi">
   <head>
     <meta charset="utf-8" />
@@ -99,18 +99,19 @@
   <body>
     <h1>rehabpron tietosuojaseloste</h1>
     <p class="non-rivista" style="border: 2px solid var(--accent); border-radius: 10px; padding: 12px 16px; margin: 0 0 26px; font-family: ui-sans-serif, -apple-system, sans-serif; font-size: 15px"><strong>Käännöstä ei ole tarkastanut juristi. Ristiriitatilanteessa italiankielinen teksti on ratkaiseva.</strong> <a href="../privacy.html">Alkuperäinen teksti italiaksi</a></p>
-    <p class="meta">Viimeksi päivitetty: 28. joulukuuta 2026</p>
+    <p class="meta">Viimeksi päivitetty: 29. joulukuuta 2026</p>
 
     <div class="sintesi">
       <h3 style="margin-top: 0">Mikä on muuttunut</h3>
+      <p>Versiosta 2.2 alkaen terapeutti voi <strong>liittää ohjelman potilaan nimeen</strong> ja löytää myöhemmin tiedon siitä, mitä on luovutettu ja milloin. Se on vapaaehtoista. Nämä tiedot pysyvät terapeutin laitteella: rekisterinpitäjä ei vastaanota niitä eikä voi lukea niitä. Versioon 2.1 asti sovelluksessa ei ole mitään kenttää potilaan nimelle.</p>
       <p>Versiosta 2.1 alkaen terapeutti voi <strong>tallentaa ohjelman malliksi</strong> ja avata sen myöhemmin uudelleen. Mallit pysyvät laitteella, kunnes ne poistetaan. Tässä selosteen versiossa kuvataan myös <strong>vakioarvot</strong> ja <strong>vastaanoton yhteystiedot</strong>, jotka sovellus säilyttää ja joita edellisessä versiossa ei lueteltu. Kuten ennenkin, mikään näistä ei päädy rekisterinpitäjälle.</p>
     </div>
 
     <div class="sintesi">
       <h3 style="margin-top: 0">Tiivistelmä</h3>
-      <p>rehabpro <strong>ei kerää henkilötietoja</strong>. Se ei edellytä tilin luomista, sillä ei ole palvelinta, se ei sisällä mitään analytiikka-, tilasto-, mainonta- tai virheraportointijärjestelmää, eikä siinä ole mitään potilaan tunnistamiseen tarkoitettua kenttää.</p>
-      <p>Terapeutin laatima harjoitusohjelma, tallennetut mallit ja asetukset pysyvät <strong>terapeutin laitteella</strong>. Sovellus ei välitä niitä rekisterinpitäjälle eikä muille: terapeutti itse tulostaa tai jakaa harjoituskortin haluamalleen henkilölle.</p>
-      <p>Sovellus on verkon kautta yhteydessä vain Appleen tilauksen näyttämistä, ostamista ja tarkistamista sekä mahdollista arviointipyyntöä varten. Tämä viestintä <strong>ei sisällä</strong> ohjelmaa, malleja, harjoituksia eikä mitään tekstiä, jonka terapeutti on kirjoittanut sovellukseen.</p>
+      <p>rehabpro <strong>ei kerää henkilötietoja</strong>. Se ei edellytä tilin luomista, sillä ei ole palvelinta, eikä se sisällä mitään analytiikka-, tilasto-, mainonta- tai virheraportointijärjestelmää. Jos terapeutti merkitsee muistiin potilaan nimen, nimi ja se, mitä potilaalle on luovutettu, pysyvät terapeutin laitteella.</p>
+      <p>Terapeutin laatima harjoitusohjelma, tallennetut mallit, potilaat ja asetukset pysyvät <strong>terapeutin laitteella</strong>. Sovellus ei välitä niitä rekisterinpitäjälle eikä muille: terapeutti itse tulostaa tai jakaa harjoituskortin haluamalleen henkilölle.</p>
+      <p>Sovellus on verkon kautta yhteydessä vain Appleen tilauksen näyttämistä, ostamista ja tarkistamista sekä mahdollista arviointipyyntöä varten. Tämä viestintä <strong>ei sisällä</strong> ohjelmaa, malleja, potilaita, harjoituksia eikä mitään tekstiä, jonka terapeutti on kirjoittanut sovellukseen.</p>
     </div>
 
     <h2>1. Rekisterinpitäjä</h2>
@@ -122,27 +123,42 @@
     <ul>
       <li><strong>käynnissä oleva ohjelma</strong>: sovelluksen luettelosta valitut harjoitukset, terapeutin kirjoittamat annostukset, rajat ja huomautukset sekä mahdollisen harjoituspäiväkirjan viikot;</li>
       <li><strong>malleiksi tallennetut ohjelmat</strong>: terapeutin valitsema enintään 40 merkin pituinen nimi, harjoitukset, annostukset, rajat ja päiväkirjan viikot. <strong>Huomautuksia ei koskaan tallenneta</strong> malliin;</li>
+      <li><strong>potilaat ja luovutukset</strong>, vapaaehtoiset, versiosta 2.2 alkaen: nimi, jonka terapeutti kirjoittaa tai hakee yksittäisestä yhteystiedosta, ja jokaisesta kyseiselle potilaalle tulostetusta tai jaetusta harjoituskortista harjoitukset, annostukset, rajat, huomautukset, päiväkirjan viikot, päivämäärä, kellonaika, kieli ja se, onko kortti tulostettu vai jaettu. Yhdessä nämä tiedot <strong>voivat paljastaa terveyttä koskevia tietoja</strong>;</li>
       <li><strong>vakioarvot</strong>, jotka terapeutti asettaa toistoille, sarjoille, pitoajalle ja tiheydelle;</li>
       <li><strong>vastaanoton yhteystiedot</strong>, vapaaehtoiset: terapeutin tai vastaanoton nimi, puhelin ja sähköposti. Ne tulostetaan harjoituskortteihin ja päätyvät siten niiden saajille;</li>
       <li><strong>tilauksen aktivointitila</strong> Applen ilmoittamana.</li>
     </ul>
-    <p>Ei ole olemassa eikä ole suunnitteilla mitään kenttää, jonka tarkoituksena olisi yksilöidä potilas: ei nimeä, ei syntymäaikaa, ei koodia, ei harjoituskorttiin tulostettavaa vapaata otsikkoa. Mallin nimi auttaa terapeuttia löytämään sen uudelleen, se ei näy harjoituskortissa, ja kentän vieressä sovellus varoittaa, ettei potilaan nimeä tule kirjoittaa siihen. Tämä ei ole asetusvalinta vaan tuotteen ominaisuus, joka varmistetaan lähdekoodin automaattisilla tarkistuksilla jokaisen muutoksen yhteydessä.</p>
+    <p>Potilaasta sovellus kysyy <strong>vain nimen</strong>: ei syntymäaikaa, ei koodia, ei yhteystietoja, ei diagnoosia, ei tietoja kivusta eikä hoidon edistymisestä. Nimi <strong>ei näy harjoituskortissa</strong> eikä jaetun tiedoston nimessä. Kun nimi haetaan Yhteystiedoista, sovellus avaa iOS:n luettelon ja vastaanottaa vain valitun yhteystiedon, josta se säilyttää nimen: sovellus ei pyydä pääsyä yhteystietoluetteloon.</p>
+    <p>Mallin nimi auttaa terapeuttia löytämään sen uudelleen, se ei näy harjoituskortissa, ja kentän vieressä sovellus varoittaa, ettei potilaan nimeä tule kirjoittaa siihen.</p>
+
+    <h3>Potilaiden tiedot: kuka niistä vastaa</h3>
+    <p>Omien potilaidensa tietojen osalta <strong>rekisterinpitäjä on terapeutti</strong>: terapeutti määrittää käsittelyperusteen, informoi potilaita ja päättää, kuinka kauan tietoja säilytetään. Tämän selosteen rekisterinpitäjä tarjoaa työkalun, ei vastaanota näitä tietoja eikä voi lukea, palauttaa tai poistaa niitä.</p>
 
     <h3>Jäljelle jäävä riski, joka kerrotaan eikä vaieta</h3>
-    <p>Osa terapeutin täyttämistä kentistä on <strong>vapaata tekstiä</strong>: raja (”Lopeta, kun”), liikelaajuus, kuorma, huomautus ja mallin nimi. Mikään niistä ei pyydä potilaan tietoja, eikä mikään sovelluksessa kehota siihen. Terapeutti voi kuitenkin omasta aloitteestaan kirjoittaa niihin nimen tai muun henkilötiedon. Mikään tuote ei voi estää sitä.</p>
+    <p>Osa terapeutin täyttämistä kentistä on <strong>vapaata tekstiä</strong>: raja (”Lopeta, kun”), liikelaajuus, kuorma, huomautus ja mallin nimi. Mikään niistä ei kysy potilaan nimeä, eikä mikään sovelluksessa kehota siihen. Terapeutti voi kuitenkin omasta aloitteestaan kirjoittaa niihin nimen tai muun henkilötiedon. Mikään tuote ei voi estää sitä.</p>
     <p>Jos näin tapahtuu, teksti pysyy <strong>terapeutin laitteella</strong>, ja jos se on kirjoitettu harjoituskortin kenttään, se näkyy kappaleissa, jotka terapeutti tulostaa tai jakaa. Tämän käsittelyn osalta <strong>rekisterinpitäjä on terapeutti itse</strong> osana omaa ammatillista toimintaansa ja niitä velvollisuuksia, jotka terapeutilla jo on potilaitaan kohtaan. Tämän selosteen rekisterinpitäjällä ei ole pääsyä näihin tietoihin, hän ei vastaanota niitä eikä voi poimia niitä.</p>
-    <p>Tätä riskiä rajoittavat seikat ovat tarkistettavissa: <strong>käynnissä on vain yksi ohjelma kerrallaan</strong>, ja ”Uusi ohjelma” poistaa sen kokonaan; huomautus eli kenttä, johon nimi todennäköisimmin päätyisi, <strong>ei tallennu malleihin</strong>; eikä sovellus säilytä viedystä harjoituskortista kopiota.</p>
-    <p>Myös rajoitus on todettava: <strong>malli säilyttää</strong> nimensä sekä rajan, liikelaajuuden ja kuorman tekstit, eikä ”Uusi ohjelma” <strong>poista sitä</strong>. Johonkin näistä kentistä kirjoitettu henkilötieto pysyy mallissa, kunnes terapeutti poistaa sen.</p>
+    <p>Tätä riskiä rajoittavat seikat ovat tarkistettavissa: <strong>käynnissä on vain yksi ohjelma kerrallaan</strong>, ja ”Uusi ohjelma” poistaa sen kokonaan; huomautus eli kenttä, johon nimi todennäköisimmin päätyisi, <strong>ei tallennu malleihin</strong>; ja jos ohjelmaa ei ole liitetty potilaaseen, sovellus ei säilytä sitä, mitä on luovutettu.</p>
+    <p>Myös rajoitus on todettava: <strong>malli säilyttää</strong> nimensä sekä rajan, liikelaajuuden ja kuorman tekstit, eikä ”Uusi ohjelma” <strong>poista sitä</strong>. Johonkin näistä kentistä kirjoitettu henkilötieto pysyy mallissa, kunnes terapeutti poistaa sen. Jos ohjelma on liitetty potilaaseen, <strong>luovutus säilyttää myös huomautukset</strong>, kunnes terapeutti poistaa sen.</p>
 
     <h2>3. Missä tietoja säilytetään ja kuinka kauan</h2>
     <p>Sovelluksen paikallisessa tallennustilassa laitteella, eikä missään muualla. Rekisterinpitäjällä ei ole palvelimia, etävarmuuskopioita eikä pilvipalveluja. Säilytysaika riippuu tiedosta, ja siitä päättää terapeutti:</p>
     <ul>
       <li><strong>käynnissä oleva ohjelma</strong> säilyy, kunnes aloitetaan uusi tai sen tilalle avataan malli;</li>
       <li><strong>mallit</strong> säilyvät, kunnes ne poistetaan yksitellen kohdasta ”Tallennetut ohjelmat”;</li>
+      <li><strong>potilaat ja luovutukset</strong> säilyvät, kunnes terapeutti poistaa ne, yhden luovutuksen kerrallaan tai koko potilaan;</li>
       <li><strong>vakioarvot ja yhteystiedot</strong> säilyvät, kunnes niitä muutetaan tai ne tyhjennetään asetuksissa.</li>
     </ul>
-    <p>Sovelluksen poistaminen poistaa kaiken laitteelta. Jos mallien tiedosto osoittautuu lukukelvottomaksi, sovellus jättää sen koskematta ja ilmoittaa siitä: tällöin sen poistaa vain sovelluksen poistaminen.</p>
-    <p>Jos terapeutilla on käytössä Applen tarjoama iCloud-varmuuskopiointi, paikallinen tallennustila voi sisältyä tähän varmuuskopioon laitteen asetusten ja <a href="https://www.apple.com/legal/privacy/it/" rel="noopener">Applen tietosuojakäytännön</a> mukaisesti. Kyse on käyttäjän ja Applen välisestä käsittelystä, johon rekisterinpitäjä ei osallistu.</p>
+    <p>Sovelluksen poistaminen poistaa kaiken laitteelta. Jos mallien tiedosto tai jonkin potilaan tiedosto osoittautuu lukukelvottomaksi, sovellus jättää sen koskematta ja ilmoittaa siitä: tällöin sen poistaa vain sovelluksen poistaminen.</p>
+
+    <h3>Miten potilaat ja luovutukset on suojattu</h3>
+    <ul>
+      <li>jos laitteelle on asetettu pääsykoodi, <strong>iOS salaa</strong> tiedostot laitteen ollessa lukittuna. Ilman pääsykoodia niitä ei salata, ja sovellus ilmoittaa siitä;</li>
+      <li>luettelo avataan <strong>Face ID:llä, Touch ID:llä tai pääsykoodilla</strong>, kunnes terapeutti poistaa tämän suojauksen käytöstä asetuksissa;</li>
+      <li>ne on <strong>jätetty pois varmuuskopioista</strong>, sekä iCloudin että tietokoneen. Jos laite katoaa, nekin menetetään, ellei terapeutti ole vienyt niistä kopiota;</li>
+      <li><strong>viety kopio</strong> salataan terapeutin valitsemalla salasanalla, jota kukaan, ei edes rekisterinpitäjä, voi palauttaa. Kopio on siellä, minne terapeutti päättää sen sijoittaa, ja siitä hetkestä alkaen sen säilyttämisestä vastaa terapeutti.</li>
+    </ul>
+    <h3>iCloud-varmuuskopiointi</h3>
+    <p>Jos terapeutilla on käytössä Applen tarjoama iCloud-varmuuskopiointi, paikallinen tallennustila voi sisältyä tähän varmuuskopioon, <strong>lukuun ottamatta potilaita ja luovutuksia</strong>, laitteen asetusten ja <a href="https://www.apple.com/legal/privacy/it/" rel="noopener">Applen tietosuojakäytännön</a> mukaisesti. Kyse on käyttäjän ja Applen välisestä käsittelystä, johon rekisterinpitäjä ei osallistu.</p>
 
     <h2>4. Ei seurantaa</h2>
     <p>rehabpro ei sisällä, ei myöskään käytöstä poistetussa muodossa:</p>
@@ -150,7 +166,7 @@
       <li>tilasto-, käyttöanalytiikka- tai telemetriajärjestelmiä;</li>
       <li>automaattisen virheraportoinnin työkaluja;</li>
       <li>mainostunnisteita, mainontaa, profilointia tai automaattisia päätöksiä;</li>
-      <li>pääsyä kameraan tai kuvakirjastoon;</li>
+      <li>pääsyä kameraan, kuvakirjastoon tai koko yhteystietoluetteloon;</li>
       <li>evästeitä tai vastaavia tekniikoita.</li>
     </ul>
     <p>Sovellukseen liitetyssä tietosuojailmoituksessa rekisterinpitäjä ilmoittaa Applelle, että se <strong>ei kerää mitään tietoluokkaa</strong> eikä <strong>harjoita seurantaa</strong>.</p>
@@ -176,7 +192,8 @@
     <p>Asetus (EU) 2016/679 antaa oikeuden saada pääsy tietoihin sekä oikeuden tietojen oikaisemiseen, poistamiseen, käsittelyn rajoittamiseen, vastustamiseen ja siirtämiseen järjestelmästä toiseen (15–22 artikla). On syytä todeta täsmällisesti, miten niitä sovelletaan tässä:</p>
     <ul>
       <li><strong>rekisterinpitäjään nähden</strong>: koska rekisterinpitäjällä ei ole hallussaan käyttäjien eikä heidän potilaidensa henkilötietoja, ei ole mitään poimittavaa, oikaistavaa tai poistettavaa. Pyyntöön vastataan silti, ja vastaus on tämä.</li>
-      <li><strong>laitteella</strong>: hallinta on suoraa ja välitöntä. Terapeutti voi aloittaa uuden ohjelman, poistaa mallit, tyhjentää vakioarvot ja yhteystiedot tai poistaa sovelluksen, jolloin kaikki tiedot poistuvat, eikä sitä tarvitse pyytää keneltäkään.</li>
+      <li><strong>potilaiden osalta</strong>: pyyntö on osoitettava terapeutille, joka voi suoraan sovelluksessa katsella tietoja, oikaista nimen, poistaa luovutuksen tai poistaa potilaan.</li>
+      <li><strong>laitteella</strong>: hallinta on suoraa ja välitöntä. Terapeutti voi aloittaa uuden ohjelman, poistaa mallit, luovutukset ja potilaat, tyhjentää vakioarvot ja yhteystiedot tai poistaa sovelluksen, jolloin kaikki tiedot poistuvat, eikä sitä tarvitse pyytää keneltäkään.</li>
       <li><strong>Appleen nähden</strong>: tiliä, maksua ja tilausta koskevissa tiedoissa on käännyttävä Applen puoleen.</li>
     </ul>
     <p>Valituksen voi tehdä myös Italian valvontaviranomaiselle, joka on <strong>Garante per la protezione dei dati personali</strong> (<a href="https://www.garanteprivacy.it" rel="noopener">garanteprivacy.it</a>).</p>
@@ -186,7 +203,7 @@
     </ul>
 
     <h2>9. Sovelluksen kohderyhmä</h2>
-    <p>rehabpro on tarkoitettu terveydenhuollon ammattilaisille. Sitä ei ole suunnattu alaikäisille, eikä se tietoisesti käsittele alaikäisten tietoja.</p>
+    <p>rehabpro on tarkoitettu terveydenhuollon ammattilaisille, eikä sitä ole suunnattu alaikäisille. Se ei kysy potilaiden ikää: jos potilas on alaikäinen, terapeutin tehtävänä on noudattaa häntä koskevia sääntöjä.</p>
 
     <h2>10. Tähän selosteeseen tehtävät muutokset</h2>
     <p>Mahdolliset muutokset julkaistaan tällä sivulla uuden päivityspäivämäärän kera. Jos muutos koskee käsiteltävien tietojen luonnetta, siitä kerrotaan selvästi sivun alussa.</p>

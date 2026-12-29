@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- DERIVED from the Italian privacy.html of malfix/rehabpro-legal@9de5b41e6a95b9b6a5e07cf87d4f59737c08ef8c (sha256 704cddc84af8e085774d7b9def2d9ead5ee9cb04e9e988ac27d9470c467df7a8) by `node scripts/translate.mjs ingest ro legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
+<!-- DERIVED from the Italian privacy.html of malfix/rehabpro-legal@48468d1146082ca8a0bc56cf8234daae12ee0be6 (sha256 4c9c15fd311a2e5f33f424981d78bcc81f314006a7d75f414b77c4c10bf200f3) by `node scripts/translate.mjs ingest ro legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
 <html lang="ro">
   <head>
     <meta charset="utf-8" />
@@ -99,18 +99,19 @@
   <body>
     <h1>Politica de confidențialitate a rehabpro</h1>
     <p class="non-rivista" style="border: 2px solid var(--accent); border-radius: 10px; padding: 12px 16px; margin: 0 0 26px; font-family: ui-sans-serif, -apple-system, sans-serif; font-size: 15px"><strong>Traducere nerevizuită de un jurist. În caz de neconcordanță, prevalează textul italian.</strong> <a href="../privacy.html">Textul original în limba italiană</a></p>
-    <p class="meta">Ultima actualizare: 28 decembrie 2026</p>
+    <p class="meta">Ultima actualizare: 29 decembrie 2026</p>
 
     <div class="sintesi">
       <h3 style="margin-top: 0">Ce s-a schimbat</h3>
+      <p>Începând cu versiunea 2.2, terapeutul poate <strong>asocia un program cu numele unui pacient</strong> și poate regăsi ulterior ce a înmânat și când. Este opțional. Aceste date rămân pe dispozitivul său: operatorul nu le primește și nu le poate citi. Până la versiunea 2.1 inclusiv, aplicația nu prevede niciun câmp pentru numele unui pacient.</p>
       <p>Începând cu versiunea 2.1, terapeutul poate <strong>salva un program ca șablon</strong> și îl poate redeschide ulterior. Șabloanele rămân pe dispozitiv până la ștergerea lor. Această versiune a politicii descrie și <strong>valorile standard</strong> și <strong>datele de contact ale cabinetului</strong>, pe care aplicația le păstrează și pe care versiunea anterioară nu le enumera. Ca și înainte, nimic din toate acestea nu ajunge la operator.</p>
     </div>
 
     <div class="sintesi">
       <h3 style="margin-top: 0">Pe scurt</h3>
-      <p>rehabpro <strong>nu colectează date cu caracter personal</strong>. Nu solicită crearea unui cont, nu are un server, nu conține niciun sistem de analiză, statistică, publicitate sau raportare a erorilor și nu prevede niciun câmp destinat identificării unui pacient.</p>
-      <p>Programul de exerciții pe care îl alcătuiește terapeutul, șabloanele pe care le salvează și setările rămân <strong>pe dispozitivul său</strong>. Aplicația nu le transmite operatorului și nici altora: terapeutul este cel care tipărește sau partajează fișa, cu cine decide.</p>
-      <p>Aplicația comunică în rețea numai cu Apple, pentru afișarea, achiziționarea și verificarea abonamentului și pentru eventuala solicitare de evaluare. Aceste comunicări <strong>nu transportă</strong> nici programul, nici șabloanele, nici exercițiile, nici vreun text scris de terapeut în aplicație.</p>
+      <p>rehabpro <strong>nu colectează date cu caracter personal</strong>. Nu solicită crearea unui cont, nu are un server, nu conține niciun sistem de analiză, statistică, publicitate sau raportare a erorilor. Dacă terapeutul notează numele unui pacient, acel nume și ceea ce i-a fost înmânat rămân pe dispozitivul terapeutului.</p>
+      <p>Programul de exerciții pe care îl alcătuiește terapeutul, șabloanele pe care le salvează, pacienții și setările rămân <strong>pe dispozitivul său</strong>. Aplicația nu le transmite operatorului și nici altora: terapeutul este cel care tipărește sau partajează fișa, cu cine decide el.</p>
+      <p>Aplicația comunică în rețea numai cu Apple, pentru afișarea, achiziționarea și verificarea abonamentului și pentru eventuala solicitare de evaluare. Aceste comunicări <strong>nu transportă</strong> nici programul, nici șabloanele, nici pacienții, nici exercițiile, nici vreun text scris de terapeut în aplicație.</p>
     </div>
 
     <h2>1. Operatorul de date</h2>
@@ -122,27 +123,42 @@
     <ul>
       <li><strong>programul în curs</strong>: exercițiile alese din catalogul inclus în aplicație, cu dozele, limitele și notele pe care le scrie terapeutul, și săptămânile eventualului jurnal de exerciții;</li>
       <li><strong>programele salvate ca șabloane</strong>: un nume de cel mult 40 de caractere ales de terapeut, exercițiile, dozele, limitele și săptămânile jurnalului. <strong>Notele nu sunt salvate niciodată</strong> într-un șablon;</li>
+      <li><strong>pacienții și predările</strong>, opționale, începând cu versiunea 2.2: numele pe care terapeutul îl scrie sau îl preia dintr-un singur contact și, pentru fiecare fișă tipărită sau partajată pentru acel pacient, exercițiile, dozele, limitele, notele, săptămânile jurnalului, data, ora, limba și dacă a fost tipărită sau partajată. Împreună, aceste date <strong>pot dezvălui informații privind sănătatea</strong>;</li>
       <li><strong>valorile standard</strong> pe care terapeutul le stabilește pentru repetări, serii, timp de menținere și frecvență;</li>
       <li><strong>datele de contact ale cabinetului</strong>, opționale: numele terapeutului sau al cabinetului, telefon și e-mail. Sunt tipărite pe fișe și, prin urmare, ajung la cei care le primesc;</li>
       <li><strong>starea de activare a abonamentului</strong>, astfel cum este comunicată de Apple.</li>
     </ul>
-    <p>Nu există și nu este prevăzut niciun câmp a cărui funcție să fie identificarea unui pacient: niciun nume, nicio dată de naștere, niciun cod, niciun antet liber tipărit pe fișă. Numele unui șablon îi servește terapeutului pentru a-l regăsi, nu apare pe fișă, iar lângă câmp aplicația avertizează că numele pacientului nu trebuie scris acolo. Aceasta nu este o opțiune de configurare, ci o proprietate a produsului, verificată prin controale automate ale codului sursă la fiecare modificare.</p>
+    <p>Despre pacient, aplicația cere <strong>numai numele</strong>: nicio dată de naștere, niciun cod, nicio informație de contact, niciun diagnostic, nicio dată privind durerea sau evoluția tratamentului. Numele <strong>nu apare pe fișă</strong> și nici în numele fișierului partajat. Pentru a-l prelua din Contacte, aplicația deschide lista iOS și primește numai contactul ales, din care păstrează numele: nu solicită acces la agenda de contacte.</p>
+    <p>Numele unui șablon îi servește terapeutului pentru a-l regăsi, nu apare pe fișă, iar lângă câmp aplicația avertizează că numele pacientului nu trebuie scris acolo.</p>
+
+    <h3>Datele pacienților: cine răspunde de ele</h3>
+    <p>Pentru datele propriilor pacienți, <strong>operatorul de date este terapeutul</strong>: stabilește temeiul juridic al prelucrării lor, îi informează pe pacienți și decide cât timp le păstrează. Operatorul care emite prezenta politică furnizează instrumentul, nu primește aceste date și nu le poate citi, recupera sau șterge.</p>
 
     <h3>Riscul rezidual, declarat în loc să fie trecut sub tăcere</h3>
-    <p>Unele câmpuri pe care le completează terapeutul sunt <strong>text liber</strong>: limita („Oprire când”), amplitudinea, încărcătura, nota și numele unui șablon. Niciunul dintre ele nu solicită date ale unui pacient și nimic din aplicație nu le cere. Totuși, un terapeut poate, din proprie inițiativă, să scrie în ele un nume sau o altă dată cu caracter personal. Niciun produs nu poate împiedica acest lucru.</p>
+    <p>Unele câmpuri pe care le completează terapeutul sunt <strong>text liber</strong>: limita („Oprire când”), amplitudinea, încărcătura, nota și numele unui șablon. Niciunul dintre ele nu solicită numele unui pacient și nimic din aplicație nu îl cere. Totuși, un terapeut poate, din proprie inițiativă, să scrie în ele un nume sau o altă dată cu caracter personal. Niciun produs nu poate împiedica acest lucru.</p>
     <p>Dacă se întâmplă acest lucru, textul respectiv rămâne <strong>pe dispozitivul terapeutului</strong> și, dacă este scris într-un câmp al fișei, apare pe exemplarele pe care terapeutul le tipărește sau le partajează. Pentru această prelucrare, <strong>operatorul este terapeutul însuși</strong>, în cadrul propriei activități profesionale și al obligațiilor care îi revin deja față de proprii pacienți. Operatorul care emite prezenta politică nu are acces la aceste date, nu le primește și nu le poate extrage.</p>
-    <p>Circumstanțele care limitează acest risc pot fi verificate: există <strong>un singur program în curs la un moment dat</strong>, pe care „Program nou” îl șterge în întregime; nota, câmpul în care este cel mai probabil să ajungă un nume, <strong>nu este salvată în șabloane</strong>; iar aplicația nu păstrează nicio copie a fișei exportate.</p>
-    <p>Trebuie menționată și limitarea: <strong>un șablon păstrează</strong> propriul nume și textele pentru limită, amplitudine și încărcătură, iar „Program nou” <strong>nu îl șterge</strong>. O dată cu caracter personal scrisă în unul dintre aceste câmpuri rămâne în șablon până când terapeutul îl șterge.</p>
+    <p>Circumstanțele care limitează acest risc pot fi verificate: există <strong>un singur program în curs la un moment dat</strong>, pe care „Program nou” îl șterge în întregime; nota, câmpul în care este cel mai probabil să ajungă un nume, <strong>nu este salvată în șabloane</strong>; iar, dacă programul nu este asociat cu un pacient, aplicația nu păstrează ceea ce a fost înmânat.</p>
+    <p>Trebuie menționată și limitarea: <strong>un șablon păstrează</strong> propriul nume și textele pentru limită, amplitudine și încărcătură, iar „Program nou” <strong>nu îl șterge</strong>. O dată cu caracter personal scrisă în unul dintre aceste câmpuri rămâne în șablon până când terapeutul îl șterge. Dacă programul este asociat cu un pacient, <strong>predarea păstrează și notele</strong>, până când terapeutul o șterge.</p>
 
     <h2>3. Unde sunt păstrate datele și pentru cât timp</h2>
     <p>În spațiul de stocare local al aplicației, pe dispozitiv, și nicăieri altundeva. Nu există servere, copii de rezervă la distanță sau servicii cloud gestionate de operator. Durata depinde de tipul datelor și este decisă de terapeut:</p>
     <ul>
       <li><strong>programul în curs</strong> rămâne până când se începe unul nou sau se deschide un șablon în locul lui;</li>
       <li><strong>șabloanele</strong> rămân până la ștergerea lor, unul câte unul, din „Programe salvate”;</li>
+      <li><strong>pacienții și predările</strong> rămân până la ștergerea lor de către terapeut, câte o predare pe rând sau un pacient în întregime;</li>
       <li><strong>valorile standard și datele de contact</strong> rămân până când sunt modificate sau golite în setări.</li>
     </ul>
-    <p>Dezinstalarea aplicației elimină totul de pe dispozitiv. Dacă fișierul șabloanelor se dovedește ilizibil, aplicația îl lasă intact și semnalează acest lucru: în acest caz, numai dezinstalarea îl elimină.</p>
-    <p>Dacă terapeutul are activată copia de rezervă iCloud furnizată de Apple, spațiul de stocare local poate fi inclus în această copie de rezervă în funcție de configurările dispozitivului și de <a href="https://www.apple.com/legal/privacy/it/" rel="noopener">politica de confidențialitate a Apple</a>. Este vorba despre o prelucrare care are loc între utilizator și Apple, față de care operatorul este străin.</p>
+    <p>Dezinstalarea aplicației elimină totul de pe dispozitiv. Dacă fișierul șabloanelor sau cel al unui pacient se dovedește ilizibil, aplicația îl lasă intact și semnalează acest lucru: în acest caz, numai dezinstalarea îl elimină.</p>
+
+    <h3>Cum sunt protejați pacienții și predările</h3>
+    <ul>
+      <li>dacă pe dispozitiv este setat un cod, fișierele sunt <strong>criptate de iOS</strong> atunci când dispozitivul este blocat. Fără un cod nu sunt criptate, iar aplicația semnalează acest lucru;</li>
+      <li>lista se deschide cu <strong>Face ID, Touch ID sau codul</strong>, atât timp cât terapeutul nu dezactivează această protecție în setări;</li>
+      <li>sunt <strong>excluse din copiile de rezervă</strong> iCloud și din cele ale computerului. Dacă dispozitivul se pierde, se pierd și ele, cu excepția unei copii exportate de terapeut;</li>
+      <li><strong>copia exportată</strong> este criptată cu o parolă aleasă de terapeut, pe care nimeni, nici măcar operatorul, nu o poate recupera. Copia se află acolo unde terapeutul decide să o pună și, din acel moment, el este cel care o păstrează în siguranță.</li>
+    </ul>
+    <h3>Copia de rezervă iCloud</h3>
+    <p>Dacă terapeutul are activată copia de rezervă iCloud furnizată de Apple, spațiul de stocare local poate fi inclus în această copie de rezervă, <strong>cu excepția pacienților și a predărilor</strong>, în funcție de configurările dispozitivului și de <a href="https://www.apple.com/legal/privacy/it/" rel="noopener">politica de confidențialitate a Apple</a>. Este vorba despre o prelucrare care are loc între utilizator și Apple, față de care operatorul este străin.</p>
 
     <h2>4. Absența urmăririi</h2>
     <p>rehabpro nu conține, nici sub formă dezactivată:</p>
@@ -150,7 +166,7 @@
       <li>sisteme de statistică, de analiză a utilizării sau de telemetrie;</li>
       <li>instrumente de raportare automată a erorilor;</li>
       <li>identificatori publicitari, publicitate, creare de profiluri sau decizii automatizate;</li>
-      <li>acces la cameră sau la biblioteca foto;</li>
+      <li>acces la cameră, la biblioteca foto sau la întreaga agendă de contacte;</li>
       <li>cookie-uri sau tehnologii echivalente.</li>
     </ul>
     <p>În declarația de confidențialitate atașată aplicației, operatorul declară către Apple că <strong>nu colectează nicio categorie de date</strong> și că <strong>nu efectuează urmărire</strong>.</p>
@@ -176,7 +192,8 @@
     <p>Regulamentul (UE) 2016/679 conferă drepturile de acces, rectificare, ștergere, restricționare, opoziție și portabilitate (art. 15–22). Trebuie precizat exact cum se aplică acestea aici:</p>
     <ul>
       <li><strong>față de operator</strong>: întrucât acesta nu deține date cu caracter personal ale utilizatorilor și nici ale pacienților acestora, nu există nimic de extras, de rectificat sau de șters. O solicitare primește totuși un răspuns, iar răspunsul va fi acesta.</li>
-      <li><strong>pe dispozitiv</strong>: controlul este direct și imediat. Terapeutul poate începe un program nou, șterge șabloanele, goli valorile standard și datele de contact sau dezinstala aplicația pentru o eliminare completă, fără a fi nevoie să solicite acest lucru cuiva.</li>
+      <li><strong>pentru pacienți</strong>: solicitarea trebuie adresată terapeutului, care poate consulta datele, corecta numele, șterge o predare sau șterge pacientul direct în aplicație.</li>
+      <li><strong>pe dispozitiv</strong>: controlul este direct și imediat. Terapeutul poate începe un program nou, șterge șabloanele, predările și pacienții, goli valorile standard și datele de contact sau dezinstala aplicația pentru o eliminare completă, fără a fi nevoie să solicite acest lucru cuiva.</li>
       <li><strong>față de Apple</strong>: pentru datele contului, ale plății și ale abonamentului, este necesar să se adreseze Apple.</li>
     </ul>
     <p>De asemenea, se poate depune o plângere la autoritatea de supraveghere italiană, <strong>Garante per la protezione dei dati personali</strong> (<a href="https://www.garanteprivacy.it" rel="noopener">garanteprivacy.it</a>).</p>
@@ -186,7 +203,7 @@
     </ul>
 
     <h2>9. Destinatarii aplicației</h2>
-    <p>rehabpro este destinată profesioniștilor din domeniul sănătății. Nu se adresează minorilor și nu prelucrează în mod conștient date ale minorilor.</p>
+    <p>rehabpro este destinată profesioniștilor din domeniul sănătății și nu se adresează minorilor. Nu solicită vârsta pacienților: dacă un pacient este minor, îi revine terapeutului să respecte regulile care îl privesc pe acesta.</p>
 
     <h2>10. Modificări ale prezentei politici</h2>
     <p>Eventualele modificări vor fi publicate pe această pagină, cu o nouă dată de actualizare. Dacă o modificare ar privi natura datelor prelucrate, aceasta va fi evidențiată la începutul paginii.</p>

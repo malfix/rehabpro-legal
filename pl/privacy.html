@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- DERIVED from the Italian privacy.html of malfix/rehabpro-legal@9de5b41e6a95b9b6a5e07cf87d4f59737c08ef8c (sha256 704cddc84af8e085774d7b9def2d9ead5ee9cb04e9e988ac27d9470c467df7a8) by `node scripts/translate.mjs ingest pl legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
+<!-- DERIVED from the Italian privacy.html of malfix/rehabpro-legal@48468d1146082ca8a0bc56cf8234daae12ee0be6 (sha256 4c9c15fd311a2e5f33f424981d78bcc81f314006a7d75f414b77c4c10bf200f3) by `node scripts/translate.mjs ingest pl legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
 <html lang="pl">
   <head>
     <meta charset="utf-8" />
@@ -99,18 +99,19 @@
   <body>
     <h1>Polityka prywatności rehabpro</h1>
     <p class="non-rivista" style="border: 2px solid var(--accent); border-radius: 10px; padding: 12px 16px; margin: 0 0 26px; font-family: ui-sans-serif, -apple-system, sans-serif; font-size: 15px"><strong>Tłumaczenie niezweryfikowane przez prawnika. W razie rozbieżności rozstrzyga tekst włoski.</strong> <a href="../privacy.html">Tekst oryginalny w języku włoskim</a></p>
-    <p class="meta">Ostatnia aktualizacja: 28 grudnia 2026</p>
+    <p class="meta">Ostatnia aktualizacja: 29 grudnia 2026</p>
 
     <div class="sintesi">
       <h3 style="margin-top: 0">Co się zmieniło</h3>
+      <p>Od wersji 2.2 terapeuta może <strong>powiązać program z imieniem i nazwiskiem pacjenta</strong> i później odnaleźć, co zostało przekazane i kiedy. Jest to nieobowiązkowe. Dane te pozostają na urządzeniu terapeuty: administrator ich nie otrzymuje i nie może ich odczytać. Do wersji 2.1 włącznie aplikacja nie przewiduje żadnego pola na imię i nazwisko pacjenta.</p>
       <p>Od wersji 2.1 terapeuta może <strong>zapisać program jako szablon</strong> i otworzyć go ponownie później. Szablony pozostają na urządzeniu do czasu ich usunięcia. Ta wersja polityki opisuje również <strong>wartości standardowe</strong> i <strong>dane kontaktowe gabinetu</strong>, które aplikacja przechowuje, a których poprzednia wersja nie wymieniała. Tak jak wcześniej nic z tego nie trafia do administratora.</p>
     </div>
 
     <div class="sintesi">
       <h3 style="margin-top: 0">W skrócie</h3>
-      <p>rehabpro <strong>nie gromadzi danych osobowych</strong>. Nie wymaga założenia konta, nie ma serwera, nie zawiera żadnego systemu analityki, statystyki, reklamy ani zgłaszania błędów i nie przewiduje żadnego pola przeznaczonego do identyfikacji pacjenta.</p>
-      <p>Program ćwiczeń układany przez terapeutę, zapisane szablony i ustawienia pozostają <strong>na jego urządzeniu</strong>. Aplikacja nie przekazuje ich administratorowi ani innym osobom: to terapeuta drukuje lub udostępnia kartę, komu sam zdecyduje.</p>
-      <p>Aplikacja łączy się przez sieć wyłącznie z Apple, aby wyświetlić, kupić i zweryfikować subskrypcję oraz w związku z ewentualną prośbą o ocenę. Ta komunikacja <strong>nie przenosi</strong> programu, szablonów, ćwiczeń ani żadnego tekstu wpisanego przez terapeutę w aplikacji.</p>
+      <p>rehabpro <strong>nie gromadzi danych osobowych</strong>. Nie wymaga założenia konta, nie ma serwera, nie zawiera żadnego systemu analityki, statystyki, reklamy ani zgłaszania błędów. Jeśli terapeuta zapisze imię i nazwisko pacjenta, to imię i nazwisko oraz to, co zostało temu pacjentowi przekazane, pozostają na urządzeniu terapeuty.</p>
+      <p>Program ćwiczeń układany przez terapeutę, zapisywane szablony, pacjenci i ustawienia pozostają <strong>na jego urządzeniu</strong>. Aplikacja nie przekazuje ich administratorowi ani innym osobom: to terapeuta drukuje lub udostępnia kartę, komu sam zdecyduje.</p>
+      <p>Aplikacja łączy się przez sieć wyłącznie z Apple, aby wyświetlić, kupić i zweryfikować subskrypcję oraz w związku z ewentualną prośbą o ocenę. Ta komunikacja <strong>nie przenosi</strong> ani programu, ani szablonów, ani pacjentów, ani ćwiczeń, ani żadnego tekstu wpisanego przez terapeutę w aplikacji.</p>
     </div>
 
     <h2>1. Administrator danych</h2>
@@ -122,27 +123,42 @@
     <ul>
       <li><strong>bieżący program</strong>: ćwiczenia wybrane z katalogu zawartego w aplikacji, wraz z dawkami, limitami i uwagami wpisywanymi przez terapeutę oraz tygodniami ewentualnego dziennika ćwiczeń;</li>
       <li><strong>programy zapisane jako szablony</strong>: wybrana przez terapeutę nazwa o długości do 40 znaków, ćwiczenia, dawki, limity i tygodnie dziennika. <strong>Uwagi nigdy nie są zapisywane</strong> w szablonie;</li>
+      <li><strong>pacjenci i przekazania</strong>, nieobowiązkowo, od wersji 2.2: imię i nazwisko, które terapeuta wpisuje lub pobiera z pojedynczego kontaktu, oraz, dla każdej karty wydrukowanej lub udostępnionej dla tego pacjenta, ćwiczenia, dawki, limity, uwagi, tygodnie dziennika, data, godzina, język oraz to, czy została wydrukowana, czy udostępniona. Łącznie dane te <strong>mogą ujawniać informacje o stanie zdrowia</strong>;</li>
       <li><strong>wartości standardowe</strong> ustawiane przez terapeutę dla powtórzeń, serii, czasu utrzymania i częstotliwości;</li>
       <li><strong>dane kontaktowe gabinetu</strong>, nieobowiązkowe: imię i nazwisko terapeuty lub nazwa gabinetu, telefon i e-mail. Są drukowane na kartach, a więc docierają do osób, które je otrzymują;</li>
       <li><strong>stan aktywacji subskrypcji</strong>, w postaci przekazanej przez Apple.</li>
     </ul>
-    <p>Nie istnieje i nie jest przewidziane żadne pole, którego funkcją byłaby identyfikacja pacjenta: żadnego imienia i nazwiska, żadnej daty urodzenia, żadnego kodu, żadnego dowolnego nagłówka drukowanego na karcie. Nazwa szablonu służy terapeucie do jego odnalezienia, nie pojawia się na karcie, a obok pola aplikacja ostrzega, że nie należy wpisywać tam nazwiska pacjenta. Nie jest to kwestia konfiguracji, lecz właściwość produktu, weryfikowana przez automatyczne kontrole kodu źródłowego przy każdej zmianie.</p>
+    <p>W odniesieniu do pacjenta aplikacja prosi <strong>wyłącznie o imię i nazwisko</strong>: żadnej daty urodzenia, żadnego kodu, żadnych danych kontaktowych, żadnej diagnozy, żadnych danych o bólu ani o przebiegu leczenia. Imię i nazwisko <strong>nie pojawia się na karcie</strong> ani w nazwie udostępnianego pliku. Aby pobrać je z Kontaktów, aplikacja otwiera listę systemu iOS i otrzymuje tylko wybrany kontakt, z którego zachowuje imię i nazwisko: nie prosi o dostęp do książki adresowej.</p>
+    <p>Nazwa szablonu służy terapeucie do jego odnalezienia, nie pojawia się na karcie, a obok pola aplikacja ostrzega, że nie należy wpisywać tam imienia i nazwiska pacjenta.</p>
+
+    <h3>Dane pacjentów: kto za nie odpowiada</h3>
+    <p>W odniesieniu do danych własnych pacjentów <strong>administratorem danych jest terapeuta</strong>: ustala podstawę prawną ich przetwarzania, informuje pacjentów i decyduje, jak długo je przechowywać. Administrator objęty niniejszą polityką dostarcza narzędzie, nie otrzymuje tych danych i nie może ich odczytać, odzyskać ani usunąć.</p>
 
     <h3>Ryzyko resztkowe — ujawnione, a nie przemilczane</h3>
-    <p>Niektóre pola wypełniane przez terapeutę to <strong>dowolny tekst</strong>: limit («Przerwać, gdy»), zakres ruchu, obciążenie, uwaga i nazwa szablonu. Żadne z nich nie wymaga danych pacjenta i nic w aplikacji do tego nie zachęca. Terapeuta może jednak z własnej inicjatywy wpisać w nich imię lub inną daną osobową. Żaden produkt nie jest w stanie temu zapobiec.</p>
+    <p>Niektóre pola wypełniane przez terapeutę to <strong>dowolny tekst</strong>: limit («Przerwać, gdy»), zakres ruchu, obciążenie, uwaga i nazwa szablonu. Żadne z nich nie wymaga imienia i nazwiska pacjenta i nic w aplikacji do ich wpisania nie zachęca. Terapeuta może jednak z własnej inicjatywy wpisać w nich imię i nazwisko lub inną daną osobową. Żaden produkt nie jest w stanie temu zapobiec.</p>
     <p>Jeśli tak się stanie, tekst ten pozostaje <strong>na urządzeniu terapeuty</strong>, a jeśli wpisano go w polu karty, pojawia się na egzemplarzach drukowanych lub udostępnianych przez terapeutę. W odniesieniu do tego przetwarzania <strong>administratorem jest sam terapeuta</strong>, w ramach swojej działalności zawodowej i obowiązków, które już na nim ciążą wobec jego pacjentów. Administrator objęty niniejszą polityką nie ma dostępu do tych danych, nie otrzymuje ich i nie może ich pozyskać.</p>
-    <p>Okoliczności ograniczające to ryzyko można sprawdzić: istnieje <strong>tylko jeden bieżący program naraz</strong>, który «Nowy program» usuwa w całości; uwaga, czyli pole, w którym nazwisko może się znaleźć najłatwiej, <strong>nie jest zapisywana w szablonach</strong>; a aplikacja nie przechowuje żadnej kopii wyeksportowanej karty.</p>
-    <p>Trzeba też wskazać ograniczenie: <strong>szablon zachowuje</strong> swoją nazwę oraz teksty limitu, zakresu ruchu i obciążenia, a «Nowy program» <strong>go nie usuwa</strong>. Dana osobowa wpisana w jednym z tych pól pozostaje w szablonie, dopóki terapeuta go nie usunie.</p>
+    <p>Okoliczności ograniczające to ryzyko można sprawdzić: istnieje <strong>tylko jeden bieżący program naraz</strong>, który «Nowy program» usuwa w całości; uwaga, czyli pole, w którym imię i nazwisko może się znaleźć najłatwiej, <strong>nie jest zapisywana w szablonach</strong>; a jeśli program nie jest powiązany z pacjentem, aplikacja nie przechowuje tego, co zostało przekazane.</p>
+    <p>Trzeba też wskazać ograniczenie: <strong>szablon zachowuje</strong> swoją nazwę oraz teksty limitu, zakresu ruchu i obciążenia, a «Nowy program» <strong>go nie usuwa</strong>. Dana osobowa wpisana w jednym z tych pól pozostaje w szablonie, dopóki terapeuta go nie usunie. Jeśli program jest powiązany z pacjentem, <strong>przekazanie zachowuje także uwagi</strong>, dopóki terapeuta nie usunie tego przekazania.</p>
 
     <h2>3. Gdzie i jak długo przechowywane są dane</h2>
     <p>W lokalnym magazynie danych aplikacji, na urządzeniu, i nigdzie indziej. Nie istnieją serwery, zdalne kopie zapasowe ani usługi chmurowe zarządzane przez administratora. Okres przechowywania zależy od rodzaju danych i decyduje o nim terapeuta:</p>
     <ul>
       <li><strong>bieżący program</strong> pozostaje do czasu rozpoczęcia nowego lub otwarcia w jego miejsce szablonu;</li>
       <li><strong>szablony</strong> pozostają do czasu usunięcia, pojedynczo, w «Zapisane programy»;</li>
+      <li><strong>pacjenci i przekazania</strong> pozostają do czasu usunięcia przez terapeutę, po jednym przekazaniu albo całego pacjenta naraz;</li>
       <li><strong>wartości standardowe i dane kontaktowe</strong> pozostają do czasu ich zmiany lub wyczyszczenia w ustawieniach.</li>
     </ul>
-    <p>Odinstalowanie aplikacji usuwa wszystko z urządzenia. Jeśli plik szablonów okaże się nieczytelny, aplikacja pozostawia go nienaruszonym i o tym informuje: w takim przypadku usuwa go tylko odinstalowanie.</p>
-    <p>Jeśli terapeuta ma włączoną kopię zapasową iCloud oferowaną przez Apple, lokalny magazyn danych może zostać objęty tą kopią zgodnie z ustawieniami urządzenia i <a href="https://www.apple.com/legal/privacy/it/" rel="noopener">polityką prywatności Apple</a>. Jest to przetwarzanie odbywające się między użytkownikiem a Apple, w którym administrator nie uczestniczy.</p>
+    <p>Odinstalowanie aplikacji usuwa wszystko z urządzenia. Jeśli plik szablonów lub plik pacjenta okaże się nieczytelny, aplikacja pozostawia go nienaruszonym i o tym informuje: w takim przypadku usuwa go tylko odinstalowanie.</p>
+
+    <h3>Jak chronieni są pacjenci i przekazania</h3>
+    <ul>
+      <li>jeśli na urządzeniu ustawiono kod, pliki są <strong>szyfrowane przez iOS</strong>, gdy urządzenie jest zablokowane. Bez kodu nie są szyfrowane, o czym aplikacja informuje;</li>
+      <li>lista otwiera się za pomocą <strong>Face ID, Touch ID lub kodu</strong>, dopóki terapeuta nie wyłączy tej ochrony w ustawieniach;</li>
+      <li>są <strong>wyłączeni z kopii zapasowych</strong> iCloud i komputera. W razie utraty urządzenia dane te również zostają utracone, chyba że istnieje kopia wyeksportowana przez terapeutę;</li>
+      <li><strong>wyeksportowana kopia</strong> jest zaszyfrowana hasłem wybranym przez terapeutę, którego nikt, nawet administrator, nie może odzyskać. Kopia znajduje się tam, gdzie terapeuta zdecyduje się ją umieścić, i od tej chwili to on sprawuje nad nią pieczę.</li>
+    </ul>
+    <h3>Kopia zapasowa iCloud</h3>
+    <p>Jeśli terapeuta ma włączoną kopię zapasową iCloud oferowaną przez Apple, lokalny magazyn danych, <strong>z wyjątkiem pacjentów i przekazań</strong>, może zostać objęty tą kopią zgodnie z ustawieniami urządzenia i <a href="https://www.apple.com/legal/privacy/it/" rel="noopener">polityką prywatności Apple</a>. Jest to przetwarzanie odbywające się między użytkownikiem a Apple, w którym administrator nie uczestniczy.</p>
 
     <h2>4. Brak śledzenia</h2>
     <p>rehabpro nie zawiera, także w postaci nieaktywnej:</p>
@@ -150,7 +166,7 @@
       <li>systemów statystyki, analizy użytkowania ani telemetrii;</li>
       <li>narzędzi automatycznego zgłaszania błędów;</li>
       <li>identyfikatorów reklamowych, reklam, profilowania ani zautomatyzowanego podejmowania decyzji;</li>
-      <li>dostępu do aparatu ani do biblioteki zdjęć;</li>
+      <li>dostępu do aparatu, do biblioteki zdjęć ani do całej książki adresowej z kontaktami;</li>
       <li>plików cookie ani równoważnych technologii.</li>
     </ul>
     <p>W oświadczeniu o prywatności dołączonym do aplikacji administrator deklaruje wobec Apple, że <strong>nie gromadzi żadnej kategorii danych</strong> i <strong>nie prowadzi śledzenia</strong>.</p>
@@ -176,7 +192,8 @@
     <p>Rozporządzenie (UE) 2016/679 przyznaje prawo dostępu, sprostowania, usunięcia, ograniczenia przetwarzania, sprzeciwu i przenoszenia danych (art. 15–22). Należy dokładnie wyjaśnić, jak mają one tu zastosowanie:</p>
     <ul>
       <li><strong>wobec administratora</strong>: ponieważ nie posiada on danych osobowych użytkowników ani ich pacjentów, nie ma czego pozyskać, sprostować ani usunąć. Wniosek otrzyma jednak odpowiedź i będzie nią właśnie ta.</li>
-      <li><strong>na urządzeniu</strong>: kontrola jest bezpośrednia i natychmiastowa. Terapeuta może rozpocząć nowy program, usunąć szablony, wyczyścić wartości standardowe i dane kontaktowe albo odinstalować aplikację, aby usunąć wszystko, bez konieczności zwracania się o to do kogokolwiek.</li>
+      <li><strong>w przypadku pacjentów</strong>: wniosek należy skierować do terapeuty, który może przejrzeć dane, poprawić imię i nazwisko, usunąć przekazanie lub usunąć pacjenta bezpośrednio w aplikacji.</li>
+      <li><strong>na urządzeniu</strong>: kontrola jest bezpośrednia i natychmiastowa. Terapeuta może rozpocząć nowy program, usunąć szablony, przekazania i pacjentów, wyczyścić wartości standardowe i dane kontaktowe albo odinstalować aplikację, aby usunąć wszystko, bez konieczności zwracania się o to do kogokolwiek.</li>
       <li><strong>wobec Apple</strong>: w sprawie danych konta, płatności i subskrypcji należy zwracać się do Apple.</li>
     </ul>
     <p>Można również wnieść skargę do włoskiego organu nadzorczego, <strong>Garante per la protezione dei dati personali</strong> (<a href="https://www.garanteprivacy.it" rel="noopener">garanteprivacy.it</a>).</p>
@@ -186,7 +203,7 @@
     </ul>
 
     <h2>9. Adresaci aplikacji</h2>
-    <p>rehabpro jest przeznaczona dla pracowników ochrony zdrowia. Nie jest skierowana do małoletnich i nie przetwarza świadomie danych małoletnich.</p>
+    <p>rehabpro jest przeznaczona dla pracowników ochrony zdrowia i nie jest skierowana do małoletnich. Nie pyta o wiek pacjentów: jeśli pacjent jest małoletni, przestrzeganie dotyczących go przepisów należy do terapeuty.</p>
 
     <h2>10. Zmiany niniejszej polityki</h2>
     <p>Ewentualne zmiany zostaną opublikowane na tej stronie wraz z nową datą aktualizacji. Jeśli zmiana dotyczyłaby charakteru przetwarzanych danych, zostanie to wyraźnie zaznaczone na początku.</p>

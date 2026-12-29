@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- DERIVED from the Italian termini.html of malfix/rehabpro-legal@9de5b41e6a95b9b6a5e07cf87d4f59737c08ef8c (sha256 dbb3ae6e712860979508df22b92b075d2973cc40464e3f131f391d5b4388dfd1) by `node scripts/translate.mjs ingest cs legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
+<!-- DERIVED from the Italian termini.html of malfix/rehabpro-legal@48468d1146082ca8a0bc56cf8234daae12ee0be6 (sha256 0e9b8eb99bebd7c2d32c582bc189991f184424b7a37ff2c45af6381fd234450d) by `node scripts/translate.mjs ingest cs legal` — never edited by hand. reviewed: false — an LLM translated it and no lawyer has read it. -->
 <html lang="cs">
   <head>
     <meta charset="utf-8" />
@@ -107,7 +107,7 @@
   <body>
     <h1>Podmínky a upozornění aplikace rehabpro</h1>
     <p class="non-rivista" style="border: 2px solid var(--accent); border-radius: 10px; padding: 12px 16px; margin: 0 0 26px; font-family: ui-sans-serif, -apple-system, sans-serif; font-size: 15px"><strong>Překlad nebyl zkontrolován právníkem. V případě rozporu má přednost italský text.</strong> <a href="../termini.html">Původní text v italštině</a></p>
-    <p class="meta">Poslední aktualizace: 28. prosince 2026</p>
+    <p class="meta">Poslední aktualizace: 29. prosince 2026</p>
 
     <div class="clinica">
       <h2>Klinické upozornění</h2>
@@ -115,6 +115,7 @@
       <p><strong>Klinický úsudek náleží výhradně fyzioterapeutovi</strong>, který program sestavuje: výběr cvičení, jejich dávkování, omezení, která je třeba dodržet, a vhodnost pro konkrétního pacienta jsou a zůstávají jeho odborným rozhodnutím, přijatým na jeho odpovědnost.</p>
       <p>Aplikace nenavrhuje žádnou hodnotu dávky. Pole jsou zpočátku prázdná, s výjimkou <strong>standardních hodnot nastavených samotným fyzioterapeutem</strong>: ty se navrhují u nových cvičení, jsou viditelně odlišené a tisknou se až poté, co je fyzioterapeut potvrdí. Co není napsáno nebo potvrzeno, se netiskne.</p>
       <p><strong>Program uložený jako šablona</strong> obsahuje dávky a omezení zvolené v okamžiku uložení. Před předáním jinému pacientovi je nutné je pro danou osobu znovu posoudit.</p>
+      <p>Od verze 2.2 <strong>navázání na předchozí předání</strong> znovu načte cvičení a hodnoty, které fyzioterapeut tehdy napsal pro téhož pacienta. Číselné dávky je třeba znovu potvrdit. Před novým předáním je nutné vše znovu posoudit: aplikace nenavrhuje žádnou progresi.</p>
       <p><strong>Před předáním listu pacientovi</strong> je fyzioterapeut povinen ověřit, že vybraná cvičení, popisy pohybů a uvedená omezení jsou vhodné pro danou osobu a daný stav. Popisné texty obsažené v katalogu jsou podpůrným materiálem pro sestavování a nepředstavují klinický pokyn.</p>
       <p><strong>Popisy cvičení nebyly zkontrolovány zdravotnickým pracovníkem.</strong> V jiných jazycích než v italštině jsou navíc přeloženy pomocí nástrojů umělé inteligence a nebyly zkontrolovány překladatelem. Před předáním je proto nutné je přečíst celé.</p>
     </div>
@@ -155,11 +156,12 @@
 
     <h2>3. Požadavky a fungování</h2>
     <p>rehabpro funguje <strong>bez připojení k internetu</strong> a nevyžaduje založení účtu. Připojení je nutné pouze k nákupu a k ověření předplatného u společnosti Apple. Nelze-li předplatné při předání ověřit, aplikace požádá o opakování pokusu s připojením; program zůstává neporušený.</p>
-    <p>Programy, šablony a nastavení jsou uloženy pouze v zařízení: poskytovatel nemá jejich kopii a po odinstalování aplikace nebo ztrátě zařízení je <strong>nemůže obnovit</strong>.</p>
+    <p>Programy, šablony, pacienti a nastavení jsou uloženi pouze v zařízení: poskytovatel nemá jejich kopii a po odinstalování aplikace nebo ztrátě zařízení <strong>je nemůže obnovit</strong>.</p>
+    <p>Pacienti a předání jsou vyloučeni ze záloh. Aby o ně fyzioterapeut nepřišel, může exportovat jejich zašifrovanou kopii: bez hesla zvoleného v daném okamžiku se kopie neotevře a poskytovatel heslo nemůže obnovit. Historie předání je pro fyzioterapeuta pomůckou k zapamatování a <strong>nenahrazuje zdravotnickou dokumentaci</strong>, kterou mu ukládá vést zákon.</p>
     <p>Tisk a sdílení listu využívají funkce operačního systému zařízení.</p>
 
     <h2>4. Zpracování údajů</h2>
-    <p>Aplikace neshromažďuje osobní údaje a nemá pole určená k identifikaci pacienta. Podrobnosti jsou popsány v <a href="privacy.html">zásadách ochrany osobních údajů</a>, které jsou nedílnou součástí těchto upozornění.</p>
+    <p>Aplikace neodesílá osobní údaje poskytovateli. Pokud si v ní fyzioterapeut poznamená jméno pacienta, je správcem těchto údajů fyzioterapeut, který se zavazuje zpracovávat je v souladu s předpisy, které se na něj vztahují. Podrobnosti jsou popsány v <a href="privacy.html">zásadách ochrany osobních údajů</a>, které jsou nedílnou součástí těchto upozornění.</p>
 
     <h2>5. Kontakty</h2>
     <p>Poskytovatel: <strong>Emanuele Malfarà</strong>, fyzická osoba, Itálie.<br /> Podpora a sdělení: <a href="mailto:malfara.labs@gmail.com">malfara.labs@gmail.com</a>.</p>
